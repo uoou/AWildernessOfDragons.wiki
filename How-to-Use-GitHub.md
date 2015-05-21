@@ -31,7 +31,7 @@
 ###<a name="whatisarepo"></a>What is a repo?
 
 A repository is where Git stores all the files for a given project (all versions of all the files, in
- fact) and is the what the user connects to when they wish to contribute to the project. Think of it
+ fact) and is what the user connects to when they wish to contribute to the project. Think of it
  as a folder on a remote computer somewhere which contains all the project's files.
 
 ###<a name="howdoiusethis"></a>So how do I use this 'repo'?
