@@ -6,7 +6,7 @@
     - [What is a repo?](#whatisarepo)
     - [How do I use this 'repo'?](#howdoiusethis)
     - [Some basic Git concepts/commands](#basiccommands)
-* [How to collaborate on A wilderness of Dragons](#howtocollaborate)
+* [How to collaborate on A Wilderness of Dragons](#howtocollaborate)
     - [Becoming a collaborator](#becomingacollaborator)
     - [Software you will need](#software)
         * [Linux](#linux)
@@ -84,7 +84,7 @@ One can create new branches of a project managed by git. What this does is creat
  changes which may break everything in a sage environment. We won't be using this command in our simple
  Git interactions, it's included for completeness.
 
-##<a name="howtocollaborate"></a>How to collaborate on A wilderness of Dragons
+##<a name="howtocollaborate"></a>How to collaborate on A Wilderness of Dragons
 
 ###<a name="becomingacollabborator"></a>Becoming a collaborator
 
