@@ -1,8 +1,6 @@
 ## Some Sources
 
-(Like everything at present) this is a bit unsystematic...
-
-The Road Goes Ever On
+(Like everything at present) this is a bit unsystematic... (also, internal links do not yet work).
 
 [The Road Goes Ever On]()  
 [Treason of Isengard]()  
@@ -24,7 +22,8 @@ The Road Goes Ever On
 ### RK: Appendix A: 
 >The last leaders of the Faithful, Elendil and his sons, escaped from the Downfall with nine ships, bearing a seedling of Nimloth, and the Seven Seeing-stones (gifts of the Eldar to their House); and they were borne on the wind of a great storm and cast upon the shores of Middle-earth.
 
-### TT: Gandalf murmurs to himself (on horseback, with Pippin behind):
+### TT: 
+Gandalf murmurs to himself (on horseback, with Pippin behind):
 >Tall ships and tall kings
 Three times three,
 What brought they from the foundered land
@@ -37,7 +36,8 @@ Gandalf then states:
 ### The Silmarillion
 >Of the 7 stones: 3 Elendil took, and his sons each two. Those of Elendil were set in towers upon Emyn Beraid, and … It is said that the towers of Emyn Beraid were not built indeed by the Exiles of Númenor, but were raised by Gilgalad for Elendil, his friend; and the Seeing Stone of Emyn Beraid was set in Elostirion, the tallest of the towers. Thither Elendil would repaid, and thence he would gaze out over the sundering seas, when the yearning of exile was upon him; and it is believed that thus he would at whiles see far away even the Tower of Avallonë upon Eressëa, where the Masterstoe abode, and yet abides. These stones were gifts of the Eldar to Amandil, father of Elednil... But all those that were brought to Middle-earth long ago were lost.
 
-### Return of the Shadow (HME Vol. VI): 'To Maggot’s Farm and Buckland’: 93: this passage will eventually be reworked into the prologue of FR:
+### Return of the Shadow
+(HME Vol. VI): 'To Maggot’s Farm and Buckland’: 93: this passage will eventually be reworked into the prologue of FR:
 >‘That is not the houses’ fault,’ said Bingo; ‘it is just the silliness of the hobbits that live in them. The old tales tell that the Wise Elves used to build tall towers; and only went up their long stairs when they wished to sing or look out of the windows at the sky, or even perhaps the sea. They kept everything downstairs, or in deep halls dug beneath the feet of the towers. I have always fancied that the idea of building came largely from the Elves, though we use it very differently. There used to be three elftowers standing in the land away west beyond the edge of the Shire. I saw them once. They shone white in the Moon. The tallest was furthest away, standing alone on a hill. It was told that you could see the sea from the top of that tower; but I don’t believe any hobbit has ever climbed it. 
 
 >312: It is possible that the idea of building, as of so many other things, came originally from the Elves. There were still in Bilbo’s time three Elf-towers just beyond the western borders of the Shire. They shone in the moonlight. The tallest was furthest away, standing alone on a hill. The hobbits of the Westfarthing [313] said that you could see the Sea from the top of that tower: but not hobbit had ever been known to climb it. (pp.312-3)
@@ -49,10 +49,12 @@ Prologue: Note on the Shire Records:
 >At the end of the Third Age the part played by the Hobbits in the great events that led to the inclusion of the Shire in the Reunited Kingdom awakened among them a more widespread interest in their own history; and many of their traditions, up to that time still mainly oral, were collected and written down… By the end of the first century of the Fourth Age there were already to be found in the Shire several libraries that contained many historical books and records.
 >The largest of these collections were probably at Undertowers, at Great Smials, and at Brandy Hall. This account of the end of the Third Age is drawn mainly from the Red Book of Westmarch. That most important source for the history of the War of the Ring was so called because it was long preserved at Undertowers, the home of the Fairbairns, Wardnes of the Westmarch.  (nb. What has come down to us was a copy of the Red Book written in Gondor and then preserved in Great Smials.)
 
-### Sauron Defeated (HoME Vol. IX): p. 109: ‘The Grey Havens’: 
+### Sauron Defeated
+(HoME Vol. IX): p. 109: ‘The Grey Havens’: 
 >And when they had passed the Shire by the south skirts of the White Downs they came to the Far Downs and the Towers and looked on the Sea; and rode down at last to Mithlond the Grey Havens in the long firth of L[u]ne. …  ‘Well, here at last, dear friends, on the shores of the Sea comes an end of our fellowship in Middle-earth.’ ‘… and Sam looked on the grey sea and saw a shadow on the waters that was lost in the West. And he stood a while hearing the sigh and murmur of the waves on the shores of Middle-earth, and the sound of it remained in his heart for ever, though he never spoke of it.
 
-### RK: Appenxix B; 'Later events concerning the members of the fellowship of the ring' 
+### RK: Appenxix B:
+'Later events concerning the members of the fellowship of the ring' 
 
 1452 The Westmarch, from the Far Downs to the Tower Hills (Emyn Beraid),1 is added to the Shire by the gift of the King. Many hobbits remove to it.
 
