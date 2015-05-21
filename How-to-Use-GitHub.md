@@ -52,7 +52,7 @@ This is used to make a local copy of a Git repo. This is only done once, to init
 
 ####origin
 
-The origin repo is the canonical repository for a given project. In the case of **A Winderness of Dragons** the origin repo is the one hosted on GitHub, not the one on your (or anyone else's) local machine
+The origin repo is the canonical repository for a given project. In the case of **A Wilderness of Dragons** the origin repo is the one hosted on GitHub, not the one on your (or anyone else's) local machine
 . It is the repository to which all collaborators ultimately submit their work.
 
 ####git add
