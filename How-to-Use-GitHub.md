@@ -50,35 +50,35 @@ You are then free to edit, delete and add files to the project as you wish. When
 This is used to make a local copy of a Git repo. This is only done once, to initially provide you with
  a copy of the repo that you can work on.
 
-###origin
+####origin
 
 The origin repo is the canonical repository for a given project. In the case of **A Winderness of Dragons
 ** the origin repo is the one hosted on GitHub, not the one on your (or anyone else's) local machine
 . It is the repository to which all collaborators ultimately submit their work.
 
-###git add
+####git add
 
 This is used to add any files you have created to the repo. This doesn't upload or sync the files with
  the origin repo, it just adds them to the list of files that Git tracks.
 
-###git pull
+####git pull
 
 This is used to 'pull' changes down from the origin repo to your local copy. This makes sure that your
  local repository - the one you actually work on - includes any changes made by others since you last
  checked. This should always be done before commencing any work on the project.
 
-###git commit
+####git commit
 
 This commits any changes you have made to the files in your local repo. Think of this like saving a file
  but for multiple files (all the files in the repo). This does not synchronise your repo with the origin
  repo, it just creates a save point locally.
 
-###git push
+####git push
 
 This is the command that sends your local changes to the origin repository. So if a commit is 'saving'
  your work, a 'push' is sending that work in.
 
-###branches
+####branches
 
 One can create new branches of a project managed by git. What this does is creates an isolated copy of
  the project which can later be merged back into the main branch. It's generally used for making large
