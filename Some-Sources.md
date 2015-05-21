@@ -11,6 +11,7 @@
 [FR: Prologue]()  
 [Sauron Defeated]()  
 [RK: Appenxix B; 'Later events concerning the members of the fellowship of the ring']()
+[Monsters and the Critics]()
 
 
 ### *The Road Goes Ever On* 
@@ -62,3 +63,8 @@ Prologue: Note on the Shire Records:
 1462 Master Samwise becomes Mayor for the sixth time. At his request the Thain makes Fastred Warden of Westmarch. Fastred and Elanor make their dwelling at Undertowers on the Tower Hills, where their descendants, the Fairbairns of the Towers, dwelt for many generations.
 
 1482 Death of Mistress Rose, wife of Master Samwise, on Mid-year’s Day. On September 22 Master Samwise rides out from Bag End. He comes to the Tower Hills, and is last seen by Elanor, to whom he gives the Red Book afterwards kept by the Fairbairns. Among them the tradition is handed down from Elanor that Samwise passed the Towers, and went to the Grey Havens, and passed over Sea, last of the Ring-bearers.
+
+
+### The Monsters and the Critics (1936)
+
+>A man inherited a field in which was an accumulation of old stone, part of an older hall. Of the old stone some had already been used in building the house in which he actually lived, not far from the old house of his fathers. Of the rest he took some and built a tower. But his friends coming perceived at once (without troubling to climb the steps) that these stones had formerly belonged to a more ancient building. So they pushed the tower over, with no little labour, in order to look for hidden carvings and inscriptions, or to discover whence the man’s distant forefathers had obtained their building material. Some suspecting a deposit of coal under the soil began to dig for it, and forgot even the stones. They all said: ‘This tower is most interesting.’ But they also said (after pushing it over): ‘What a muddle it is in!’ And even the man’s own descendants, who might have been expected to consider what he had been about, were heard to murmur: ‘He is such an odd fellow! Imagine his using these old stones just to build a nonsensical tower! Why did not he restore the old house? He had no sense of proportion.’ But from the top of that tower the man had been able to look out upon the sea. 
