@@ -190,7 +190,7 @@ Okay, so you know how to navigate around using Bash commands. So, say we're star
  folder (`pwd` to find out), let's cd to our Documents folder as that's where we'd like the AWildernessOfDragons
  folder to be created (you can choose whatever location you like - this is just an example).
 
-  cd Documents
+    cd Documents
 
 (note, hitting the 'tab' key will auto-complete directory and file names, so we could do `cd Doc[tab
 ]` to save some key presses)
