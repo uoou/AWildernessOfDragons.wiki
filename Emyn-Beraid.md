@@ -2,9 +2,9 @@ Emyn Beraid (Sindarin for 'hills of the towers')
 
 The name does not actually occur in the narrative of LotR but only in the appendices. See [additional sources](## Additional Sources).
 
-Acc. to HME 12 (p.186), Tolkien originally called them Emyn Gwahaedir ('hills of the Palantiri'), then Emyn Hen Dunadan ('hills of Sight of the Westerner'), before finally settling on Emyn Beraid.
+Acc. to HME 12 (p.186), Tolkien originally called them _Emyn Gwahaedir_ ('hills of the Palantiri'), then _Emyn Hen Dúnadan_ ('hills of Sight of the Westerner'), before finally settling on _Emyn Beraid_.
 
-The tallest and westernmost of these towers, which held the palantír, was called Elostirion (Sindarin for 'star-watch').
+The tallest and westernmost of these towers, which held the palantír, was called _Elostirion_ (Sindarin for 'star-watch').
 
 There is only one mention in the _Silmarillion_ (Unwin Paperbacks 1979, p.350):
 >At Fornost upon the North Downs also the Númenóreans dwelt, and in Cardolan, and in the hills of Rhudaur; and towers they raised upon Emyn Beraid and upon Amon Sûl; and there remain many barrows and ruined works in those places, but the towers of Emyn Beraid still look towards the sea.
