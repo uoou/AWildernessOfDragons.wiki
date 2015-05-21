@@ -1,6 +1,6 @@
 ## Some Sources
 
-(Like everything at present) this is a bit unsystematic... (also, internal links do not yet work).
+(Like everything at present) this is a bit unsystematic; many sources could be added - at which point some branching would no doubt be needed... (also, internal links do not yet work).
 
 [The Road Goes Ever On]()  
 [Treason of Isengard]()  
