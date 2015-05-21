@@ -244,7 +244,7 @@ That's three dashes, then some information, then three more dashes. The `layout:
  author bit here is simply used to identify you as you, so use the shortest form of your name all in
  lowercase. So if your full name is "Dr. Paula Vermicelli" you would use `paula`.
 
-Blow that, type whatever you like. The format of these posts is [Markdown](http://daringfireball.net
+Below that, type whatever you like. The format of these posts is [Markdown](http://daringfireball.net
 /projects/markdown/syntax) which you can learn about if you wish but for now, just typing normally will
  work fine.
 
