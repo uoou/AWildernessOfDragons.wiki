@@ -81,7 +81,7 @@ This is the command that sends your local changes to the origin repository. So i
 
 One can create new branches of a project managed by git. What this does is creates an isolated copy of
  the project which can later be merged back into the main branch. It's generally used for making large
- changes which may break everything in a sage environment. We won't be using this command in our simple
+ changes which may break everything in a safe environment. We won't be using this command in our simple
  Git interactions, it's included for completeness.
 
 ##<a name="howtocollaborate"></a>How to collaborate on A Wilderness of Dragons
