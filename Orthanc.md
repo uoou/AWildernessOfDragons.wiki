@@ -1,6 +1,4 @@
-*Treason of Isengard* (HME VII): 
-
-In these early drafts of the early part of LoTR we seem to discover the genesis of Orthanc by way of Frodo's dreams. 
+*Treason of Isengard* (HME VII): contains early drafts of the early part of LoTR, within which we seem to discover (among many other things) the genesis of Orthanc by way of Frodo's dreams. 
 
 In the published LoTR Frodo has two tower dreams before reaching Bree. In the Shire he dreams of a tower by the sea on a heath, which he wants to climb. Then at the house of Bombadil he dreams of Gandalf imprisoned in Orthanc.
 
