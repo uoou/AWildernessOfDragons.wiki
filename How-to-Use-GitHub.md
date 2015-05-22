@@ -121,7 +121,7 @@ If you are on Linux simply install `git` through your package manager. On Ubuntu
 
 ####<a name="mac">Apple Mac
 
-On Apple computers running OSX just download and install the [package from this page](http://git-scm.com/download/mac).
+On Apple computers running OSX just download and install the [package from this page](http://git-scm.comdownload/mac).
 
 ####<a name="windows">Microsoft Windows
 
