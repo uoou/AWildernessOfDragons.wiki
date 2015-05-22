@@ -1,6 +1,6 @@
 ## Some Sources
 
-(Like everything at present) this is a bit unsystematic; many sources could be added - at which point some branching would no doubt be needed... (also, internal links do not yet work).
+(Like much else here at present) this is a bit of a mess... (also, internal links do not yet work). I threw these up from some recent notes but will later return and try to impose order by classifying, maybe shifting some to a different Wiki page, and so on (anyone is welcome also to attempt the same).
 
 [The Road Goes Ever On]()  
 [Treason of Isengard]()  
