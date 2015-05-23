@@ -149,7 +149,7 @@ Enter the following command:
 
     git clone https://github.com/uoou/AWildernessOfDragons.git
 
-This will create a folder called 'AWildernessOfDragons' and populate that folder with all the files currently in the origin repo. It will also initialise your local repository.
+This will create a folder called 'AWildernessOfDragons' and populate that folder with all the files currently in the origin repo. It will also initialise your local repository. **This only needs to be done once, not every time you work on the files**.
 
 So let's cd into that folder:
 
@@ -227,5 +227,7 @@ The `-m "added a new post"` part is the commit message. Change this to something
     git push -u origin gh-pages
 
 This means: push our changes to the origin repo. 'gh-pages' is the branch we are pushing to, there's no need to worry about that for now. This command is always the same.
+
+At this point you will be prompted to enter your GitHub username and password. When you enter your password, no characters will be show when you type. This is normal and your password *is* being entered.
 
 **And we're done**. If you added or edited a blog post, go to [http://uoou.github.io/AWildernessOfDragons/](http://uoou.github.io/AWildernessOfDragons/) and check that it worked.
