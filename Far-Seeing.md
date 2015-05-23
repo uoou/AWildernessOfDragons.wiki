@@ -1,11 +1,11 @@
 A listing of all the different instances of 'far seeing' found in Middle-earth (please feel free to develop the discussion of listed instances and to add further items).
 
-[Palantíri]
-[Mirror of Galadriel]
-[The Ring (Frodo sitting on the High Seat at Amon Hen)]
-[The Eye of Sauron (yes?)]
-[Dreams]
-[Arwen's 'magic' (she watches over Aragorn from afar)]
+* [Palantíri]
+* [Mirror of Galadriel]
+* [The Ring (Frodo sitting on the High Seat at Amon Hen)]
+* [The Eye of Sauron]
+* [Dreams]
+* [Arwen's 'magic']
 
 What is missing? Are there further instances from the earlier ages (the above are all from LoTR)?
 
