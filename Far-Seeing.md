@@ -14,10 +14,10 @@ What is missing? Are there further instances from the earlier ages (the above ar
 
 ### Mirror of Galadriel
 
-**The Ring ** 
+### The Ring  
 Frodo sitting on the High Seat at Amon Hen
 
-**The Eye of Sauron**
+### The Eye of Sauron
 
 ### Dreams
 See Oliver's blog post on [Emyn Beraid and Dreams](http://uoou.github.io/AWildernessOfDragons/emyn-beraid-and-dreams)
