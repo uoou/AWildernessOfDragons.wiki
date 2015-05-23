@@ -7,10 +7,13 @@ A listing of all the different instances of 'far seeing' found in Middle-earth (
 * [Dreams]
 * [Arwen's 'magic']
 
-What is missing? Are there further instances from the earlier ages (the above are all from LoTR)?
+What is missing? Are there further instances from the earlier ages (the above are all from LoTR)? 
+
+(Sections below to be filled in...)
 
 
 ### Palantíri
+
 
 ### Mirror of Galadriel
 
