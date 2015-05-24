@@ -39,6 +39,8 @@ Galadriel says that she can command the mirror, like the Palantiri, but that eve
 
 Does this mean that unless Galadriel wills the mirror to work it is just a basin of water? That if Frodo and Sam had sneaked a peak when she was not around they would have seen only their reflections?
 
+--> letter 155...
+
 
 ### The Ring  
 Frodo sitting on the High Seat at Amon Hen
