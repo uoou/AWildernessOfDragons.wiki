@@ -13,9 +13,28 @@ What is missing? Are there further instances from the earlier ages (the above ar
 
 
 ### Palantíri
+The Palantiri could not show falsehoods. Yet it seems that Sauron was able somehow to show only what he wished Denethor and Saruman to see. In this way he was able to darken their hearts and give them a false sense of no remaining hope through visions of half truths. 
 
+Denethor saw the black ships of the Corsairs of Umbar, for example. But he was not shown that it was Aragorn who sailed them.
+
+The Palantiri acted as communication devices when "linked". But we know of no such communication capability with the mirror of Galadriel. 
+
+Also, a strong will could turn the Palantir to his or her own desires...to show what they wished to see. But I don't recall being given any indication that the Palantiri could show things of its own will (but it could show things at random). 
+
+It could be physically turned, focused like a telescope, and remain focused there until turned again. 
+
+The minor stones had physical poles... an upright position, as it were. So a physical turn was required to see things on other areas. 
+
+>But the minor Stones, those of Orthanc, Ithil, and Anor, and probably Annúminas, had also fixed orientation in their original situation, so that (for example) their west face would only look west and turned in other directions was blank. If a Stone became unseated or disturbed it could be re-set by observation, and it was then useful to revolve it. But when removed and cast down, as was the Orthanc-stone, it was not so easy to set right. So it was ‘by chance’ as Men call it (as Gandalf would have said) that Peregrin, fumbling with the Stone, must have set it on the ground more or less ‘upright’, and sitting westward of it have had the fixed east-looking face in the proper position. The major Stones were not so fixed: their circumference could be revolved and they could still ‘see’ in any direction. [UT, 'The Palantiri']
+
+Also, the Palantiri were hindered by darkness. If no light touched an object, the object was hidden from the Palantiri.
+
+>Also, what they ‘saw’ was directed or hindered by chance, by darkness, or by ‘shrouding’ (see below). The vision of the palantíri was not ‘blinded’ or ‘occluded’ by physical obstacles, but only by darkness; so they could look through a mountain as they could look through a patch of dark or shadow, but see nothing within that did not receive some light. They could see through walls but see nothing within rooms, caves, or vaults unless some light fell on it; and they could not themselves provide or project light. It was possible to guard against their sight by the process called ‘shrouding’, by which certain things or areas would be seen in a Stone only as a shadow or a deep mist . How this was done (by those aware of the Stones and the possibility of being watched by them) is one of the lost mysteries of the palantíri. [UT, 'The Palantiri]
 
 ### Mirror of Galadriel
+Galadriel says that she can command the mirror, like the Palantiri, but that even the very wise do not always know what the mirror will show if left to its own devices.
+
+>Many things I can command the Mirror to reveal,’ she answered, ‘and to some I can show what they desire to see. But the Mirror will also show things unbidden, and those are often stranger and more profitable than things which we wish to behold. What you will see, if you leave the Mirror free to work, I cannot tell. For it shows things that were, and things that are, and things that yet may be. But which it is that he sees, even the wisest cannot always tell. [FotR, 'The Mirror of Galadriel']
 
 ### The Ring  
 Frodo sitting on the High Seat at Amon Hen
