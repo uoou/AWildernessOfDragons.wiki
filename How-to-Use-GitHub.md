@@ -159,7 +159,7 @@ So let's cd into that folder:
 
 And let's do an ls to prove that the folder is filled with the stuff from the repo:
 
-   ls
+    ls
 
 Lovely.
 
