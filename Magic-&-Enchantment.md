@@ -1,6 +1,6 @@
 Magic is to enchantment what sight is to words. This seems to be the basic thesis emerging from these pages. 
 
-Tolkien inn 'On Fairy Stories' identifies enchantment as an Elvish art at the center of what fairy *stories* are all about. Enchantment is about words and stories.
+Tolkien in 'On Fairy Stories' identifies enchantment as an Elvish art at the center of what fairy *stories* are all about. Enchantment is about words and stories.
 
 Within Tolkien's fairy stories, elves appear to have a 'magical' ability of (among other things) far sight (sometimes also foresight) and they make objects (palantiri) that allow far-sight to mortal men (they also use at least one object - Galadriel's mirror - that provides foresight of a kind).
 
