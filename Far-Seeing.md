@@ -55,6 +55,7 @@ See Oliver's blog post on [Emyn Beraid and Dreams](http://uoou.github.io/AWilder
 
 ###<a name="arwen"></a>Arwen's 'magic' 
 In 'The Tale of Aragron and Arwen' it is said that: 
->And while the world darkened and fear fell on Middle-earth, as the power of Sauron grew and the Barad-dûr rose ever taller and stronger, Arwen remained in Rivendell, and when Aragorn was abroad, from afar she watched over him in thought...
+>And while the world darkened and fear fell on Middle-earth, as the power of Sauron grew and the Barad-dûr rose ever taller and stronger, Arwen remained in Rivendell, and when Aragorn was abroad, from afar she watched over him in thought...  
+
 This would *seem* to suggest that Arwen has the power of far-seeing.
 
