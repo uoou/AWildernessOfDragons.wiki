@@ -59,12 +59,4 @@ In 'The Tale of Aragron and Arwen' it is said that:
 
 This would *seem* to suggest that Arwen has the power of far-seeing. Of course, the above quotation could be interpreted metaphorically, but it certainly seems in keeping with Tolkien's universe that Arwen - and so the Elves in general - have innate powers of 'far-seeing'. *This* would suggest that the palantíri are elf-made magical objects that somehow internalize 'elf powers' to allows non-elves (mortal men) to use them.
 
-In letter 155 Tolkien distinguishes between *magia* and *goeteia* [necromancy, calling on evil spirits], with both used by both Elves and 'the Enemy'. So, Sauron employs both "goetic deceits" and also magic "that produces real effects in the physical world. But his *magia* he uses to bulldoze people and things, and his *goeteia* to terrify and subjugate."
-
-By contrast, Gandalf and the Elves use *magia* (sparingly) to produce real results (like fire in a wet faggot)for specific beneficent purposes. Their goetic effects are entirely *artistic* and not intended to deceive: they never deceive Elves (but may deceive or bewilder unaware Men) since the difference to them is as clear as the difference to us between fiction, painting, and sculpture, and 'life'.
-
-"The basic motive for *magia*... is immediacy: speed, reduction of labour, and reducation also to a minimum (or vanishing point) of the gap between the idea or desire and the result of effect.  But the *magia* may not be easy to come by, and at any rate if you have command or abundant slave-labour or machinery (often only the same thing concealed), it may be as quick or quick enough to push mountains over, wreck forests, or build pyramids by such means.  
-
-Magic in LoTR "is not to be come by by 'lore' or spells; but is an inherent power not possessed or attainable by Men as such."
-
 
