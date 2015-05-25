@@ -1,18 +1,18 @@
 A listing of all the different instances of 'far seeing' found in Middle-earth (please feel free to develop the discussion of listed instances and to add further items).
 
-* [Palantíri]
-* [Mirror of Galadriel]
-* [The Ring (Frodo sitting on the High Seat at Amon Hen)]
-* [The Eye of Sauron]
-* [Dreams]
-* [Arwen's 'magic']
+* [Palantíri](#palan)
+* [Mirror of Galadriel](#mirror)
+* [The Ring (Frodo sitting on the High Seat at Amon Hen)](#ring)
+* [The Eye of Sauron](#eye)
+* [Dreams](#dreams)
+* [Arwen's 'magic'](#arwen)
 
 What is missing? Are there further instances from the earlier ages (the above are all from LoTR)? 
 
 (Sections below to be filled in...)
 
 
-### Palantíri
+###<a name="palan"></a>Palantíri
 The Palantiri could not show falsehoods. Yet it seems that Sauron was able somehow to show only what he wished Denethor and Saruman to see. In this way he was able to darken their hearts and give them a false sense of no remaining hope through visions of half truths. 
 
 Denethor saw the black ships of the Corsairs of Umbar, for example. But he was not shown that it was Aragorn who sailed them.
@@ -32,7 +32,7 @@ Also, the Palantiri were hindered by darkness. If no light touched an object, th
 >Also, what they ‘saw’ was directed or hindered by chance, by darkness, or by ‘shrouding’ (see below). The vision of the palantíri was not ‘blinded’ or ‘occluded’ by physical obstacles, but only by darkness; so they could look through a mountain as they could look through a patch of dark or shadow, but see nothing within that did not receive some light. They could see through walls but see nothing within rooms, caves, or vaults unless some light fell on it; and they could not themselves provide or project light. It was possible to guard against their sight by the process called ‘shrouding’, by which certain things or areas would be seen in a Stone only as a shadow or a deep mist . How this was done (by those aware of the Stones and the possibility of being watched by them) is one of the lost mysteries of the palantíri. [UT, 'The Palantiri]
 
 
-### Mirror of Galadriel
+###<a name="mirror"></a>Mirror of Galadriel
 Galadriel says that she can command the mirror, like the Palantiri, but that even the very wise do not always know what the mirror will show if left to its own devices.
 
 >Many things I can command the Mirror to reveal,’ she answered, ‘and to some I can show what they desire to see. But the Mirror will also show things unbidden, and those are often stranger and more profitable than things which we wish to behold. What you will see, if you leave the Mirror free to work, I cannot tell. For it shows things that were, and things that are, and things that yet may be. But which it is that he sees, even the wisest cannot always tell. [FotR, 'The Mirror of Galadriel']
@@ -42,16 +42,16 @@ Does this mean that unless Galadriel wills the mirror to work it is just a basin
 --> letter 155...
 
 
-### The Ring  
+###<a name="ring"></a>The Ring  
 Frodo sitting on the High Seat at Amon Hen
 
 
-### The Eye of Sauron
+###<a name="eye"></a>The Eye of Sauron
 
 
-### Dreams
+###<a name="dreams"></a>Dreams
 See Oliver's blog post on [Emyn Beraid and Dreams](http://uoou.github.io/AWildernessOfDragons/emyn-beraid-and-dreams)
 
 
-### Arwen's 'magic' 
+###<a name="arwen"></a>Arwen's 'magic' 
 In 'The Tale of Aragron and Arewen' she is said to have watched over Aragorn from afar
