@@ -1,4 +1,4 @@
-'Fantasy', section from 'On Fairy-Stories' (lecture delivered in 1939)
+### 'Fantasy', section from 'On Fairy-Stories' (lecture delivered in 1939)
 
 Fantasy: 'a higher form of Art, indeed the most nearly pure form, and so (when achieved) the most potent. 
 
