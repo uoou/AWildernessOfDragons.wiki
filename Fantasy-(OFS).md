@@ -1,4 +1,4 @@
-### 'Fantasy', section from 'On Fairy-Stories' (lecture delivered in 1939)
+### 'Fantasy', section from 'On Fairy-Stories'; lecture delivered in 1939 (emphases added).
 
 >'To make a Secondary World... will certainly demand a special skill, a kind of elvish craft.
 
@@ -6,9 +6,11 @@
 
 >'To the elvish craft, Enchantment, Fantasy aspires...' 
 
-'**Enchantment produces a Secondary World** into which both designer and spectator can enter... in its purity it is artistic in desire and purpose. **Magic produces, or pretends to produce, an alteration in the Primary Worl**d... it is not an art but a technique; its desire is *power* in this world, domination of things and wills.'
+**Magic produces, or pretends to produce, an alteration in the Primary World**... it is not an art but a technique; its desire is *power* in this world, domination of things and wills.'
 
-'In human [not elf?] art Fantasy is a thing best left to words, to true literature...'
+'**Enchantment produces a Secondary World** into which both designer and spectator can enter... in its purity it is artistic in desire and purpose. 
+
+>'In human [not elf?] art Fantasy is a thing best left to words, to true literature...'
 
 Fantasy: 'a higher form of Art, indeed the most nearly pure form, and so (when achieved) the most potent'. Fantasy is distinct from Dreaming, 'in which there is no Art'.
 
