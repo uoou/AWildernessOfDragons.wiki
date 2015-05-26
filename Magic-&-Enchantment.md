@@ -23,9 +23,9 @@ In **letter 155** Tolkien distinguishes between *magia* and *goeteia* [necromanc
 
 So, Sauron employs both "goetic deceits" and also magic "that produces real effects in the physical world. But his *magia* he uses to bulldoze people and things, and his *goeteia* to terrify and subjugate."
 
-By contrast, Gandalf and the Elves use *magia* (sparingly) to produce real results (like fire in a wet faggot)for specific beneficent purposes. Their goetic effects are entirely *artistic* and not intended to deceive: they never deceive Elves (but may deceive or bewilder unaware Men) since the difference to them is as clear as the difference to us between fiction, painting, and sculpture, and 'life'.
+By contrast, Gandalf and the Elves use *magia* (sparingly) to produce real results (like fire in a wet faggot) for specific beneficent purposes. Their goetic effects are entirely *artistic* and not intended to deceive: they never deceive Elves (but may deceive or bewilder unaware Men) since the difference to them is as clear as the difference to us between fiction, painting, and sculpture, and 'life'.
 
-"The basic motive for *magia*... is immediacy: speed, reduction of labour, and reducation also to a minimum (or vanishing point) of the gap between the idea or desire and the result of effect.  But the *magia* may not be easy to come by, and at any rate if you have command or abundant slave-labour or machinery (often only the same thing concealed), it may be as quick or quick enough to push mountains over, wreck forests, or build pyramids by such means.  
+"The basic motive for *magia*... is immediacy: speed, reduction of labour, and reduction also to a minimum (or vanishing point) of the gap between the idea or desire and the result of effect.  But the *magia* may not be easy to come by, and at any rate if you have command or abundant slave-labour or machinery (often only the same thing concealed), it may be as quick or quick enough to push mountains over, wreck forests, or build pyramids by such means.  
 
 Magic in LoTR "is not to be come by by 'lore' or spells; but is an inherent power not possessed or attainable by Men as such."
 
