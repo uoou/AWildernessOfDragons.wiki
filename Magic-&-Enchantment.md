@@ -19,7 +19,7 @@ The magic of the Enemy: 'all use of external plans or devices (apparatus) instea
 
 ***
 
-In **letter 155** Tolkien distinguishes between *magia* and *goeteia* [necromancy, calling on evil spirits]. He notes that in one usage of these terms the first is inherently good, the second inherently bad. But he wants to use them rather to designate two different kinds of magic - in a word, magic and enchantment - with both used by both Elves and 'the Enemy'. 
+In **letter 155** Tolkien distinguishes between *magia* and *goeteia* [necromancy, calling on evil spirits - think: the Necromancer]. He notes that in one usage of these terms the first is inherently good, the second inherently bad. But he wants to use them rather to designate two different kinds of magic - in a word, magic and enchantment - with both used by both Elves and 'the Enemy'. 
 
 So, Sauron employs both "goetic deceits" and also magic "that produces real effects in the physical world. But his *magia* he uses to bulldoze people and things, and his *goeteia* to terrify and subjugate."
 
