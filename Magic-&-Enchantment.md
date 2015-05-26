@@ -8,7 +8,9 @@ See also entry on [Fantasy](https://github.com/uoou/AWildernessOfDragons/wiki/Fa
 
 **Their 'magic' is Art**, delivered from many of its human limitations: more effortless, more quick, more complete (product, and vision in unflawed correspondence). And its object is Art not Power, sub-creation not domination and tyrannous re-forming of Creation. 
 
-The 'Elves' are 'immortal', at least as far as this world goes: and hence are concerned rather with the griefs and burdens of deathlessness in time and change, than with death. The Enemy in successive forms is always 'naturally' concerned with sheer Domination, and so the Lord of magic and machines; but the problem: that this frightful evil can does arise from an apparently good root, the desire to benefit the world and others - speedily and according to the benefactor's own plans - is a recurrent motive.
+The 'Elves' are 'immortal', at least as far as this world goes: and hence are concerned rather with the griefs and burdens of deathlessness in time and change, than with death. 
+
+The Enemy in successive forms is always 'naturally' concerned with sheer Domination, and so the Lord of magic and machines; but the problem: that this frightful evil can does arise from an apparently good root, the desire to benefit the world and others - speedily and according to the benefactor's own plans - is a recurrent motive.
 
 
 ***
