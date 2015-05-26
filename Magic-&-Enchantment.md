@@ -7,7 +7,7 @@ See also entry on [Fantasy](https://github.com/uoou/AWildernessOfDragons/wiki/Fa
 
 But the Elves are there (in my tales) to demonstrate the difference. 
 
-**Their 'magic' is Art**, delivered from many of its human limitations: more effortless, more quick, more complete (product, and vision in unflawed correspondence). And its object is Art not Power, sub-creation not domination and tyrannous re-forming of Creation. 
+**[Elvish] 'magic' is Art**, delivered from many of its human limitations: more effortless, more quick, more complete (product, and vision in unflawed correspondence). And its object is Art not Power, sub-creation not domination and tyrannous re-forming of Creation. 
 
 The 'Elves' are 'immortal', at least as far as this world goes: and hence are concerned rather with the griefs and burdens of deathlessness in time and change, than with death. 
 
