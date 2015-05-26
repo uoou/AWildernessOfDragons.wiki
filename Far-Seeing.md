@@ -1,4 +1,4 @@
-_The Númenóreans dwell **within far sight** of the easternmost 'immortal' land, Eressëa..._ (letter 131)
+_The Númenóreans dwell within **far sight** of the easternmost 'immortal' land, Eressëa..._ (letter 131)
 
 * [Palantíri](#palan)
 * [Mirror of Galadriel](#mirror)
