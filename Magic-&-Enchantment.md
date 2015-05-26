@@ -10,6 +10,10 @@ So the magic is all about vision; the enchantment all about words and stories.
 
 'I have not used 'magic' consistently, and indeed the Elven-queen Galadriel is obliged to remonstrate with the Hobbits on their confused use of the word both for the devices and operations of the Enemy, and for those of the Elves. I have not, because there is not a word for the latter (since all human stories have suffered the same confusion). But the Elves are there (in my tales) to demonstrate the difference. Their 'magic' is Art, delivered from many of its human limitations: more effortless, more quick, more complete (product, and vision in unflawed correspondence). And its object is Art not Power, sub-creation not domination and tyrannous re-forming of Creation. The 'Elves' are 'immortal', at least as far as this world goes: and hence are concerned rather with the griefs and burdens of deathlessness in time and change, than with death. The Enemy in successive forms is always 'naturally' concerned with sheer Domination, and so the Lord of magic and machines; but the problem: that this frightful evil can does arise from an apparently good root, the desire to benefit the world and others - speedily and according to the benefactor's own plans - is a recurrent motive.
 
+... the events are all threaded upon the fate and significance of the *Silmarilli* ('radiance of pure light') or Primeval Jewels. By the making of gems the sub-creative function of the Elves is chiefly symbolized.... the chief articicer of the Elves (Feanor) had imprisoned the Light of Valinor in the three supreme jewels, the Silmarilli, before the Trees were sullied or slain. This Light thus lived thereafter only in these gems.
+
+
+
 
 In **letter 155** Tolkien distinguishes between *magia* and *goeteia* [necromancy, calling on evil spirits]. He notes that in one usage of these terms the first is inherently good, the second inherently bad. But he wants to use them rather to designate two different kinds of magic - in a word, magic and enchantment - with both used by both Elves and 'the Enemy'. 
 
