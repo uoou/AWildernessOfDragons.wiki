@@ -44,4 +44,4 @@ Within Tolkien's fairy stories, elves appear to have a 'magical' ability of (amo
 
 So the magic is all about vision; the enchantment all about words and stories.
 
---> *I **now** think this is wrong because - unlike human fantasy - Elvish enchantment may be visual*
+--> *I now think this is wrong because - unlike human fantasy - Elvish enchantment may be visual*
