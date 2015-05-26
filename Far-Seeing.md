@@ -1,5 +1,3 @@
-A listing of all the different instances of 'far seeing' found in Middle-earth (please feel free to develop the discussion of listed instances and to add further items).
-
 _The Númenóreans dwell **within far sight** of the easternmost 'immortal' land, Eressëa..._ (letter 131)
 
 * [Palantíri](#palan)
@@ -9,9 +7,9 @@ _The Númenóreans dwell **within far sight** of the easternmost 'immortal' land
 * [Dreams](#dreams)
 * [Arwen's 'magic'](#arwen)
 
-What is missing? Are there further instances from the earlier ages (the above are all from LoTR)? 
+A listing of all the different instances of 'far seeing' found in Middle-earth (please feel free to develop the discussion of listed instances and to add further items).
 
-(Sections below to be filled in...)
+What is missing? Are there further instances from the earlier ages (the above are all from LoTR)? (Sections below to be filled in...)
 
 
 ###<a name="palan"></a>Palantíri
