@@ -48,6 +48,7 @@ I don't think that's what it means. But are you sure you meant 155? I've just re
 Frodo sitting on the High Seat at Amon Hen
 
 **Letter 131**: The Elves of the Second Age 'came their nearest to falling to 'magic' and machinery. With the aid of Sauron's lore they made *Rings of Power*.... The chief power (of all the rings alike) was the prevention or slowing of *decay* (i.e. 'change' viewed as a regrettable thing), the preservation of what is desired or loved, or its semblance - this is more or less an Elvish motive. But also they enhanced the natural powers of a possessor - thus approaching 'magic', a motive easily corruptible into evil, a lust for domination. And finally they had other powers, more directly derived from Sauron ('the Necromacer'...): such as rendering invisible the material body, and making things of the invisible world visible.  
+.... Sauron made One Ring, the Ruling Ring that countained the powers of all the others, and controlled them, so that its wearer could **see the thoughts **of all those that used the lesser rings... [emphasis added]
 
 ###<a name="eye"></a>The Eye of Sauron
 
