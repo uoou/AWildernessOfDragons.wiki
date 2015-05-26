@@ -1,5 +1,7 @@
 A listing of all the different instances of 'far seeing' found in Middle-earth (please feel free to develop the discussion of listed instances and to add further items).
 
+_The Númenóreans dwell **within far sight** of the easternmost 'immortal' land, Eressëa... _
+
 * [Palantíri](#palan)
 * [Mirror of Galadriel](#mirror)
 * [The Ring (Frodo sitting on the High Seat at Amon Hen)](#ring)
@@ -64,5 +66,4 @@ In 'The Tale of Aragron and Arwen' it is said that:
 This would *seem* to suggest that Arwen has the power of far-seeing. Of course, the above quotation could be interpreted metaphorically, but it certainly seems in keeping with Tolkien's universe that Arwen - and so the Elves in general - have innate powers of 'far-seeing'. 
 
 And *this* would suggest that the palantíri are elf-made magical objects that somehow internalize 'elf powers' to allows non-elves (mortal men) to use them. As in, elves are by nature magical, mortal men may use elf-objects to perform (elf) magic.
-
 
