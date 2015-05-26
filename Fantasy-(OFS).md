@@ -2,7 +2,7 @@
 
 >Fantasy: 'a higher form of Art, indeed the most nearly pure form, and so (when achieved) the most potent'. 
 
->Fantasy is distinct from Dreaming, 'in which there is not Art'.
+>Fantasy is distinct from Dreaming, 'in which there is no Art'.
 
 >'To make a Secondary World... will certainly demand a special skill, a kind of elvish craft. [When achieved] we have a rare achievement of Art: indeed narrative art, story-making in its primary and most potent mode.'
 
