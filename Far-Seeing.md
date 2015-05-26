@@ -40,6 +40,7 @@ Galadriel says that she can command the mirror, like the Palantiri, but that eve
 Does this mean that unless Galadriel wills the mirror to work it is just a basin of water? That if Frodo and Sam had sneaked a peak when she was not around they would have seen only their reflections?
 
 --> letter 155...
+
 I don't think that's what it means. But are you sure you meant 155? I've just read it and can't seem to correlate its contents with the question being asked here. [Also, not quite worked out if this is the best way to answer this question or if there's a better place!]
 
 
