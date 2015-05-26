@@ -1,6 +1,6 @@
 A listing of all the different instances of 'far seeing' found in Middle-earth (please feel free to develop the discussion of listed instances and to add further items).
 
-_The Númenóreans dwell **within far sight** of the easternmost 'immortal' land, Eressëa... _
+_The Númenóreans dwell **within far sight** of the easternmost 'immortal' land, Eressëa..._ (letter 131)
 
 * [Palantíri](#palan)
 * [Mirror of Galadriel](#mirror)
