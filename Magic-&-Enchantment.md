@@ -6,6 +6,7 @@ Within Tolkien's fairy stories, elves appear to have a 'magical' ability of (amo
 
 So the magic is all about vision; the enchantment all about words and stories.
 
+**Letter 131**...
 
 In **letter 155** Tolkien distinguishes between *magia* and *goeteia* [necromancy, calling on evil spirits]. He notes that in one usage of these terms the first is inherently good, the second inherently bad. But he wants to use them rather to designate two different kinds of magic - in a word, magic and enchantment - with both used by both Elves and 'the Enemy'. 
 
