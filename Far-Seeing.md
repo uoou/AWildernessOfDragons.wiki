@@ -39,16 +39,18 @@ Galadriel says that she can command the mirror, like the Palantiri, but that eve
 
 Does this mean that unless Galadriel wills the mirror to work it is just a basin of water? That if Frodo and Sam had sneaked a peak when she was not around they would have seen only their reflections?
 
+I don't think that's what it means....
+
 --> letter 155...
 
-I don't think that's what it means. But are you sure you meant 155? I've just read it and can't seem to correlate its contents with the question being asked here. [Also, not quite worked out if this is the best way to answer this question or if there's a better place!]
+But are you sure you meant 155? I've just read it and can't seem to correlate its contents with the question being asked here. [Also, not quite worked out if this is the best way to answer this question or if there's a better place!] [I am not sure about places either! And I'm not sure if I mean letter 155; I've now taken some notes from that letter, and also letter 131, and also from 'On Fairy-Stories' - in each place Tolkien says *something* about 'magic' - but I have yet to attempt to correlate and see if they fit together or not; and in any case, it is quite possible that none of it helps answer the question above.]
 
 
 ###<a name="ring"></a>The Ring  
 Frodo sitting on the High Seat at Amon Hen
 
 **Letter 131**: The Elves of the Second Age 'came their nearest to falling to 'magic' and machinery. With the aid of Sauron's lore they made *Rings of Power*.... The chief power (of all the rings alike) was the prevention or slowing of *decay* (i.e. 'change' viewed as a regrettable thing), the preservation of what is desired or loved, or its semblance - this is more or less an Elvish motive. But also they enhanced the natural powers of a possessor - thus approaching 'magic', a motive easily corruptible into evil, a lust for domination. And finally they had other powers, more directly derived from Sauron ('the Necromacer'...): such as rendering invisible the material body, and making things of the invisible world visible.  
-.... Sauron made One Ring, the Ruling Ring that countained the powers of all the others, and controlled them, so that its wearer could **see the thoughts **of all those that used the lesser rings... [emphasis added]
+.... Sauron made One Ring, the Ruling Ring that countained the powers of all the others, and controlled them, so that its wearer could **see the thoughts** of all those that used the lesser rings... [emphasis added]
 
 ###<a name="eye"></a>The Eye of Sauron
 
@@ -64,4 +66,3 @@ In 'The Tale of Aragron and Arwen' it is said that:
 This would *seem* to suggest that Arwen has the power of far-seeing. Of course, the above quotation could be interpreted metaphorically, but it certainly seems in keeping with Tolkien's universe that Arwen - and so the Elves in general - have innate powers of 'far-seeing'. 
 
 And *this* would suggest that the palantíri are elf-made magical objects that somehow internalize 'elf powers' to allows non-elves (mortal men) to use them. As in, elves are by nature magical, mortal men may use elf-objects to perform (elf) magic.
-
