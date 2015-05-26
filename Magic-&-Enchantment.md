@@ -1,3 +1,5 @@
+See also entry on [Fantasy](https://github.com/uoou/AWildernessOfDragons/wiki/Fantasy-(OFS))
+
 Magic is to enchantment what sight is to words. This seems to be the basic thesis emerging from these pages. 
 
 Tolkien in 'On Fairy Stories' identifies enchantment as an Elvish art at the center of what fairy *stories* are all about. Enchantment is about words and stories.
