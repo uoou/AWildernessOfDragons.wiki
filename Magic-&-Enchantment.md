@@ -36,10 +36,12 @@ Magic in LoTR "is not to be come by by 'lore' or spells; but is an inherent powe
 
 ***
 
-Tentative thesis (*it already appears faulty!*): Magic is to enchantment what sight is to words. This seems to be the basic thesis emerging from these pages. 
+Tentative thesis (*it already appears faulty!*): Magic is to enchantment what sight is to words. 
 
 Tolkien in 'On Fairy Stories' identifies enchantment as an Elvish art at the center of what fairy *stories* are all about. Enchantment is about words and stories.
 
 Within Tolkien's fairy stories, elves appear to have a 'magical' ability of (among other things) far sight (sometimes also foresight) and they make objects (palantiri) that allow far-sight to mortal men (they also use at least one object - Galadriel's mirror - that provides foresight of a kind).
 
 So the magic is all about vision; the enchantment all about words and stories.
+
+--> *I **now** think this is wrong because - unlike human fantasy - Elvish enchantment may be visual*
