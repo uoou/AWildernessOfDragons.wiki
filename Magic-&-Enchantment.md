@@ -13,7 +13,7 @@ The 'Elves' are 'immortal', at least as far as this world goes: and hence are co
 
 The Enemy in successive forms is always 'naturally' concerned with sheer Domination, and so the Lord of magic and machines; but the problem: that this frightful evil can does arise from an apparently good root, the desire to benefit the world and others - speedily and according to the benefactor's own plans - is a recurrent motive.
 
->'all use of external plans or devices (apparatus) instead of development of the inherent inner powers or talents - or even the use of these talents with the corrupted motive of dominating: bulldozing the real world, or coercing other wills. The Machine is our more obvious modern form though more closely related to Magic than is usually recognised.'
+The magic of the Enemy: 'all use of external plans or devices (apparatus) instead of development of the inherent inner powers or talents - or even the use of these talents with the corrupted motive of dominating: bulldozing the real world, or coercing other wills. The Machine is our more obvious modern form though more closely related to Magic than is usually recognised.'
 
 
 
