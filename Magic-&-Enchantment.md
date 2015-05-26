@@ -19,9 +19,9 @@ The magic of the Enemy: 'all use of external plans or devices (apparatus) instea
 
 **Letter 155**: Tolkien introduces the medieval distinction between *magia* and *goeteia*. 
 
-He acknowledges that the distinction can be used to distinguish good from bad magic (with goeteia = necromancy, calling on evil spirits - think: the Necromancer); but his intention is rather to differentiate between **magic** and **enchantment** (with both Elves and the Enemy using both).
+The distinction can be used to distinguish good from bad magic (with goeteia = necromancy, calling on evil spirits - think: the Necromancer); but his intention is rather to differentiate between **magic** and **enchantment** (with both Elves and the Enemy using both).
 
-Sauron employs both "goetic deceits" (i.e. enchantment) in order to terrify and subjugate; magic  "that produces real effects in the physical world" in order to bulldoze people and things.
+Sauron employs both "goetic deceits" (enchantment) in order to terrify and subjugate; magic "that produces real effects in the physical world" in order to bulldoze people and things.
 
 Gandalf and the Elves use *magia* (sparingly) to produce real results (like fire in a wet faggot) for specific beneficent purposes. 
 
