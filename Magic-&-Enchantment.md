@@ -9,9 +9,7 @@ But the Elves are there (in my tales) to demonstrate the difference.
 
 **[Elvish] 'magic' is Art**, delivered from many of its human limitations: more effortless, more quick, more complete (product, and vision in unflawed correspondence). And its object is Art not Power, sub-creation not domination and tyrannous re-forming of Creation. 
 
-The 'Elves' are 'immortal', at least as far as this world goes: and hence are concerned rather with the griefs and burdens of deathlessness in time and change, than with death. 
-
-The Enemy in successive forms is always 'naturally' concerned with sheer Domination, and so the Lord of magic and machines; but the problem: that this frightful evil can does arise from an apparently good root, the desire to benefit the world and others - speedily and according to the benefactor's own plans - is a recurrent motive.
+The Enemy in successive forms is always 'naturally' concerned with sheer Domination, and so the Lord of magic and machines...
 
 The magic of the Enemy: 'all use of external plans or devices (apparatus) instead of development of the inherent inner powers or talents - or even the use of these talents with the corrupted motive of dominating: bulldozing the real world, or coercing other wills. The Machine is our more obvious modern form though more closely related to Magic than is usually recognised.'
 
