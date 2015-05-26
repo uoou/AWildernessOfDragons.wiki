@@ -24,7 +24,7 @@ Magic in LoTR "is not to be come by by 'lore' or spells; but is an inherent powe
 
 ***
 
-Magic is to enchantment what sight is to words. This seems to be the basic thesis emerging from these pages. 
+Tentative thesis (*it already appears faulty!*): Magic is to enchantment what sight is to words. This seems to be the basic thesis emerging from these pages. 
 
 Tolkien in 'On Fairy Stories' identifies enchantment as an Elvish art at the center of what fairy *stories* are all about. Enchantment is about words and stories.
 
