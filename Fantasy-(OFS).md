@@ -1,4 +1,5 @@
-### 'Fantasy', section from 'On Fairy-Stories'; lecture delivered in 1939 (emphases added).
+### 'Fantasy', section from 'On Fairy-Stories'
+A lecture delivered in 1939 (emphases added).
 
 >'To make a Secondary World... will certainly demand a special skill, a kind of elvish craft.
 
