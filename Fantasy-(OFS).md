@@ -2,11 +2,11 @@
 
 >'To make a Secondary World... will certainly demand a special skill, a kind of elvish craft.
 
->'We need a word for this elvish craft... Magic should be reserved for the operations of the Magician. Art is the human process that produces by the way (it is not its only or ultimate object) Secondary Belief. Art of the same sort, if more skilled and effortless, the elves can also use... but the more potent and specially elvish craft I will, for lack of a less debatable word, call Enchantment.'
+>'We need a word for this elvish craft... Magic should be reserved for the operations of the Magician. Art is the human process that produces by the way (it is not its only or ultimate object) Secondary Belief. Art of the same sort, if more skilled and effortless, the elves can also use... but the more potent and specially elvish craft I will, for lack of a less debatable word, call **Enchantment**.'
 
 >'To the elvish craft, Enchantment, Fantasy aspires...' 
 
-'Enchantment produces a Secondary World into which both designer and spectator can enter... in its purity it is artistic in desire and purpose. Magic produces, or pretends to produce, an alteration in the Primary World... it is not an art but a technique; its desire is *power* in this world, domination of things and wills.'
+'**Enchantment produces a Secondary World** into which both designer and spectator can enter... in its purity it is artistic in desire and purpose. **Magic produces, or pretends to produce, an alteration in the Primary Worl**d... it is not an art but a technique; its desire is *power* in this world, domination of things and wills.'
 
 'In human [not elf?] art Fantasy is a thing best left to words, to true literature...'
 
