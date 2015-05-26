@@ -7,7 +7,7 @@ A lecture delivered in 1939 (emphases added).
 
 >'To the elvish craft, Enchantment, Fantasy aspires...' 
 
-**Magic produces, or pretends to produce, an alteration in the Primary World**... it is not an art but a technique; its desire is *power* in this world, domination of things and wills.'
+**Magic** produces, or pretends to produce, an **alteration in the Primary World**... it is not an art but a technique; its desire is *power* in this world, domination of things and wills.'
 
 '**Enchantment produces a Secondary World** into which both designer and spectator can enter... in its purity it is artistic in desire and purpose. 
 
