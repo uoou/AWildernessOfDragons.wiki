@@ -1,6 +1,6 @@
 (As JLB prompts) Foresight is related to far sight. 
 
-The difference? In my opinion (which is up for revision) it is a bit more 'elvishy' than far-sight. That Frodo engages in it (below) is a token of his elevated status (soon to head out West on a boat...). Galadriel's mirror seems key: whereas the palantíri are elvish made by used by mortal men and do far-sight, Galadriel's mirror remains in Elvish hands, and does fore-sight.
+The difference? In my opinion (which is up for revision) it is a bit more 'elvishy' than far-sight. That Frodo engages in it (below) is a token of his elevated status (soon to head out West on a boat...). Galadriel's mirror seems key: like the palantíri it is Elvish made. But while the palantíri are *used* by mortal men and do far sight, the mirror is used by an Elf queen, and does fore sight.
 
 
 Frodo to Sam, FotR, 'The Grey Havens':  
