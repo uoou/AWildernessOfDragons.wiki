@@ -11,9 +11,7 @@ A listing of all the different instances of 'far seeing' found in Middle-earth (
 
 What is missing? Are there further instances from the earlier ages (the above are all from LoTR)? (Sections below to be filled in...)
 
-[JLB] Do we include "foresightedness" with "far-seeing"? As an example:
-
-_And also you have Rose, and Elanor; and Frodo-lad will come, and Rosie-lass, and Merry, and Goldilocks, and Pippin; and perhaps more that I cannot see . Your hands and your wits will be needed everywhere. You will be the Mayor, of course, as long as you want to be, and the most famous gardener in history; and you will read things out of the Red Book, and keep alive the memory of the age that is gone, so that people will remember the Great Danger and so love their beloved land all the more. And that will keep you as busy and as happy as anyone can be, as long as your part of the Story goes on._ [Frodo to Sam, FotR, 'The Grey Havens]
+[JLB] Do we include "foresightedness" with "far-seeing"? [SJC]: I hived it off to a separate [Wiki page](https://github.com/uoou/AWildernessOfDragons/wiki/Foresight).
 
 ###<a name="palan"></a>Palantíri
 The Palantiri could not show falsehoods. Yet it seems that Sauron was able somehow to show only what he wished Denethor and Saruman to see. In this way he was able to darken their hearts and give them a false sense of no remaining hope through visions of half truths. 
