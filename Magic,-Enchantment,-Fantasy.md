@@ -39,7 +39,7 @@ Magic in LoTR "is not to be come by by 'lore' or spells; but is an inherent powe
 
 ***
 
-### From 'On Fairy-Stories'
+**From 'On Fairy-Stories'**  
 A lecture delivered in 1939 (emphases added).
 
 >'To make a Secondary World... will certainly demand a special skill, a kind of elvish craft.
@@ -62,7 +62,7 @@ Fantasy: 'a higher form of Art, indeed the most nearly pure form, and so (when a
 
 ***
 
-Tentative thesis (*it already appears faulty!*): Magic is to enchantment what sight is to words. 
+**Tentative thesis** (*it already appears faulty!*): Magic is to enchantment what sight is to words. 
 
 Tolkien in 'On Fairy Stories' identifies enchantment as an Elvish art at the center of what fairy *stories* are all about. Enchantment is about words and stories.
 
