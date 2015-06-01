@@ -1,7 +1,8 @@
-[Letter 131]  
-[Letter 155]
-[*On Fairy Stories*]
-[Tentative thesis]
+[Letter 131]()  
+[Letter 155]()  
+[*On Fairy Stories*]()  
+[Tentative thesis]()  
+
 
 **Letter 131**: Elvish magic = art = sub-creation; Evil magic = the machine = re-forming of Creation:
 
