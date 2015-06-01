@@ -1,3 +1,8 @@
+[Letter 131]  
+[Letter 155]
+[*On Fairy Stories*]
+[Tentative thesis]
+
 **Letter 131**: Elvish magic = art = sub-creation; Evil magic = the machine = re-forming of Creation:
 
 'I have not used 'magic' consistently, and indeed the Elven-queen Galadriel is obliged to remonstrate with the Hobbits on their confused use of the word both for the devices and operations of the Enemy, and for those of the Elves. I have not, because there is not a word for the latter (since all human stories have suffered the same confusion). 
