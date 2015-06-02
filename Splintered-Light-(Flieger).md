@@ -37,9 +37,9 @@ T.'s approach in *The Silmarillion* 'is to first restore to words their primal u
 By making light a tangible reality and putting it into the hands of a succession of sub-creators, Tolkien has invited his readers to experience the newly created world of Eä as Barfield suggested that it was experienced originally. What we might be tempted to separate into levels of meaning - literal, metaphoric, symbolic - is here presented as a vital whole... This is essentially a mythic mode of thought; and in a world where such a mode is no longer dominant, we must call it 'fantasy'.
 
 
-### Chapter 8: A Disease of Mythology
+### Chapter 11: amazing wine and cellar doors
 
-
+'... it is possible to show that in more or less general terms there is in Tolkien's fictive world a clear correlation between what happens to light and what happens to language.'
 
 
 
