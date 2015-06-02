@@ -20,6 +20,25 @@ Flieger concludes her chapter by arguing that, following Bartlett's idea of an a
 
 
 ### Chapter 5: Fantasy and Phenomena
+The theme of original identity of light and word continued: 'phenomena and fantasy, related kinds of appearance, can be revealed by light or by word and perhaps in an earlier, more unified sense, by light *as* word, at once the instrument and expression of humankind's perception of the world.'
+
+'Both light and word, then, as Tolkien sees them, can be instruments of sub-creation.'
+
+So Tolkien can be seen as addressing the same process as Barfield: 'Humankind, splintering light to many hues and splintering original perception into many concepts and words, is using fantasy to particularize and make manifest fragments of original truth.'
+
+
+### Chapter 6: Splintered Light and Splintered Being
+
+T.'s approach in *The Silmarillion* 'is to first restore to words their primal unity of concept and then to set up a progressive fragmentation of both word and percept... His technique is to confer literality on what would in the primary world be called metaphor and then to illustrate the process by which the literal becomes metaphoric.'
+
+
+### Chapter 7: Theme and Variations
+
+By making light a tangible reality and putting it into the hands of a succession of sub-creators, Tolkien has invited his readers to experience the newly created world of Eä as Barfield suggested that it was experienced originally. What we might be tempted to separate into levels of meaning - literal, metaphoric, symbolic - is here presented as a vital whole... This is essentially a mythic mode of thought; and in a world where such a mode is no longer dominant, we must call it 'fantasy'.
+
+
+### Chapter 8: A Disease of Mythology
+
 
 
 
