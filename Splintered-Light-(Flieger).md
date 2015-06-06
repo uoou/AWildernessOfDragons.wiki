@@ -5,7 +5,7 @@
 
 'Saving the *Beowulf poet, Barfield's theory of the interdependence of myth and language is the primary influence on Tolkien's mythos.' 
 
-[Note: Flieger does not quote this line, but Bartlett in *Poetic Diction*: "Mythology is the ghost of concrete meaning."]  
+[Note: Flieger does not quote this line, but this statement from Bartlett's *Poetic Diction* seems to give its kernel: "Mythology is the ghost of concrete meaning."]  
 
 
 Flieger quotes T. in a letter of 1937 that refers to a line from *The Hobbit* as a mythological way of referring to Barfield's linguistic philosophy. The line in question describes Bilbo's response to his first sight of Smaug's treasure: 
