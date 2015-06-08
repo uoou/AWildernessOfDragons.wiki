@@ -115,7 +115,7 @@ Frodo eventually removes the ring.  And shortly after this, Aragorn ascends the 
 
 Finally, we know that the Ring enhances one's own inherent abilities.
 
->The chief power (of all the rings alike) was the prevention or slowing of _decay_ (i.e., 'change' viewed as a regrettable thing), the preservation of what is desired or loved, or its semblance -- this is more or less an elvish motive. But also they enhanced the natural powers of a possessor -- thus approaching 'magic', a motive easily corruptible into evil, a lust for domination.
+>The chief power (of all the rings alike) was the prevention or slowing of _decay_ (i.e., 'change' viewed as a regrettable thing), the preservation of what is desired or loved, or its semblance -- this is more or less an elvish motive. But also they enhanced the natural powers of a possessor -- thus approaching 'magic', a motive easily corruptible into evil, a lust for domination. ['Letters', no. 131]
 ...
 >[Hobbits] are quick of hearing and sharp-eyed. [Fellowship of the Ring, 'Prologue', 'Concerning Hobbits']
 
