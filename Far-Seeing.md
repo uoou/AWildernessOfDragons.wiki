@@ -50,6 +50,12 @@ But are you sure you meant 155? I've just read it and can't seem to correlate it
 ###<a name="ring"></a>The Ring  
 Frodo sitting on the High Seat at Amon Hen
 
+Frodo was able to see to great distances and in great detail (relatively speaking) whilst seated at Amon Hen, the Seat of Seeing. How much of this was down to the Ring? Did the seat itself confer 'far-sight'?
+
+Amon Hen sat upon the West bank of Anduin whilst Amon Lhaw sat upon the East bank. The river was narrow enough at Rauros that both hills could be viewed essentially simultaneously.  At the very least, both hills could be seen from the same position without needing to move ones body closer to one hill or the other.
+
+>'Behold Tol Brandir!' said Aragorn, pointing south to the tall peak. 'Upon the left stands Amon Lhaw, and upon the right is Amon Hen, the Hills of Hearing and of Sight.' [Fellowship of the Ring, 'The Great River']
+
 **Letter 131**: The Elves of the Second Age 'came their nearest to falling to 'magic' and machinery. With the aid of Sauron's lore they made *Rings of Power*.... The chief power (of all the rings alike) was the prevention or slowing of *decay* (i.e. 'change' viewed as a regrettable thing), the preservation of what is desired or loved, or its semblance - this is more or less an Elvish motive. But also they enhanced the natural powers of a possessor - thus approaching 'magic', a motive easily corruptible into evil, a lust for domination. And finally they had other powers, more directly derived from Sauron ('the Necromacer'...): such as rendering invisible the material body, and making things of the invisible world visible.  
 .... Sauron made One Ring, the Ruling Ring that countained the powers of all the others, and controlled them, so that its wearer could **see the thoughts** of all those that used the lesser rings... [emphasis added]
 
