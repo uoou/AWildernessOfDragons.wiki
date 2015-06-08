@@ -94,7 +94,7 @@ Here, we are given great detail of what Frodo is shown. War; strife; lands aflam
 
 Yet Frodo also sees Minas Tirith and has a glimmer of hope. Granted, his hope is short-lived, as his attention is immediately diverted _against his will_. He is forced to look instead upon Barad-dûr and his hope is lost.
 
-The narrator even sets up the description of Barad-dûr in juxtaposition to Minas Tirith as an almost mirror-image kind of presentation. It is bigger, darker, stronger. You see light? Let me show you dark. You see strong walls and battlements? Let me show you walls upon walls; battlements upon battlements.
+The narrator even sets up the description of Barad-dûr in juxtaposition to Minas Tirith as an almost mirror-image kind of presentation. It is bigger, darker, stronger. You see light? Let me show you darkness. You see strong walls and battlements? I'll show you walls upon walls; battlements upon battlements.
 
 * Minas Tirith is beautiful. It is white-walled; Barad-dûr is black and has wall upon wall.
 * Minas Tirith is many-towered; Barad-dûr has a tower of adamant
@@ -103,11 +103,11 @@ The narrator even sets up the description of Barad-dûr in juxtaposition to Mina
 * Minas Tirith has its battlements which glittered with steel. Barad-dûr has battlement upon battlement.
 * Minas Tirith has its turrets which were bright with many banners. Barad-dûr has its gate of steel.
 
-So who has drawn Frodo's eye away from hope? Who has shown him the horrible inevitability that is Barad-dûr? Sauron seems the only real possibility here, and this seems to be confirmed when, in the next paragraph, Frodo becomes aware of the gaze of Sauron's eye.
+So who has drawn Frodo's eye away from hope? Who has shown him the horrible insurmountability that is Barad-dûr? Sauron seems the only real possibility here, and this seems to be confirmed when, in the next paragraph, Frodo becomes aware of the gaze of Sauron's eye.
 
 >And suddenly he felt the Eye. There was an eye in the Dark Tower that did not sleep. he knew that it had become aware of his gaze. A fierce eager will was there.
 
-This corruption of truth or erosion of hope is a recurring theme with Tolien. We see it with Denethor and Saruman's use of the Palantiri, and we see it as far back even as Hurin sat upon the high chair being forced to view the world through the eyes of Melkor.
+This corruption of truth or erosion of hope is a recurring theme with Tolkien. We see it with Denethor and Saruman's use of the Palantiri, and we see it as far back even as Hurin sat upon the high chair being forced to view the world through the eyes of Melkor.
 
 But Frodo is not alone. He soon hears a voice in his head, telling him to take the ring off...calling him a 'fool'. This can only be Gandalf. Indeed Gandalf confirms this when he recounts his rescue by Gwahir the Windlord...and when he shortly thereafter sat in a high place and strove with the Dark Tower', thus rescuing Frodo from nearly revealing himself to the Enemy. 
 
