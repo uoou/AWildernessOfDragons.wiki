@@ -48,7 +48,7 @@ But are you sure you meant 155? I've just read it and can't seem to correlate it
 
 
 ###<a name="ring"></a>The Ring  
-Frodo sitting on the High Seat at Amon Hen
+[Frodo sitting on the High Seat at Amon Hen]
 
 Frodo was able to see to great distances and in great detail (relatively speaking) whilst seated at Amon Hen, the Seat of Seeing. How much of this was down to the Ring? Did the seat itself confer 'far-sight'?
 
