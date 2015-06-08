@@ -65,7 +65,7 @@ Later, we see more evidence of the close proximity of the two hills, when Aragor
 Frodo then drw the elf-blade from its sheath. To his dismay, the edges gleamed dimly in the night. 'Orcs!' he said. 'Not very near, and yet too near, it seems.'
 'I feared as much,' said Aragorn. 'But maybe they are not on this side of the River. The light of Sting is faint, and it may point to no more than spies of Mordor roaming on the slopes of Amon Lhaw.' [Fellowship of the Ring, 'The Breaking of the Fellowship']
 
-The close proximity of the two hills, Amon Lhaw and Amon Hen, may be of significance. Their very close geographical proximity may suggest that their history as seats of 'hearing' and 'seeing' (respectively) may have nothing whatsoever to do with their location. Amon Hen is hardly any better-placed for giving grand views than Amon Lhaw is for providing clear sound. Yet these locations are clearly known enough for being places of watching that their respective names suggest significance.
+The close proximity of the two hills, Amon Lhaw and Amon Hen, may be of significance. Their very close geographical proximity may suggest that their history as seats of 'hearing' and 'seeing' (respectively) may have nothing whatsoever to do with their location. Amon Hen is hardly any better-placed for giving grand views than Amon Lhaw is for providing clear sound. Yet these locations are clearly known enough for being places of listening and watching that their respective names suggest significance.
 
 Aragorn himself knows of the historical significance with regards to visual aid from Amon Hen.
 
