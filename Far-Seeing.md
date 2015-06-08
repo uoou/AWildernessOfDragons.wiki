@@ -56,7 +56,7 @@ Amon Hen sat upon the West bank of Anduin whilst Amon Lhaw sat upon the East ban
 
 >'Behold Tol Brandir!' said Aragorn, pointing south to the tall peak. 'Upon the left stands Amon Lhaw, and upon the right is Amon Hen, the Hills of Hearing and of Sight.' [Fellowship of the Ring, 'The Great River']
 
-Later, we see more evidence of the close proximity of the two hills, when Aragorn wakes in the night as they Fellowship camped on the Western shores near Amon Hen.
+Later, we see more evidence of the close proximity of the two hills, when Aragorn wakes in the night as the Fellowship camped on the Western shores near Amon Hen.
 
 >'Why are you waking?' asked Frodo. 'It is not your watch.'
 'I do not know,' answered Aragorn; 'but a shadow and a threat has been growing in my sleep. It would be well to draw your sword.'
