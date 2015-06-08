@@ -52,7 +52,7 @@ But are you sure you meant 155? I've just read it and can't seem to correlate it
 
 Frodo was able to see to great distances and in great detail (relatively speaking) whilst seated at Amon Hen, the Seat of Seeing. How much of this was down to the Ring? Did the seat itself confer 'far-sight'?
 
-Amon Hen sat upon the West bank of Anduin whilst Amon Lhaw sat upon the East bank. The river was narrow enough at Rauros that both hills could be viewed essentially simultaneously.  At the very least, both hills could be seen from the same position without needing to move ones body closer to one hill or the other.
+Amon Hen sat upon the West bank of Anduin whilst Amon Lhaw sat upon the East bank. The river was narrow enough at Rauros that both hills could be viewed essentially simultaneously.  At the very least, both hills could be seen from the same position without needing to move one's body closer to one hill or the other.
 
 >'Behold Tol Brandir!' said Aragorn, pointing south to the tall peak. 'Upon the left stands Amon Lhaw, and upon the right is Amon Hen, the Hills of Hearing and of Sight.' [Fellowship of the Ring, 'The Great River']
 
