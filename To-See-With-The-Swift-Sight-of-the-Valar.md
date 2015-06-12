@@ -2,9 +2,14 @@
 
 >(_Unfinished Tales_, 30)
 
-Here for a moment Tuor is allowed to see the world with the "swift sight of the Valar."  I cannot remember any other mortal having such a vision.  It is one more remarkable thing about Tuor, who will also prove to be the only Man counted among the Firstborn 
+Here for a moment Tuor is allowed to see the world with the "swift sight of the Valar."  I cannot remember any other mortal having such a vision.  It is one more remarkable thing about Tuor, who will also prove to be the only Man counted among the Firstborn.  (He is thus, interestingly, on an opposite trajectory from Luthien)
 
-Note the link between hearing and sight.  hearing preceded sight, just as it did for the Valar in the beginning, very much like the vision Ilúvatar grants the Valar of what they have just sung: 
+>In those days Tuor felt old age creep upon him, and ever a longing for the deeps of the Sea grew stronger in his
+heart. Therefore he built a great ship, and he named it Eärrámë, which is Sea-Wing; and with Idril Celebrindal he set sail into the sunset and the West, and came no more into any tale or song. But in after days it was sung that Tuor alone of mortal Men was numbered among the elder race, and was joined with the Noldor, whom he loved; and his fate is sundered from the fate of Men.
+
+>(_Silmarillion_, 244-45)
+
+Note also the link between hearing and sight in the passage from _Unfinished Tales_.  hearing preceded sight/vision here, just as it did for the Valar in the beginning, very much like the vision Ilúvatar grants the Valar of what they have just sung: 
 
 >But when they were come into the Void, Ilúvatar said to them: 'Behold your Music!' And he showed to them a vision, giving to them sight where before was only hearing; and they saw a new World made visible before them, and it was globed amid the Void, and it was sustained therein, but was not of it. And as they looked and wondered this World began to unfold its history, and it seemed to them that it lived and grew. And when the Ainur had gazed for a while and were silent, Ilúvatar said again: 'Behold your Music! This is your minstrelsy; and each of you shall find contained herein, amid the design that I set before you, all those things which it may seem that he himself devised or added. And thou, Melkor, wilt discover all the secret thoughts of thy mind, and wilt perceive that they are but a part of the whole and tributary to its glory.'
 
@@ -41,13 +46,15 @@ But keep also keep in mind that this may not always be so:
 
 There are no doubt other relevant passages which I haven't tracked down yet.  I am keen to look at anything that talks about Manw&euml; and his powers of sight, as well as his Eagles. But I haven't gotten there yet. 
 
-The source of this information about _The Ainulindal&euml;_ seems to be the Valar themselves, (?) possibly supplemented by speculation among the Eldar.  Here's the whole last paragraph of _The Ainulindal&euml;_:
+The source of the information in _The Ainulindal&euml;_ seems to be the Valar themselves, (?) possibly supplemented by speculation among the Eldar.  Here's the whole last paragraph of _The Ainulindal&euml;_:
 
 >Thus began the first battle of the Valar with Melkor for the dominion of Arda; and of those tumults the Elves
 know but little. For what has here been declared is come from the Valar themselves, with whom the Eldalië spoke in the land of Valinor, and by whom they were instructed; but little would the Valar ever tell of the wars before the coming of the Elves. Yet it is told among the Eldar that the Valar endeavoured ever, in despite of Melkor, to rule the Earth and to prepare it for the coming of the Firstborn; and they built lands and Melkor destroyed them; valleys they delved and Melkor raised them up; mountains they carved and Melkor threw them down; seas they hollowed and Melkor spilled them; and naught might have peace or come to lasting growth, for as surely as the Valar began a labour so would Melkor undo it or corrupt it. And yet their labour was not all in vain; and though nowhere and in no work was their will and purpose wholly fulfilled, and all things were in hue and shape other than the Valar had at first intended, slowly nonetheless the Earth was fashioned and made firm. And thus was the habitation of the Children of Ilúvatar established at the last in the Deeps of Time and amidst the innumerable stars.
 
 >(_Silmarillion_, 22)
 
-Query: why do the Valar find the sound of the sea disquieting?  If the sound of their music is best preserved in the sound of water, as the Eldar claim, then they are just hearing an echo of their own thoughts and voices.  Why would that cause "a great unquiet"?  I have been intending to work this bit through myself, but there's no reason not to consider it here as well. 
+Query: why do the Valar find the sound of the sea disquieting?  If the sound of their music is best preserved in the sound of water, as the Eldar claim, then they are just hearing an echo of their own thoughts and voices.  Why would that cause "a great unquiet"?  I have been intending to work this bit through myself, but there's no reason not to consider it here as well, since it's seem connected with "the vision thing." You might call it "dissonant cognition," to reverse the prhasing of the standard phenomenon, or perhaps "dissonant vision." Or does the sea just give everyone _Sehnsucht_?
 
-Warning: The text I have included here has been cut and pasted in from a pdf, in which I have detected (and corrected) some errors. There may be more I haven't caught.
+I'll post more as I think of it/come to it.
+***
+Warning: The text of _The Silmarillion_ I have included here has been cut and pasted in from a pdf, in which I have detected (and corrected) some errors. There may be more I haven't caught.
