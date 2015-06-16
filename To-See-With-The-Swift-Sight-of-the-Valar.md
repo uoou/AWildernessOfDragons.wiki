@@ -59,7 +59,7 @@ Query: why do the Valar find the sound of the sea disquieting?  If the sound of 
 
 I am unconvinced by my own argument, mind you. It seems contradictory. Why would they come to terms with the discord of Melkor in the Music but not with the struggle with Melkor in reality? Perhaps it's a case of "Nobody told us it would be this hard."
 
-But again...pure speculation.
+But again...pure speculation.[/JLB]
 
 I'll post more as I think of it/come to it.
 ***
