@@ -55,6 +55,12 @@ know but little. For what has here been declared is come from the Valar themselv
 
 Query: why do the Valar find the sound of the sea disquieting?  If the sound of their music is best preserved in the sound of water, as the Eldar claim, then they are just hearing an echo of their own thoughts and voices.  Why would that cause "a great unquiet"?  I have been intending to work this bit through myself, but there's no reason not to consider it here as well, since it's seem connected with "the vision thing." You might call it "dissonant cognition," to reverse the prhasing of the standard phenomenon, or perhaps "dissonant vision." Or does the sea just give everyone _Sehnsucht_?
 
+[JLB] Pure speculation: perhaps we can interpret their disquiet as a longing for the simpler days of the music. In the music, their task was eventually 'achieved' in a 'vision'. Yes, Melkor sewed discord but this added to the theme ultimately, per Eru's infamous words, which I need not repeat here. We all know them. But once they tried to move from the vision to reality, they struggled and strove for mastery of the reality with Melkor (per your excellently cited passage above). And if the music of the Valar is captured in the sound of the sea, perhaps hearing it makes one long for a simpler time when everything 'just worked'.
+
+I am unconvinced by my own argument, mind you. It seems contradictory. Why would they come to terms with the discord of Melkor in the Music but not with the struggle with Melkor in reality? Perhaps it's a case of "Nobody told us it would be this hard."
+
+But again...pure speculation.
+
 I'll post more as I think of it/come to it.
 ***
 Warning: The text of _The Silmarillion_ I have included here has been cut and pasted in from a pdf, in which I have detected (and corrected) some errors. There may be more I haven't caught.
