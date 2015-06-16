@@ -100,26 +100,46 @@ Tom called the conies out, till the sun was sinking.
 
 
 Then Tom went away. Rain began to shiver, 
+
 round rings spattering in the running river. 
+
 Clouds passed, hurrying drops were falling helter-skelter;   	45
+
 old Tom Bombadil crept into a shelter. 
 
+
 Out came Badger-brock with his snowy forehead 
+
 and his dark blinking eyes. In the hill he quarried 
+
 with his wife and many sons. By the coat they caught him, 
+
 pulled him inside the hole, down their tunnels brought him.  	50
 
-nside their secret house, there they sat a-mumbling: 
+
+Inside their secret house, there they sat a-mumbling: 
+
 ‘Ho! Tom Bombadil, where have you come tumbling, 
+
 bursting in the front-door? Badgerfolk have caught you: 
+
 you’ll never find it out, the way that we have brought you!’ 
 
+
+
 ‘Now, old Badger-brock, do you hear me talking?	55
+
 You show me out at once! I must be a-walking. 
+
 Show me to your backdoor under briar-roses; 
+
 then clean grimy paws, wipe your earthy noses! 
+
 Go back to sleep again on your straw pillow 
+
 like fair Goldberry and Old Man Willow!’ 		60
+
+
 
 Then all the Badgerfolk said ‘We beg your pardon!’ 
 showed Tom out again to their thorny garden, 
