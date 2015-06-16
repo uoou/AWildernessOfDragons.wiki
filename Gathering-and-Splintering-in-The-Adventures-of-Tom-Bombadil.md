@@ -142,35 +142,65 @@ like fair Goldberry and Old Man Willow!’ 		60
 
 
 Then all the Badgerfolk said ‘We beg your pardon!’ 
+
 showed Tom out again to their thorny garden, 
+
 went back and hid themselves a-shivering and a-shaking, 
+
 blocked up all their doors, earth together raking. 
 
+
+
 Old Tom Bombadil hurried home to supper, 	65
+
 unlocked his house again, opened up the shutter, 
+
 let in the setting sun in the kitchen shining, 
+
 watched stars peering out and the moon climbing.
 
+
+
 Dark came under Hill. Tom, he lit a candle, 
+
 up-stairs creaking went, turned the door handle. 	70
+
 ‘Hoo! Tom Bombadil, I am waiting for you 
+
 just here behind the door! I came up before you. 
+
 You’ve forgotten Barrow-wight dwelling in the old mound 
+
 up there a-top the hill with the ring of stones round. 
+
 He’s got loose to-night: under the earth he’ll take you!	75 
+
 Poor Tom Bombadil, pale and cold he’ll make you!’ 
 
+
+
 ‘Go out! Shut the door, and don’t slam it after! 
+
 Take away gleaming eyes, take your hollow laughter! 
+
 Go back to grassy mound, on your stony pillow 
+
 lay down your bony head, like Old Man Willow, 	80
+
 like young Goldberry, and Badgerfolk in burrow! 
+
 Go back to buried gold and forgotten sorrow!’ 
 
+
+
 Out fled Barrow-wight, through the window flying, 
+
 through yard, over wall, up the hill a-crying, 	85
+
 past white drowsing sheep, over leaning stone-rings, 
+
 back under lonely mound, rattling his bone-rings. 
+
 
 Old Tom Bombadil lay upon his pillow 
 sweeter than Goldberry, quieter than the Willow,
