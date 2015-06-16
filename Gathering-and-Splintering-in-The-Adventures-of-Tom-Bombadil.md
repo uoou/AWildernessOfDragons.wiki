@@ -203,50 +203,94 @@ back under lonely mound, rattling his bone-rings.
 
 
 Old Tom Bombadil lay upon his pillow 
+
 sweeter than Goldberry, quieter than the Willow,
+
 snugger than Badgerfolk, or the barrow-dwellers; 	90
+
 slept like a humming-top, snored like a bellows. 
 
+
 He woke up in morning-light, whistled like a starling, 
+
 sang ‘come, derry-dol, merry-dol, my darling!’; 
+
 clapped on his battered hat, boots and coat and feather, 
+
 opened the window wide to the sunny weather. 	95
 
+
+
 Old Tom Bombadil was a clever fellow; 
+
 bright blue his jacket was, and his boots were yellow. 
+
 None ever caught old Tom, walking in the meadows 
+
 winter and summer-time, in the lights and shadows, 
+
 down dale, over hill, jumping over water — 		100
+
 but one day Tom he went and caught the River-daughter, 
+
 in green gown, flowing hair, sitting in the rushes, 
+
 an old song singing fair to birds upon the bushes. 
 
+
 He caught her, held her fast! Water-rats went scuttering, 
+
 reeds hissed, herons cried; and her heart was fluttering. 	105
+
 Said Tom Bombadil: ‘Here’s my pretty maiden! 
+
 You shall come home with me! The table is all laden: 
+
 yellow cream, honeycomb, white bread and butter; 
+
 roses at window-pane peeping through the shutter. 
+
 You shall come under Hill — never mind your mother 	110
+
 in her deep weedy pool: there you’ll find no lover!’
 
+
+
 Old Tom Bombadil had a merry wedding 
+
 crowned all in buttercups, his old feather shedding; 
+
 his bride with forgetmenots and flaglilies for garland, 
+
 robed all in silver-green. He sang like a starling, 		115
+
 hummed like a honeybee, lilted to the fiddle, 
+
 clasping his river-maid round her slender middle. 
 
+
 Lamps gleamed within his house, and white was the bedding; 
+
 in the bright honey-moon Badgerfolk came treading, 
+
 danced down under Hill, and Old Man Willow 		120
+
 tapped, tapped at window-pane, as they slept on the pillow; 
+
 on the bank in the reeds Riverwoman sighing 
+
 heard old Barrow-wight in his mound crying.
 
+
 Old Tom Bombadil heeded not the voices, 
+
 taps, knocks, dancing feet, all the nightly noises; 		125
+
 slept till the sun arose, then sang like a starling: 
+
 ‘Hey! come, derry-dol, merry-dol, my darling!’ 
+
 sitting on the doorstep chopping sticks of willow, 
+
 while fair Goldberry combed her tresses yellow.
+
