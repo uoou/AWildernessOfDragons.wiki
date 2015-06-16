@@ -1,5 +1,6 @@
+Some thoughts occurred to me in connection with magic being at least in part about gathering what is splintered or scattered and imposing some kind of order upon it.  I don't have the time to do a detailed analysis of the poem, but I think there is something here. Each of the creatures who waylay Tom is acting in a chaotic or unnatural manner -- they should not be waking and Tom tell them each to go back to sleep. Even the way he commands them is metrical, the most organized form of speech which gathers the power of words to focus them on a particular meaning or end. The power of his ordered words restores order to nature, and this restoration is emphasized by the most significant gathering of marriage, which marks the happy ending and restoration of order in fairy tale and comedy. And finally the river daughter, the first to challenge Tom, is within the house, seeming to enjoy the new order in her life. She has been separated from her murderous mother and tamed. 
 
-
+It does not matter to this point whether this Tom and the Tom of LotR are the same, or what Tom's identity is.  Anyway, here's the poem. 
 
 > Old Tom Bombadil was a merry fellow; 
 
