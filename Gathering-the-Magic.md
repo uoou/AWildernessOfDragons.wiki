@@ -1,0 +1,8 @@
+I am going to use this page to begin putting together texts and thoughts on magic as "gathering." I'll be adding to it a bit at a time.  I'll number each contribution in order to help separate them from each other.  I anticipate that my perspective will evolve as I move through the evidence.
+
+
+***
+
+                                                       (1)
+
+My first thought was to consider what difference there is, if any, between the magic that we see and which is identified as such and what Iluvatar and the Valar do before the beginning of the world.  It may be my religious upbringing makes me reluctant to use the word "magic" to describe creation itself, but "magic" just didn't seem the right word.  The more I thought about it, the more I think it may be a matter of perspective, as in Galadriel's comments on what Sam calls "elf-magic." She is not entirely clear about what he means by that phrase.  That in term made me think of Arthur C Clarke's Law about magic and technology -- that "any sufficiently advanced technology is indistinguishable from magic." Two points -- I would substitute "power" for "technology" in our context, and stress the importance of perspective.  To Sam Galadriel's power is exactly what he calls magic, but to her it is not. In the same way, the powers of the Ainur (to include both Valar and Maiar) seem magical from a perspective that cannot comprehend them in any other way.  Next I'll begin to look at some of the passages describing this power, and we'll see where it leads us and if it can be properly integrated with the magic/power we see elsewhere.
