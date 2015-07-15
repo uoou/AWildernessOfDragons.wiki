@@ -34,7 +34,7 @@ p.25:"Tolkien's close familiarity with Old English and Old Norse would have made
 
 (Ch.2: A Remembrance that Never Dies)
 
-pgs.35-36: [emphasis added] _The Duchess's notion of humanity as "links in an endless chain," "little bags of remembrance that never dies" recalls Tolkien's treatment of his own Elves, immortal, endlessly reborn, **keeping alive among themselves their memory of one another, their history, and the history of Middle-earth.**_
+pgs.35-36: [emphasis added] _[The Duchess's] notion of humanity as "links in an endless chain," "little bags of remembrance that never dies" recalls Tolkien's treatment of his own Elves, immortal, endlessly reborn, **keeping alive among themselves their memory of one another, their history, and the history of Middle-earth.**_
 
 Could the _Red Book_ therefore be considered as an extension of the Elve's own keeping of their history? Or if not an extension, at least a _hobbitish_ variation on the same theme?
 
