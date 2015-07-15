@@ -33,6 +33,7 @@ p.23: ref. to Tolkien's early story “The Weaving of the Days and Months and Ye
 p.25:"Tolkien's close familiarity with Old English and Old Norse would have made him aware of such a perception of time, and it is safe to assume the same impulse that inclined him toward their worldview -- artistically and emotionally if not logically and rationally. Thus the idea of time as not just a linear progression but as a cycle, a "turning or £return," was a philosophical concept with which Tolkien was comfortable on mythic as well as on purely philological grounds. Philosophically, it is not unlike the Eastern idea of reincarnation, with the concept of the soul's return to embodiment through a succession of lives."
 
 (Ch.2: A Remembrance that Never Dies)
+
 pgs.35-36: [emphasis added] _The Duchess's notion of humanity as "links in an endless chain," "little bags of remembrance that never dies" recalls Tolkien's treatment of his own Elves, immortal, endlessly reborn, **keeping alive among themselves their memory of one another, their history, and the history of Middle-earth.**_
 
 Could the _Red Book_ therefore be considered as an extension of the Elve's own keeping of their history? Or if not an extension, at least a _hobbitish_ variation on the same theme?
