@@ -33,6 +33,9 @@ Using these two examples of Entish syntax, we can shed light on what Treebeard m
 If this is not exactly time-travel, it is at least (as Tolkien demonstrates) a good beginning. In the word-lists and syntax of the Errols and Loudham, in the long and mellifluous nouns of the Ents, and in the morphology and etymology of Tolkien's own studies, language is seen as more than simply a means of communication. It is memory--it is a vehicle by which the past and present can come together and occupy the same space.
 
 Works Cited:
+
 Flieger, Verlyn. _A Question of Time: J.R.R. Tolkien's Road to Faërie_. Kent, Ohio: Kent State UP, 1997. Print.
+
 Tolkien, J. R. R. _The Two Towers; Being the Second Part of The Lord of the Rings_. 2d ed. Boston: Houghton Mifflin, 1965. Print.
+
 Tolkien, J. R. R. _The Return of the King: Being the Third Part of The Lord of the Rings_. 2nd ed. Boston: Houghton Mifflin, 1965. Print.
