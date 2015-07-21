@@ -6,3 +6,4 @@ These jottings will primarily start out as simple clippings, with little or no t
 
 _Distance of time, sheer antiquity and alienness, might later sharpen the edge of the tragedy or the horror [of a scene in a story in which a man is hanged]; but the edge must be there even for the elvish hone of antiquity to whet it._ [OFS, 2014, "Note B", pg 79-80]
 
+_----> OFS study temporarily suspended as I've gifted my copy of Flieger's OFS to a friend and fellow Tolkien Enthusiast from the US, who would otherwise have struggled to find a local copy. _
