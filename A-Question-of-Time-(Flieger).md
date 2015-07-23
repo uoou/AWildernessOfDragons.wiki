@@ -53,7 +53,8 @@ Two pictures of humanity as a moving column are contrasted. In the first, the co
 p.111: “Both in respect of their serial longevity and their hoarding memory, the Elves come close to having their cake and eating it too.”
 p.112: “Tolkien is susceptible to the Elven impulse and yet capable of seeing its fallacy, subject to the confusion of the heart that feels one thing and the head that knows another. And so there is a concealed sting in Lórien's beauty. Its timelessness is not the unspoiled perfection it seems. Rather, that very perfection is its flaw. It is a cautionary picture, closer in kind to the Ring than we'd like to think, shown to us in all its beauty to test if we can let it go.”
 
-Flieger spends a good deal of time exploring the 'debate' between Frodo, Sam, Legolas & Aragorn concerning time in Lórien vs "outside". 
+Flieger spends a good deal of time exploring the 'debate' between Frodo, Sam, Legolas & Aragorn concerning time in Lórien vs "outside".
+ 
 p.90, _"Anyone would think," [Sam] exclaims with some heat, "that time did not count in there!"_ 
 
 p.91, _[Lórien] is isolated from the ordinary world not just by its inaccessibility, but also by that indescribable quality that Sam calls Elven magic and that Tolkien called Fërie--an air of enchantment, an atmosphere, and ambiance._
