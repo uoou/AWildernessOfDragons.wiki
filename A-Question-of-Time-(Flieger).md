@@ -57,6 +57,7 @@ Flieger spends a good deal of time exploring the 'debate' between Frodo, Sam, Le
 p.90, _"Anyone would think," [Sam] exclaims with some heat, "that time did not count in there!"_ 
 
 p.91, _[Lórien] is isolated from the ordinary world not just by its inaccessibility, but also by that indescribable quality that Sam calls Elven magic and that Tolkien called Fërie--an air of enchantment, an atmosphere, and ambiance._
+
 Compare with Emyn Beraid. Both Lórien and Emyn Beraid were 'built' or 'made' or 'crafted' or 'sub-created' by Elven hands. Lórien by the Lady Galadriel and Celeborn, the towers on Emyn Beraid by Gil-galad. Emyn Beraid is used to look to the past...to Valinor...by use of the Palantir. It is also used to house the RBoW, which is a chronicle of the past. Lórien is, perhaps, 'stuck' or 'trapped' in the past...or at least it is not 'advancing' with time into 'the future'.
 
 p.92, _At the hill of Cerin Amroth Frodo feels that he is "in a timeless land that did not fade or change or fall into forgetfulness. When he had gone and passed again into the outer world, still Frodo the wanderer from the Shire would walk there, upon the grass among the 'elanor' and 'niphredil' in fair Lothlórien" ('Fellowship', 365-366)._
