@@ -73,7 +73,7 @@ p.97 _"In that land, maybe," [Frodo] proposes, "we were in a time that has elsew
 
 This sets very definite borders, to Frodo's mind at least, which separate the timeful from the timeless.
 
-p.98 _The issue is not *whether* time counts, but *how* it counts. Elves count time differently. Or rather, they do not count at all, "not for themselves."
+p.98 _The issue is not *whether* time counts, but *how* it counts. Elves count time differently. Or rather, they do not count at all, "not for themselves."_
 
 The elves have no recorded history [I believe] except for that which was written by Bilbo after his visits to Elrond and the elves of Rivendel. Rivendell is known, and Elrond in particular [citation needed] for being a source of wisdom and knowledge. But we are not told of any recorded histories they may keep.  Yet Bilbo's recorded history, and by proxy, Frodo's, contained in the RBoW, is the Elve's history also.
 
