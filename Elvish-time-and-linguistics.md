@@ -34,3 +34,5 @@ Also, wasn't there a name, _Idhril_? But I can't find the etymology for it. [Jer
 ***
 
 Mithril would appear to be another instance of -ril.  I would like to know the source of cenedhril as "mirror."  Is this a word of Tolkien's invention, or a word subsequently created using the elements of Sindarin created by him? [Tom]
+
+And is cenedhril any mirror, or just that of Galadriel? If only the latter, what is the name for a normal mirror?
