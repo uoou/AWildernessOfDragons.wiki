@@ -41,7 +41,8 @@ ____
 
 Simon,
 
-English, Old or Modern, can only do limited things with tense without the use of auxiliary verbs.  
+English, Old or Modern, can only do limited things with tense without the use of auxiliary verbs. 
+ 
 "I teach" and "I taught" are, for example, as far as it can go unaided.  We have the present and the simple past. To make a future tense I need to add an extra verb (shall/will); to make a perfect tense, I need to use a different extra verb (has/have); to make a pluperfect (had); a future perfect (shall/will + have).
 
 And this does not even address the nearly vanished subjunctive, or the old distinction between "am" and "have" as auxiliary verbs, depending on whether the verb being helped is intransitive or transitive (cf. "I am come" with "I have taught.").  German still maintains this distinction, if I remember my German correctly -- Oliver, please correct me if I am wrong. 
@@ -58,7 +59,7 @@ pepaideukso -- I shall have taught (future perfect)
 
 As you can see, Greek builds on a single root, adding elements to alter the tense. Note how -s- can signal the future (future and future perfect); an -e- added to the beginning signals the past; a -k- plus reduplication of the root (-pepaid- from -paid- // the vowel in the first syllable pretty much always weakens into a short e) signals perfect tenses, which stress the completion of the action by a certain point in time rather than its simple performance.  
 
-Note how these elements can be combined, as in the future perfect, where you get the reduplication and the -k- of the perfect tenses (pepaideuk) plus the -s- of the future. The -o- at the end, as you probably guessed, indicates the person of the verb, "I".
+Note how these elements can be combined, as in the future perfect, where you get the reduplication and the -k- of the perfect tenses (pepaideuk-) plus the -s- of the future. The -o- at the end, as you probably guessed, indicates the person of the verb, "I".
 
 I will add that in many, many years of reading Greek I think I ran across the future perfect outside a reference grammar maybe twice.  I included it because, as rare as it is, it does make a good illustration of what we are talking about.
 
