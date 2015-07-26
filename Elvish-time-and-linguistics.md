@@ -14,7 +14,7 @@ Flieger proceeds to elaborate, based on a previously unpublished note by Tolkien
 
 A major influence on Tolkien's view of time is, according to Flieger, Dunne and his "An Experiment With Time" which is the basis of serialism. According to this theory, the linear perception of past, present and future is not the only one open to humans.
 
-Interestingly enough, human cultures (and the languages which give expression to them) do differ with regard to future/past orientation. Cultures which follow Tolkien's "Elvish time" concept include Bantu people groups in sub-Saharan Africa, where the focus of life is on communion with the ancestors, i.e. "facing the past".
+Interestingly enough, human cultures (and the languages which give expression to them) do differ with regard to future/past orientation. **Cultures which follow Tolkien's "Elvish time" concept include Bantu** people groups in sub-Saharan Africa, where the **focus of life is on communion with the ancestor**s, i.e. "facing the past".
 
 Morphologically, this time concept is not visibly embedded in the Elvish languages. Past, present and future are marked on Quenya verbs with the suffixes -ane, -a and -uva respectively, pointing towards the present as a default. (Sindarin grammar is less accessible due to it being more a spoken than a written language and hence less text being available for analysis.)
 
