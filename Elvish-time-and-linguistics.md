@@ -31,9 +31,16 @@ Even individual vocabulary is scarce to point to relations to time. The closest 
 
 I'm no Elvish linguist. But _silmaril_ springs immediately to mind. Also, _Andúril_.
 Also, wasn't there a name, _Idhril_? But I can't find the etymology for it. [Jerry] - Nice! There is an Idril, who is the Elven wife of the mortal Tuor. Again, would be good to know what all these words and names mean!
+
+Also: Nen Cenedril is as the Elvish name for Morrowmere, meaning apparently 'Lake Looking glass' (HOME VI - Return of the Shadow, p. 466 of my edition, note 39)﻿ --> this suggests cenedril is simply the word for mirror, or looking glass, no? 
+
 ***
 
 Mithril would appear to be another instance of -ril.  I would like to know the source of cenedhril as "mirror."  Is this a word of Tolkien's invention, or a word subsequently created using the elements of Sindarin created by him? [Tom]
+
+
+***
+
 
 And is cenedhril any mirror, or just that of Galadriel? If only the latter, what is the name for a normal mirror? (simon)
 
