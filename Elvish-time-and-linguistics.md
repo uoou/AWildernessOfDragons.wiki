@@ -36,3 +36,34 @@ Also, wasn't there a name, _Idhril_? But I can't find the etymology for it. [Jer
 Mithril would appear to be another instance of -ril.  I would like to know the source of cenedhril as "mirror."  Is this a word of Tolkien's invention, or a word subsequently created using the elements of Sindarin created by him? [Tom]
 
 And is cenedhril any mirror, or just that of Galadriel? If only the latter, what is the name for a normal mirror? (simon)
+
+____
+
+Simon,
+
+English, Old or Modern, can only do limited things with tense without the use of auxiliary verbs.  
+"I teach" and "I taught" are, for example, as far as it can go unaided.  We have the present and the simple past. To make a future tense I need to add an extra verb (shall/will); to make a perfect tense, I need to use a different extra verb (has/have); to make a pluperfect (had); a future perfect (shall/will + have).
+
+And this does not even address the nearly vanished subjunctive, or the old distinction between "am" and "have" as auxiliary verbs, depending on whether the verb being helped is intransitive or transitive (cf. "I am come" with "I have taught.").  German still maintains this distinction, if I remember my German correctly -- Oliver, please correct me if I am wrong. 
+
+At or near the opposite end of the spectrum you have Ancient Greek, which has enough different possible verb forms (well over 300) to frighten off a Balrog.  We'll stick with the tenses, and keep it simple, using the active voice, first person singular, and indicative mood, and pick a VERY regular verb:
+
+paideuo -- I teach (present)
+epaideuon -- I was teaching (imperfect)
+paideuso -- I shall teach (future)
+epaideusa -- I taught (aorist)
+pepaideuka -- I have taught (perfect)
+epepaideuke -- I had taught (pluperfect)
+pepaideukso -- I shall have taught (future perfect)
+
+As you can see, Greek builds on a single root, adding elements to alter the tense. Note how -s- can signal the future (future and future perfect); an -e- added to the beginning signals the past; a -k- plus reduplication of the root (-pepaid- from -paid- // the vowel in the first syllable pretty much always weakens into a short e) signals perfect tenses, which stress the completion of the action by a certain point in time rather than its simple performance.  
+
+Note how these elements can be combined, as in the future perfect, where you get the reduplication and the -k- of the perfect tenses (pepaideuk) plus the -s- of the future. The -o- at the end, as you probably guessed, indicates the person of the verb, "I".
+
+I will add that in many, many years of reading Greek I think I ran across the future perfect outside a reference grammar maybe twice.  I included it because, as rare as it is, it does make a good illustration of what we are talking about.
+
+We may also find it interesting in this context that one telling way of referring to the future in Greek is to use the adverb "opisthen," which literally means "from behind." It can refer to an event just chronologically in the future, or to an event is conqsequential and future, i.e., it follows another event because the other event has caused it. The usage is as old as Homer.
+
+So that is a view of the future quite the opposite of what we have in English, and has the virtue of explaining why we can see the past, but not the future. Because it's behind us. I could not say whether it is viewed as coming up from behind us, or whether we are moving backwards into it.
+
+Head spinning yet? This doesn't even scratch the surface of the Greek verbal system.  It has been the ruin of many a poor boy, and, god, I know I'm one. [tom]
