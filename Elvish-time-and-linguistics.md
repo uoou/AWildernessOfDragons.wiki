@@ -25,3 +25,4 @@ Even individual vocabulary is scarce to point to relations to time. The closest 
 *Oliver* (or anyone else): where does the Sindarin name for Galadriel's mirror come from? I think this -ril (glitter) is important. What other words have this ending? [Simon]
 
 I'm no Elvish linguist. But _silmaril_ springs immediately to mind. Also, _Andúril_. [Jerry]
+Also, wasn't there a name, _Idhril_? But I can't find the etymology for it. [Jerry]
