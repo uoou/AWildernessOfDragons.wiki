@@ -18,6 +18,11 @@ Interestingly enough, human cultures (and the languages which give expression to
 
 Morphologically, this time concept is not visibly embedded in the Elvish languages. Past, present and future are marked on Quenya verbs with the suffixes -ane, -a and -uva respectively, pointing towards the present as a default. (Sindarin grammar is less accessible due to it being more a spoken than a written language and hence less text being available for analysis.)
 
+***
+Please help linguistically challenged contributors, like myself (simon): how does pointing to the present as a default compare with English? And with other known human languages? What would it mean for the time concept to be embedded? Does the fact that it is not mean that this 'time concept' was not there at the beginning and at the heart of Tolkien's creation of Elvish language? (Just assume you are talking to a complete moron and spell it out slowly, please).
+
+***
+
 Even individual vocabulary is scarce to point to relations to time. The closest might be Galadriel's mirror which is a tool to weave past, present and future together. It is named Cenedhril in Sindarin. The two components are 'cenedh' "sight, seeing" and '-ril' "glitter". On the one hand, there is the connection to sight (including foresight); on the other hand, there is the glitter like ripples on a lake (it may be stretching the analogy too far to propose a connection of those ripples to the ever-widening perspectives of observers in Dunne's serialism).
 
          ____________________________________
@@ -26,3 +31,4 @@ Even individual vocabulary is scarce to point to relations to time. The closest 
 
 I'm no Elvish linguist. But _silmaril_ springs immediately to mind. Also, _Andúril_. [Jerry]
 Also, wasn't there a name, _Idhril_? But I can't find the etymology for it. [Jerry] - Nice! There is an Idril, who is the Elven wife of the mortal Tuor. Again, would be good to know what all these words and names mean!
+***
