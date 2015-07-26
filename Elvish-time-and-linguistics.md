@@ -50,12 +50,19 @@ And this does not even address the nearly vanished subjunctive, or the old disti
 At or near the opposite end of the spectrum you have Ancient Greek, which has enough different possible verb forms (well over 300) to frighten off a Balrog.  We'll stick with the tenses, and keep it simple, using the active voice, first person singular, and indicative mood, and pick a VERY regular verb:
 
 paideuo -- I teach (present)
+
 epaideuon -- I was teaching (imperfect)
+
 paideuso -- I shall teach (future)
+
 epaideusa -- I taught (aorist)
+
 pepaideuka -- I have taught (perfect)
+
 epepaideuke -- I had taught (pluperfect)
+
 pepaideukso -- I shall have taught (future perfect)
+
 
 As you can see, Greek builds on a single root, adding elements to alter the tense. Note how -s- can signal the future (future and future perfect); an -e- added to the beginning signals the past; a -k- plus reduplication of the root (-pepaid- from -paid- // the vowel in the first syllable pretty much always weakens into a short e) signals perfect tenses, which stress the completion of the action by a certain point in time rather than its simple performance.  
 
