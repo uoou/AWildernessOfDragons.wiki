@@ -4,7 +4,7 @@ These two triads â€“ past, present, and future and dream, memory, and language â
 
 ***
 
-**Question** inserted by Simon: the juxtaposition of the two triads strikes me as a tad odd in that the second triad would seem to point primarily to the past, or at best the past in the present, with the only link to the future Dunne's (or other marvelous - cf. JB: 'Play it, Sam') accounts of dreaming. Not sure this is significant, but it makes me feel I am missing something.
+**Insert by Simon**: the juxtaposition of the two triads strikes me as a tad odd in that the second triad would seem to point primarily to the past, or at best the past in the present, with the only link to the future Dunne's (or other marvelous - cf. JB: 'Play it, Sam') accounts of dreaming. Not sure this is significant, but it makes me feel I am missing something.
 
 
 ***
@@ -19,7 +19,7 @@ Interestingly enough, human cultures (and the languages which give expression to
 Morphologically, this time concept is not visibly embedded in the Elvish languages. Past, present and future are marked on Quenya verbs with the suffixes -ane, -a and -uva respectively, pointing towards the present as a default. (Sindarin grammar is less accessible due to it being more a spoken than a written language and hence less text being available for analysis.)
 
 ***
-Please help linguistically challenged contributors, like myself (simon): how does pointing to the present as a default compare with English? And with other known human languages? What would it mean for the time concept to be embedded? Does the fact that it is not mean that this 'time concept' was not there at the beginning and at the heart of Tolkien's creation of Elvish language? (Just assume you are talking to a complete moron and spell it out slowly, please).
+**Idiot help request**  Please help linguistically challenged contributors, like myself (simon): how does pointing to the present as a default compare with English? And with other known human languages? What would it mean for the time concept to be embedded? Does the fact that it is not mean that this 'time concept' was not there at the beginning and at the heart of Tolkien's creation of Elvish language? (Just assume you are talking to a complete moron and spell it out slowly, please).
 
 ***
 
