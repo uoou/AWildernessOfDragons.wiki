@@ -4,7 +4,7 @@ These two triads â€“ past, present, and future and dream, memory, and language â
 
 ***
 
-**Insert by Simon**: the juxtaposition of the two triads strikes me as a tad odd in that the second triad would seem to point primarily to the past, or at best the past in the present, with the only link to the future Dunne's (or other marvelous - cf. JB: 'Play it, Sam') accounts of dreaming. Not sure this is significant, but it makes me feel I am missing something.
+**Insert** (simon): the juxtaposition of the two triads strikes me as a tad odd in that the second triad would seem to point primarily to the past, or at best the past in the present, with the only link to the future Dunne's (or other marvelous - cf. JB: 'Play it, Sam') accounts of dreaming. Not sure this is significant, but it makes me feel I am missing something.
 
 
 ***
