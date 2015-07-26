@@ -1,8 +1,8 @@
-Flieger in A Question of Time claims that "Time, as Tolkien envisioned it, was not a simple forward progression but a complex field of experience encompassing past, present, and future, a field of experience to which dream, memory, and language all gave access. These two triads – past, present, and future and dream, memory, and language – are strands that wind around one another to form a continuous theme throughout Tolkien's work." (p.5) 
-
-***
+Flieger in A Question of Time claims that "Time, as Tolkien envisioned it, was not a simple forward progression but a complex field of experience encompassing past, present, and future, a field of experience to which dream, memory, and language all gave access. 
 
 These two triads – past, present, and future and dream, memory, and language – are strands that wind around one another to form a continuous theme throughout Tolkien's work." (p.5) 
+
+***
 
 **Question** inserted by Simon: the juxtaposition of the two triads strikes me as a tad odd in that the second triad would seem to point primarily to the past, or at best the past in the present, with the only link to the future Dunne's (or other marvelous - cf. JB: 'Play it, Sam') accounts of dreaming. Not sure this is significant, but it makes me feel I am missing something.
 
