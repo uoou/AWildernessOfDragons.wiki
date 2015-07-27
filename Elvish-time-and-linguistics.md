@@ -77,7 +77,7 @@ Note how these elements can be combined, as in the future perfect, where you get
 
 I will add that in many, many years of reading Greek I think I ran across the future perfect outside a reference grammar maybe twice.  I included it because, as rare as it is, it does make a good illustration of what we are talking about.
 
-We may also find it interesting in this context that one telling way of referring to the future in Greek is to use the adverb "opisthen," which literally means "from behind." It can refer to an event just chronologically in the future, or to an event that is conqsequential and future, i.e., it follows another event because the other event has caused it. The usage is as old as Homer.
+We may also find it interesting in this context that one telling way of referring to the future in Greek is to use the adverb "opisthen," which literally means "from behind." It can refer to an event just chronologically in the future, or to an event that is consequential and future, i.e., it follows another event because the other event has caused it. The usage is as old as Homer.
 
 So that is a view of the future quite the opposite of what we have in English, and has the virtue of explaining why we can see the past, but not the future. Because it's behind us. I could not say whether it is viewed as coming up from behind us, or whether we are moving backwards into it.
 
