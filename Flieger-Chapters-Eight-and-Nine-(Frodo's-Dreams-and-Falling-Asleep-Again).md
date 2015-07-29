@@ -51,3 +51,14 @@ TT
 4.ii.627 (as if ... dream), 628 (metaphorical), 630 (like children wakened from an evil dream), 634 (Frodo); iii.645 (as if ...dreaming); iv.649 (Gollum), 655 (2x); v.666 (2x, not a dream), 671 (2x); vii.695 (2x, the land dreams in a false peace; as if a dream had passed); vii.699 (real dream); viii.704 (like the demented forms in an uneasy dream); ix.725 (horrible beyond the horror of an evil dream); x.728 (as if...), 729 (dreamed of knowing -- metaphorical), 734 (metaphorical)
 
 nightmare: 3.iii.452 (metaphorical); 4.ii.632 (semi-metaphorical)
+
+RK  
+
+5.i.747 (dream?), 747 (Pippin), 752 (metaphor); ii.788 (metaphorical); iii.791 (half dreaming), 800 (Merry); vii.852 (2x, Faramir); viii.858 (2x, almost a dream, Merry), 860 (2x, black breath), 863 (black breath), 865 (Faramir), 868 (3x, Eowyn), 871 (metaphor); ix.877 (metaphor); x.886 (metaphor).
+
+6.i.907 (metaphorical, an allusion to Valinor?), 910 (4x, Frodo, some yes, some no); ii.922 (Frodo); iii.935 (like an ever darkening dream), 936 (both); iv.951 (3x, maybe first, not second or third); v.962 (the green wave); vii.997 (Merry and Frodo); ix.1024 (Frodo half in a dream), 1027 (seems like a dream now), 1030 (as in his dream in the house of Bombadil).
+
+nightmare: 6.ii.931 (metaphorical)
+
+***
+
