@@ -27,5 +27,14 @@ Earendil was a mariner
 
 [Tom: all my references will cite the single volume 50th anniversary edition. The passage above would be cited FR 2.i.233, so volume, book, chapter, page.
 
+
 Two remarks for starters, one likely relevant, one just interesting.  Note how Frodo "comes to" when the Elves stop singing and Bilbo starts.  Also, do the words "he felt that an endless river of swelling gold and silver was flowing over him..." suggest that the elves were singing of Laurelin and Telperion?]
 ***
+
+dream/dreamed/dreams/dreamless/dreamlike/dreaming
+
+FR
+
+1.ii.43; iii.81, 82 (waking), 85 (dreamless); v.108 (2x); vi.117 (3x, half in a dream),121; vii. 126, 127 (5x); viii.135, 143; ix.159 (man in the moon); x.173; xi.177; xii.202, 204, 211
+
+2.i.219, 233 (2x), 237; 2.ii.239, 246 (3x), 261; iii.272 (metaphorical), 283 (perhaps metaphorical), 290; iv.318 (twice, once clearly not a dream); vii.356 (perhaps metaphorical), 358, 362 (like a dream); viii.368, 379; ix.382 (3x, not a dream), 383 (dreaming)
