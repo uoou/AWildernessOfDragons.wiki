@@ -5,3 +5,6 @@ Let me repeat.  I find Flieger's analysis persuasive overall, but I think she ha
 I don't think this will affect the analysis of Lothlorien, since it is its own.  If anything, I think the way we relate everything else to Lothlorien might change in some degree. But I am not really anticipating this. 
 
 Please, comment and query along the way, gentlemen. I'm like a dog with a bone, but I value your input. Tomorrow I'll gather all the references to dreaming and get started.  [tom]
+
+[Simon: just to note the presence of at least one live reader; and also, my immediate gut reaction is that your insights and initial analysis are spot on]
+
