@@ -16,14 +16,16 @@ I wanted to add this passage first, since it brings a number of things together 
 Frodo was left to himself for a while. for Sam had fallen asleep.
 He was alone and felt rather forlorn, although all about him the folk of Rivendell were gathered. But those near him were silent, intent upon the music of the voices and the instruments. and they gave no heed to anything else. Frodo began to listen. 
 
-At first the beauty of the melodies and of the interwoven words in elven-tongues, even though he understood them little, held him in a spell, as soon as he began to attend to them. Almost it
-seemed that the words took shape, and visions of far lands and bright things that he had never yet imagined opened out before him; and the firelit hall became like a golden mist above seas of foam that sighed upon the margins of the world. Then the enchantment became more and more dreamlike, until he felt that an endless river of swelling gold and silver was flowing over him, too multitudinous for its pattern to be comprehended; it became part of the throbbing air
-about him, and it drenched and drowned him. Swiftly he sank under its shining weight into a deep realm of sleep. 
+At first the beauty of the melodies and of the interwoven words in elven-tongues, even though he understood them little, held him in a **spell,** as soon as he began to attend to them. Almost it
+seemed that the words took shape, and visions of far lands and bright things that he had never yet imagined opened out before him; and the firelit hall became like a golden mist above seas of foam that sighed upon the margins of the world. Then the **enchantment **became more and more **dreamlike**, until he felt that an endless river of swelling gold and silver was flowing over him, too multitudinous for its pattern to be comprehended; it became part of the throbbing air
+about him, and it drenched and drowned him. Swiftly he sank under its shining weight into a deep realm of **sleep**. 
 
-There he wandered long in a dream of music that turned into running water, and then suddenly into a voice. It seemed to be the voice of Bilbo chanting verses. Faint at first and then clearer ran the words. 
+There he wandered long in a **dream** of music that turned into running water, and then suddenly into a voice. It seemed to be the voice of Bilbo chanting verses. Faint at first and then clearer ran the words. 
 
 Earendil was a mariner
 ...
 
+[Tom: all my references will cite the single volume 50th anniversary edition. The passage above would be cited FR 2.i.233, so volume, book, chapter, page.
 
+Two remarks for starters, one likely relevant, one just interesting.  Note how Frodo "comes to" when the Elves stop singing and Bilbo starts.  Also, do the words "he felt that an endless river of swelling gold and silver was flowing over him..." suggest that the elves were singing of Laurelin and Telperion?
 ***
