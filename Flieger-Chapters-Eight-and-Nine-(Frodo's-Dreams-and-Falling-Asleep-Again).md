@@ -27,5 +27,5 @@ Earendil was a mariner
 
 [Tom: all my references will cite the single volume 50th anniversary edition. The passage above would be cited FR 2.i.233, so volume, book, chapter, page.
 
-Two remarks for starters, one likely relevant, one just interesting.  Note how Frodo "comes to" when the Elves stop singing and Bilbo starts.  Also, do the words "he felt that an endless river of swelling gold and silver was flowing over him..." suggest that the elves were singing of Laurelin and Telperion?
+Two remarks for starters, one likely relevant, one just interesting.  Note how Frodo "comes to" when the Elves stop singing and Bilbo starts.  Also, do the words "he felt that an endless river of swelling gold and silver was flowing over him..." suggest that the elves were singing of Laurelin and Telperion?]
 ***
