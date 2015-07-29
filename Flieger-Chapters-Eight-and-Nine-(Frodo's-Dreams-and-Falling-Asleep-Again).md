@@ -29,6 +29,8 @@ Earendil was a mariner
 
 
 Two remarks for starters, one likely relevant, one just interesting.  Note how Frodo "comes to" when the Elves stop singing and Bilbo starts.  Also, do the words "he felt that an endless river of swelling gold and silver was flowing over him..." suggest that the elves were singing of Laurelin and Telperion?]
+
+[Simon: Tom, you continue to direct me to passages I have read many times and never stopped to consider. One thought (which arises out of my 'On the shores...' essay) on these words: '... a golden mist above seas of foam that sighed upon the margins of the world..' - this (at least to me) invokes the further shore. The mist on the sea seems a common feature of Tolkien's descriptions of the boats sailing into/out of the West (see, e.g. Frodo's vision in the Mirror of Galadriel). What is added here is the 'golden' - and I like your suggestion of a hint here of the trees of Valinor. To add the obvious: this is clearly an example of the Elvish fairy stories alluded to in 'On Fairy Stories'.]
 ***
 
 dream/dreamed/dreams/dreamless/dreamlike/dreaming
