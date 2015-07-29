@@ -42,3 +42,11 @@ FR
 2.i.219, 233 (2x), 237; 2.ii.239, 246 (3x), 261; iii.272 (metaphorical), 283 (perhaps metaphorical), 290; iv.318 (twice, once clearly not a dream); vii.356 (perhaps metaphorical), 358, 362 (like a dream); viii.368, 379; ix.382 (3x, not a dream), 383 (dreaming)
 
 nightmare: 1.v.107
+
+TT 
+
+3.ii.427 (Aragorn), 429 (Legolas), 434 (metaphorical), 442 (Legolas); iii.445 (Pippin 2x), 448 (Pippin), 450 (2x, Pippin and Merry), 452 (metaphorical?); iv.477 (poem, of trees); v.497 (Sauron, metaphorical); vi.515, 516; viii.547 (2x, metaphorical); ix.563 (like a bad dream), 565 (2x); x.580 (like men startled out of a dream), 585 (metaphorical); xi.596 (thing left behind ... in a passing dream).
+
+4.ii.627 (as if ... dream), 628 (metaphorical), 630 (like children wakened from an evil dream), 634 (Frodo); iii.645 (as if ...dreaming); iv.649 (Gollum), 655 (2x); v.666 (2x, not a dream), 671 (2x); vii.695 (2x, the land dreams in a false peace; as if a dream had passed); vii.699 (real dream); viii.704 (like the demented forms in an uneasy dream); ix.725 (horrible beyond the horror of an evil dream); x.728 (as if...), 729 (dreamed of knowing -- metaphorical), 734 (metaphorical)
+
+nightmare: 3.iii.452 (metaphorical); 4.ii.632 (semi-metaphorical)
