@@ -5,6 +5,7 @@ Inspired by Tom's page on Frodo's dreams I thought to start a complement page on
 I'll start off throwing out some stuff from memory, and proceed (following Tom's example) with an attempt at a systematic working through of the whole of the LOTR along with key quotations. Please do not hesitate to jump in with instances and also discussion.
 
 ## Contents 
+[Hobbit] Bombur's dip in Mirkwood (river --> dream)
 Frodo's Dream at Crickhollow (Sea in a dream)  
 Old Forest (River)  
 Fords of Bruinen  (river; wraiths)
