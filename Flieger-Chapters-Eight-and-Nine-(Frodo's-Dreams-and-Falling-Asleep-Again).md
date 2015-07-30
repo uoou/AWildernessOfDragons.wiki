@@ -32,6 +32,10 @@ Two remarks for starters, one likely relevant, one just interesting.  Note how F
 
 [Simon: Tom, you continue to direct me to passages I have read many times and never stopped to consider. A few quick thoughts. First, the obvious reference to make here is the discussion of Elvish fairy story as true enchantment in OFS. Second, the line that jumped out to me (given my 'On the shores...' interest) is:  '... a golden mist above seas of foam that sighed upon the margins of the world..' - which (to me) invokes the further shore. The mist on the sea seems a common feature of Tolkien's descriptions of the boats sailing into/out of the West (see, e.g. Frodo's vision in the Mirror of Galadriel). What is added here is the 'golden' - and I like your suggestion of a hint here of the trees of Valinor. This would suggest that hearing the Elvish song brings to Frodo intimations of Valinor and - from what immediately follows - that dream is the proper realm for a mortal to make contact with Faerie. But there is more that I do not fully grasp - this drenching and drowning and sinking seems to point to our discussions of meres and pools and marshes the other day...]
 
+[Tom: Simon, I was thinking the same thing about the mist. We might also want to give some thought to the statement in the prologue that the sea was a "token" of death to the hobbits, and remember all the dislike hobbits have of boats and bodies of water. And Frodo's parents of course were "drownded" for having the temerity to go out in a boat.  Their fear of the sea, however, is explained as a result of their growing ignorance through lack of contact with the Elves. 
+
+intimations of Valinor -- very Wordsworthian, I like it.]
+
 ***
 
 dream/dreamed/dreams/dreamless/dreamlike/dreaming
