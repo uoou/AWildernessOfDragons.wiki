@@ -17,6 +17,8 @@ Faramir's Vision (river)
 Grey Havens (Sea)  
 (as I add items I'll add it to the list here)  
 
+### Mirkwood river
+Bombur falls in - as the ferrying over the river is upset by the Elven hunt - and promptly falls asleep. Is this a precursor or prototype of the Withywhindle - the magical river that sends you to sleep (although in the Old Forest it is rather the great tree by the banks of the river that casts the spell)? 
 
 ### Old Forest  
 I see the Old Forest and the house of Tom Bombadil as the transition point from the homely Shire to the perilous world of Middle-earth. The river - the excellently named Withywhindle - is where Old Man Willow is situated, at the heart of the Old Forest (all the magic is said to spread out from here). The events are staightforward: Old Man Willow casts a spell, singing the hobbits to sleep, and Tom Bombadil turns up to rescue them. But take note of the following: 
@@ -27,7 +29,7 @@ And secondly, Tom Bombadil's words to Old Man Willow: "You should not be **wakin
 
 -- As Tom notes on his dream page, we are not told the content of the dreams of the hobbits when under the spell of Old Man Willow. Nevertheless, my intuition here is that this is a key passage introducing the reader to the key ideas of sleep and dream. To begin with there is this contrast of states: Old Man Willow is awake when he should be asleep, while the hobbits are dreaming when they should be awake. And then this first adventure outside the Shire invites a confusion between dream and waking magic - what Frodo is sure (and we the readers fairly sure) actually happened, Sam takes to be a dream. This is perhaps a sign of what is to come as the journey into the heart of Middle-earth proceeds... (And note the next adventure sees Merry's 'reincarnation' dream, as Flieger describes it - point here being simply that dream will figure in the next adventure, serving to further heighten the sense of strangeness).
 
-Postscript: perhaps even the dreams at the house of Tom Bombadil are related to the river? Remember, this is also the house of Goldberry, river-woman's daughter.
+Postscript: perhaps even the dreams at the house of Tom Bombadil are related to the river? Remember, this is also the house of Goldberry, river-woman's daughter. And this makes me recognize that I should add something more about the Withywhindle itself, in addition to the above on Old Man Willow...
 
 
 ### Mirror of Galadriel  
