@@ -66,3 +66,10 @@ nightmare: 6.ii.931 (metaphorical)
 
 ***
 
+[Tom: I have taken the citations listed above and gone through them, grouping them according to how I think they ought to be classified.  
+
+* Dreams Recorded -- i.e., a dream that we witness and that has something of a narrative, like those in the house of Bombadil.
+* Dreams Reported/Cited -- i.e., dreams we don't witness, and are told little or nothing about, sometimes a short sentence, sometimes just a notice that the character had a dream/was dreaming
+
+* Dreams Metaphor/Simile/Poetry
+
