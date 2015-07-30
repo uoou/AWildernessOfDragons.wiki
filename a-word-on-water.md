@@ -7,6 +7,7 @@ I'll start off throwing out some stuff from memory, and proceed (following Tom's
 ## Contents 
 Frodo's Dream at Crickhollow (Sea)  
 Old Forest (River)  
+Fords of Bruinen  (river; wraiths)
 By the entrance of Moria (stagnant lake)  
 Mirrormere (lake)  
 Mirror of Galadriel (just a basin of water)  
