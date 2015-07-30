@@ -17,7 +17,7 @@ Grey Haves (Sea)
 
 
 ### Old Forest  
-This is the one in my head right now after reading Tom's page on dreams. The river is at the heart of the magic of the Old Forest, and that magic sends everyone to sleep (perhaps even the dreams at the house of Tom Bombadil are related to the river? Remember, this is also the house of Goldberry, river-woman's daughter.) I see the Old Forest and the house of Tom Bombadil as deeply magical - serving as the transition point from the homely Shire to the perilous world of Middle-earth.
+The river is at the heart of the magic of the Old Forest, and that magic sends everyone to sleep (perhaps even the dreams at the house of Tom Bombadil are related to the river? Remember, this is also the house of Goldberry, river-woman's daughter.) I see the Old Forest and the house of Tom Bombadil as deeply magical - serving as the transition point from the homely Shire to the perilous world of Middle-earth.
 
 
 ### Mirror of Galadriel  
