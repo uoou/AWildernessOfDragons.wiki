@@ -2,7 +2,7 @@
 
 Inspired by Tom's page on Frodo's dreams I thought to start a complement page on water. As we talk it becomes increasingly clear that water of some sort is interwoven with our themes, sometimes intermingling with Frodo's dreams although sometimes independent. What I want to do is, firstly, establish the different forms of water associated with a magical state, and secondly to see if any correlation emerges between particular kinds of water and different forms of magic (be it dream, foresight, far sight, whatever).
 
-I'll start off throwing out some stuff from memory, and proceed (following Tom's example) with an attempt at a systematic working through of the whole of the LOTR. Please do not hesitate to jump in with instances and also discussion.
+I'll start off throwing out some stuff from memory, and proceed (following Tom's example) with an attempt at a systematic working through of the whole of the LOTR along with key quotations. Please do not hesitate to jump in with instances and also discussion.
 
 ## Contents 
 Frodo's Dream at Crickhollow (Sea)  
