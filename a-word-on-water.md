@@ -21,9 +21,9 @@ Grey Havens (Sea)
 ### Old Forest  
 I see the Old Forest and the house of Tom Bombadil as the transition point from the homely Shire to the perilous world of Middle-earth. The river - the excellently named Withywhindle - is where Old Man Willow is situated, at the heart of the Old Forest (all the magic is said to spread out from here). The events are staightforward: Old Man Willow casts a spell, singing the hobbits to sleep, and Tom Bombadil turns up to rescue them. But take note of the following: 
 
-Firstly, Frodo tells Sam that the tree threw him in the water, to which Sam replies: "You were dreaming I expect, Mr. Frodo". To which Frodo says: "What about the others?" "I wonder what sort of dreams they are having."
+Firstly, Frodo tells Sam that the tree threw him in the water, to which Sam replies: "You were **dreaming** I expect, Mr. Frodo". To which Frodo says: "What about the others?" "I wonder what sort of **dreams** they are having."
 
-And secondly, Tom Bombadil's words to Old Man Willow: "You should not be waking. Eat earth! Dig deep" Drink water! Go to sleep!"
+And secondly, Tom Bombadil's words to Old Man Willow: "You should not be **waking**. Eat earth! Dig deep" Drink water! Go to **sleep**!"
 
 -- As Tom notes on his dream page, we are not told the content of the dreams of the hobbits when under the spell of Old Man Willow. Nevertheless, my intuition here is that this is a key passage introducing the reader to the key ideas of sleep and dream. To begin with there is this contrast of states: Old Man Willow is awake when he should be asleep, while the hobbits are dreaming when they should be awake. And then this first adventure outside the Shire invites a confusion between dream and waking magic - what Frodo is sure (and we the readers fairly sure) actually happened, Sam takes to be a dream. This is perhaps a sign of what is to come as the journey into the heart of Middle-earth proceeds... (And note the next adventure sees Merry's 'reincarnation' dream, as Flieger describes it - point here being simply that dream will figure in the next adventure, serving to further heighten the sense of strangeness).
 
