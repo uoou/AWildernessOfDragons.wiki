@@ -5,7 +5,6 @@ Inspired by Tom's page on dreams I thought to start a complement page on water. 
 I'll start off throwing out some stuff from memory, and proceed (following Tom's example) with an attempt at a systematic working through of the whole of the LOTR. Please do not hesitate to jump in with instances and also discussion.
 
 ## Contents 
-(as I list each item I'll add it to the list here)  
 Frodo's Dream at Crickhollow (Sea)  
 Old Forest (River)  
 By the entrance of Moria (stagnant lake)  
@@ -13,6 +12,7 @@ Mirrormere (lake)
 Mirror of Galadriel (just a basin of water)  
 Dead Marshes (fen, marsh, will o'the wisp)  
 Grey Haves (Sea)  
+(as I add items I'll add it to the list here)  
 
 
 ### Old Forest  
