@@ -75,13 +75,18 @@ nightmare: 6.ii.931 (metaphorical)
 
 * Dreams Mistaken/Denied/Dreamless Sleep -- i.e., -- a character thought he was dreaming, but wasn't; a character thought he was dreaming, but another character told him he wasn't; or the narrator says that a character did not dream.
 
+I think this last category may be of particular importance, given Flieger's remarks on Frodo and Merry's exchange about waking up/falling back to sleep.  We shouldn't assume that Frodo is right about what's happening just because he says so.
+
+Note the rather precipitous decline in recorded dreams after Frodo's "far green country" dream (1.viii.135). After that we only get to witness three dreams: 2.i.233 (the elvish minstrelsy dream); 2.iii.290 (Frodo's dream on Caradhras about letting Bilbo down); and 4.vii.699 (Sam's dream about looking for his pipe at Bag End, where the garden has been sadly neglected).  These last two seem rather ordinary dreams, though connected to fears of failure.
+
+More later.
 
 dream/dreamed/dreams/dreamless/dreamlike/dreaming
 
 **Dream Recorded** --
 
 **FR**
-1. v.108 (2x  -- Frodo Crickhollow); 1.vii.127: House of TB Frodo (2x), Pippin (3x), Merry (word not used, but he dreams); 1.viii.135 (Frodo, far green country); 2.i.233 (Frodo, enchantment, song, water, 2x), 2.i.237 (Frodo, referring to previous); 2.iii.290 (Frodo). 
+1.v.108 (2x  -- Frodo Crickhollow); 1.vii.127: House of TB Frodo (2x), Pippin (3x), Merry (word not used, but he dreams); 1.viii.135 (Frodo, far green country); 2.i.233 (Frodo, enchantment, song, water, 2x), 2.i.237 (Frodo, referring to previous); 2.iii.290 (Frodo). 
 
 **TT**
 
@@ -130,7 +135,7 @@ none.
 
 **TT**
 
-3. v.666 (2x, Faramir, not a dream); 
+4.v.666 (2x, Faramir, not a dream); [Tom: Richard, this is the passage where F describes seeing the boat with B.  F specifically denies that it was a dream: "Dreamlike it was, and yet no dream, for there was no waking." It does have the feel of it, as he says, though.  Doubtless somewhere in the background there was a woman's arm clad in white samite sticking up out of the river. F. just didn't see it.]
 
 **RK**
 
