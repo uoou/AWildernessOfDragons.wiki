@@ -50,3 +50,5 @@ _Boromir! I cried. Where is thy horn? Whither goest thou? O Boromir! But he was 
 _A vision it was that you saw, I think, and no more, some shadow of evil fortune that has been or will be. Unless indeed it is some lying trick of the Enemy. **I have seen the faces of fair warriors of old laid in sleep beneath the pools of the Dead Marshes**, or seeming so by his foul arts.’_
 
 _‘Nay, it was not so,’ said Faramir. ‘For **his works fill the heart with loathing** ; but my heart was filled with grief and pity.’_
+
+Compare the enigma of how Boromir came from the falls off Rauros without floundering with Flieger's comments concerning Tolkien's treatment of time as a plain and simultaneously occurring in the past and the present and future.
