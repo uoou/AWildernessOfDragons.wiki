@@ -38,6 +38,8 @@ intimations of Valinor -- very Wordsworthian, I like it.]
 
 ***
 
+[Hi Tom: i was just looking over the dead marshes passage again and was struck by the confluence of factors: the water appears as a 'window', magic is at work in what is seen, _and_ Frodo seems to go in and come out of a dream. Can I write this up here (leaving you to move it to where seems best)? Or should i put it in a separate wiki entry? Just let me know]
+
 dream/dreamed/dreams/dreamless/dreamlike/dreaming
 
 FR
