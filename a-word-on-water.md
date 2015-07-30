@@ -39,7 +39,7 @@ Gollum: "You cannot reach them, **you cannot touch them**. We tried once, yes, p
 
 ###Faramir's Vision
 
-_‘I sat at night by the waters of Anduin, in the grey dark under the young pale moon, watching** the ever-moving stream**; and the sad reeds were rustling. So do we ever watch the shores nigh Osgiliath, which our enemies now partly hold, and issue from it to harry our lands. But that night all the world slept at the midnight hour. Then I saw, or it seemed that I saw, a boat floating on the water, glimmering grey, a small boat of a strange fashion with a high prow, and there was none to row or steer it._ 
+_‘I sat at night by the waters of Anduin, in the grey dark under the young pale moon, watching **the ever-moving stream**; and the sad reeds were rustling. So do we ever watch the shores nigh Osgiliath, which our enemies now partly hold, and issue from it to harry our lands. But that night all the world slept at the midnight hour. Then I saw, or it seemed that I saw, a boat floating on the water, glimmering grey, a small boat of a strange fashion with a high prow, and there was none to row or steer it._ 
 
 _‘An awe fell on me, for **a pale light was round it**. But I rose and went to the bank, and began to walk out into the stream, for I was drawn towards it. Then the boat turned towards me, and stayed its pace, and floated slowly by within my hand’s reach, yet I durst not handle it. It waded deep, as if it were heavily burdened, and it seemed to me as it passed under my gaze that it was almost **filled with clear water, from which came the light**; and lapped in the water a warrior lay asleep._
 
