@@ -78,24 +78,63 @@ nightmare: 6.ii.931 (metaphorical)
 
 dream/dreamed/dreams/dreamless/dreamlike/dreaming
 
-Dream Recorded -- full detail
+**Dream Recorded** --
 
-FR
-1. v.108 (2x  -- Frodo Crickhollow); 1.vii.127: House of TB Frodo (2x), Pippin (3x), Merry (word not used, but he dreams); 1.viii.135 (Frodo, far green country); 2.i.233 (Frodo, enchantment, song, water, 2x), 2.i.237 (Frodo, referring to previous); 2.iii.290 (Frodo), TT  4.vii.699 (Sam); RK none.
+**FR**
+1. v.108 (2x  -- Frodo Crickhollow); 1.vii.127: House of TB Frodo (2x), Pippin (3x), Merry (word not used, but he dreams); 1.viii.135 (Frodo, far green country); 2.i.233 (Frodo, enchantment, song, water, 2x), 2.i.237 (Frodo, referring to previous); 2.iii.290 (Frodo). 
 
+**TT **
 
+4.vii.699 (Sam).
 
-Dream Reported/Cited -- usually little or no detail
-FR 1.ii.43; 1.viii.143 (Merry/Carn Dum); 1.x.173 (Merry); 1.xi.177 (Frodo); 1.xii.202 (Frodo); 1.xii.204 (Frodo, half in a dream); 1.xii.211; 2.ii.246 (3x -- Boromir/Faramir); 2.ii.261 (Frodo, referring to 1.vii.127); 2.viii.368; TT 3.ii.427 (Aragorn); 3.ii.429 (Legolas); 3.ii.434 (Eomer refers to Boromir's dream); 3.ii.442 (Legolas); 3.iii.444 (Pippin, 3x, "dream-shadows"); 3.iii.448 (Pippin); 3.iii.450 (2x, Pippin and Merry); 3.vi.515 (Theoden); 3.vi.516 (Gandalf to Theoden re previous); 4.ii.634 (Frodo, a fair dream, but unremembered); 4.iv.649 (Gollum); 4.iv.655 (Frodo, 2x, another fair, unremembered dream); 4.v.671 (2x, Faramir about his/Boromir's dream); RK 5.i.747 (Pippin); 5.i.748; 5.iii.800 (Merry); 5.vii.852 (2x, Faramir, fevered); 5.viii.858 (2x, Merry, black breath); 5.viii.860 (2x, black breath); 5.viii.863 (black breath); 5.viii.865 (Faramir); 5.viii.868 (2x, Eowyn); 6.i.910 (Frodo, 4x on page, first and last referring to real dreams); 6.ii.922 (Frodo, dreams of fire);6.iii.936 (Sam, probably both dream and not dream); 6.iv.951 (first use of three on this page "and in a dream"); 6.v.962 (the green wave); 6.ix.1024 (Frodo, half in a dream); 6.ix.1030 (Frodo: "as in the dream in the house of Bombadil").
+**RK **
 
-
-
-Dream Metaphor/Simile/Poetry
-FR 1.iii.81, iii.82 (waking); 1.vi.121; 1.vii. 126 (TB); 1.ix.159 (man in the moon); 2.ii.239; 2.iii.272; 2.iii.283; 2.vii.356 (that which haunts our darkest dreams); 2.vii.362;  viii.379 (elvish dreams);  TT 3.ii.434; 3.iii.452 (Grishnakh to Ugluk); 3.iii.452 (nightmare); 3.iv.477 (poem: "dreams of trees"); 3.v.497 (Sauron); 3.viii.547 (Gimli on the Glittering Caves); 3.ix.563; 3.ix.565 (2x); 3.x.580 (like men startled out of a dream -- Saruman's voice); 3.x.585; 3.xi.596; 4.ii.627; 4.ii.628; 4.ii.630; 4.ii.632 (nightmare); 4.iii.645 (as if ... dreaming); 4.vii.695 (2x); 4.viii.704; 4.ix.725; 4.x.728; 4.x.729; 4.x.734; RK 5.i.752; 5.ii.788 (?); 5.iii.791 (half-dreaming); 5.viii.871; 5.ix.877; 5.x.886; 6.i.907 (perhaps an allusion to a real dream of Valinor, but more likely metaphorical -- how would anyone know what orcs actually dream?); 6.ii.931 (nightmare); 6.iii.935 ("but the time lay behind them like an ever darkening dream"); 6.vii.997 (Merry and Frodo).
+none.
 
 
-Dream Mistaken/Denied/Dreamless
-FR 1.iii.85; 1.vi.117 (3x, Old Man Willow); 2.i.219 (Frodo); 2.iv.318 (2x, Frodo, Gollum's eyes, first time clearly not dream, second maybe); 2.vii.358; 2.ix.382 (Sam, Gollum, River, 3x); 2.ix.383 (Sam, same).TT 3. v.666 (2x, Faramir, not a dream); RK 5.viii.868 (Eowyn, cf. above dreams reported.  3rd x not a dream -- Theoden); 6.i.910 (Frodo, 4x on page, 2nd and 3rd not real dreams); 6.iv.951 (Sam, 2nd and 3rd times); 6.ix.1027 (Sam: "seems like a dream now").
+**Dream Reported/Cited -- **
+
+**FR**
+
+1.ii.43; 1.viii.143 (Merry/Carn Dum); 1.x.173 (Merry); 1.xi.177 (Frodo); 1.xii.202 (Frodo); 1.xii.204 (Frodo, half in a dream); 1.xii.211; 2.ii.246 (3x -- Boromir/Faramir); 2.ii.261 (Frodo, referring to 1.vii.127); 2.viii.368; 
+
+**TT **
+
+3.ii.427 (Aragorn); 3.ii.429 (Legolas); 3.ii.434 (Eomer refers to Boromir's dream); 3.ii.442 (Legolas); 3.iii.444 (Pippin, 3x, "dream-shadows"); 3.iii.448 (Pippin); 3.iii.450 (2x, Pippin and Merry); 3.vi.515 (Theoden); 3.vi.516 (Gandalf to Theoden re previous); 4.ii.634 (Frodo, a fair dream, but unremembered); 4.iv.649 (Gollum); 4.iv.655 (Frodo, 2x, another fair, unremembered dream); 4.v.671 (2x, Faramir about his/Boromir's dream); 
+
+**RK ** 
+
+5.i.747 (Pippin); 5.i.748; 5.iii.800 (Merry); 5.vii.852 (2x, Faramir, fevered); 5.viii.858 (2x, Merry, black breath); 5.viii.860 (2x, black breath); 5.viii.863 (black breath); 5.viii.865 (Faramir); 5.viii.868 (2x, Eowyn); 6.i.910 (Frodo, 4x on page, first and last referring to real dreams); 6.ii.922 (Frodo, dreams of fire);6.iii.936 (Sam, probably both dream and not dream); 6.iv.951 (first use of three on this page "and in a dream"); 6.v.962 (the green wave); 6.ix.1024 (Frodo, half in a dream); 6.ix.1030 (Frodo: "as in the dream in the house of Bombadil").
+
+
+**Dream Metaphor/Simile/Poetry**
+
+**FR ** 
+
+1.iii.81, iii.82 (waking); 1.vi.121; 1.vii. 126 (TB); 1.ix.159 (man in the moon); 2.ii.239; 2.iii.272; 2.iii.283; 2.vii.356 (that which haunts our darkest dreams); 2.vii.362;  viii.379 (elvish dreams);  
+
+**TT **
+
+3.ii.434; 3.iii.452 (Grishnakh to Ugluk); 3.iii.452 (nightmare); 3.iv.477 (poem: "dreams of trees"); 3.v.497 (Sauron); 3.viii.547 (Gimli on the Glittering Caves); 3.ix.563; 3.ix.565 (2x); 3.x.580 (like men startled out of a dream -- Saruman's voice); 3.x.585; 3.xi.596; 4.ii.627; 4.ii.628; 4.ii.630; 4.ii.632 (nightmare); 4.iii.645 (as if ... dreaming); 4.vii.695 (2x); 4.viii.704; 4.ix.725; 4.x.728; 4.x.729; 4.x.734; 
+
+**RK **
+
+5.i.752; 5.ii.788 (?); 5.iii.791 (half-dreaming); 5.viii.871; 5.ix.877; 5.x.886; 6.i.907 (perhaps an allusion to a real dream of Valinor, but more likely metaphorical -- how would anyone know what orcs actually dream?); 6.ii.931 (nightmare); 6.iii.935 ("but the time lay behind them like an ever darkening dream"); 6.vii.997 (Merry and Frodo).
+
+
+**Dream Mistaken/Denied/Dreamless**
+
+**FR **
+
+1.iii.85; 1.vi.117 (3x, Old Man Willow); 2.i.219 (Frodo); 2.iv.318 (2x, Frodo, Gollum's eyes, first time clearly not dream, second maybe); 2.vii.358; 2.ix.382 (Sam, Gollum, River, 3x); 2.ix.383 (Sam, same).
+
+**TT ** 
+
+3. v.666 (2x, Faramir, not a dream); 
+
+**RK **
+
+5.viii.868 (Eowyn, cf. above dreams reported.  3rd x not a dream -- Theoden); 6.i.910 (Frodo, 4x on page, 2nd and 3rd not real dreams); 6.iv.951 (Sam, 2nd and 3rd times); 6.ix.1027 (Sam: "seems like a dream now").
 
 sometime "half in a dream" seems figurative, sometimes literal 
  
