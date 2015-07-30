@@ -12,8 +12,8 @@ By the entrance of Moria (stagnant lake)
 Mirrormere (lake)  
 Mirror of Galadriel (just a basin of water)  
 Dead Marshes (fen, marsh, will o'the wisp)  
-Grey Havens (Sea)  
 Faramir's Vision (river)  
+Grey Havens (Sea)  
 (as I add items I'll add it to the list here)  
 
 
