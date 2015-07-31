@@ -4,6 +4,18 @@ Inspired by Tom's page on Frodo's dreams I thought to start a complement page on
 
 I'll start off throwing out some stuff from memory, and proceed (following Tom's example) with an attempt at a systematic working through of the whole of the LOTR along with key quotations. Please do not hesitate to jump in with instances and also discussion.
 
+
+### Initial classification:
+The **Sea**, which connects Middle-earth and Valinor, is perilous but essentially good. 
+
+**Rivers**, which are moving, are basically good, or at least free from the influence of the Enemy. The Withywhindle is the most problematic river, but my sense (may be wrong) is that - like Fangorn - here we have a natural, treeish magic, not the work of Sauron. Rivers are problematic for Ring wraiths, deeply so in the case of the Bruinen. A diverted river also cleanses Isengard.
+
+**Meres**, or pools, or lakes are where it is at: this is where the real Middle-earth magic is found, but that magic may be both good and bad. We are talking here a bounded body of water, which includes both the Dead Marshes (where the term 'mere' is used) and Galadriel's Mirror. Whether the pool is Elvish or associated with the Enemy is manifested by the state of the water - clear is Elvish, stagnant (gateway to Moria, Dead Marshes) is the Enemy.
+
+In relation to **dreams**: on a first guess, I'd say that rivers and the sea are associated with sleep and dream at various points, but the looking into the mere or pool _is _as a dream.
+
+
+
 ## Contents 
 Bombur's dip in Mirkwood (Hobbit) (river --> dream)   
 Frodo's Dream at Crickhollow (Sea in a dream)  
