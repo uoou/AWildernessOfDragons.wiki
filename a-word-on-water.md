@@ -13,7 +13,7 @@ The **Sea**, which connects Middle-earth and Valinor, is perilous but essentiall
 
 **Meres**, or pools, or lakes are where it is at: this is where the real Middle-earth magic is found, but that magic may be both good and bad. We are talking here a bounded body of water, which includes both the Dead Marshes (where the term 'mere' is used) and Galadriel's Mirror. Whether the pool is Elvish or associated with the Enemy is manifested by the state of the water - clear is Elvish, stagnant (gateway to Moria, Dead Marshes) is the Enemy.
 
-In relation to **dreams**: on a first guess, I'd say that rivers and the sea are associated with sleep and dream at various points, but the looking into the mere or pool _is as a dream_.
+In relation to **dreams**: on a first guess, I'd say that rivers and the sea are associated with sleep and dream at various points, but the looking into the mere or pool _is_ as a dream.
 
 
 
