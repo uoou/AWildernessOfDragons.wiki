@@ -62,7 +62,7 @@ Lastly, for now, let's give a little thought to Frodo's dream at Crickhollow (1.
 
 >"to look __across the wide seas of water and of time__ to Tirion the Fair, and perceive the unimaginable hand and >mind of F&euml;anor at their work, whole both the White Tree and the Golden were in flower!" He sighed and fell >silent.
 
-So we have links __across the wide seas of water__ and of time through the tower and the palant&iacute;r, and through the tower and the sea to the Valar and Il&uacute;vatar. Thus:
+So we have links __across the wide seas of water and of time__ through the tower and the palant&iacute;r, and through the tower and the sea to the Valar and Il&uacute;vatar. Thus:
 
 * dream>tower>palant&iacute;r>Elendil>N&uacute;menor>Valinor>F&euml;anor, and
 
