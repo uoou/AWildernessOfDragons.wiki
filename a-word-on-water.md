@@ -5,7 +5,8 @@ Inspired by Tom's page on Frodo's dreams I thought to start a complement page on
 I'll start off throwing out some stuff from memory, and proceed (following Tom's example) with an attempt at a systematic working through of the whole of the LOTR along with key quotations. Please do not hesitate to jump in with instances and also discussion.
 
 
-**Initial classification**:
+An **initial classification**:  
+
 The **Sea**, which connects Middle-earth and Valinor, is perilous but essentially good. 
 
 **Rivers**, which are moving, are basically good, or at least free from the influence of the Enemy. The Withywhindle is the most problematic river, but my sense (may be wrong) is that - like Fangorn - here we have a natural, treeish magic, not the work of Sauron. Rivers are problematic for Ring wraiths, deeply so in the case of the Bruinen. A diverted river also cleanses Isengard.
