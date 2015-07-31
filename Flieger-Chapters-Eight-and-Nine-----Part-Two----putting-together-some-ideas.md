@@ -1,0 +1,24 @@
+[Tom]Going through all the uses of "dream/s/ed" etc and rereading chapter 8 and 9 I am beginning to get an idea of where to go. Bear with me as I work my way through it.
+
+Flieger writes (175-76):
+
+>"[In the Lord of the Rings] dreams are not so much a part of the action as correlative to it.  They 
+>correlate the waking and the sleeping worlds, they parallel or contrast conscious with unconscious 
+>experience, and they act as chronological markers. Free in a way the rest of the narrative is not to 
+>move beyond the confines of conscious experience, the dreams in The Lord of the Rings reach into 
+>unsuspected regions of the mind, bridge time and space, and so demonstrate the interrelationship 
+>between dreaming and waking that the two states can be seen as a greater whole."
+
+
+[Tom] I would argue that the whole is yet greater, that what we see is a continuum of consciousness or 
+perception that encompasses various states across a spectrum.  The boundaries between one state and another are permeable.  This it can sometimes be difficult to say which is in play, even for the characters.
+
+* normal consciousness -- just what you'd think it is
+
+* dreamlike consciousness --  may be described as "half in a dream" or "in a waking dream," etc. (Frodo in the Dead Marshes (4.ii.627, 628, 630, 632 - nightmare - 634, though more than one thing is going on here; Sam on first seeing the Elves) or they think they are dreaming, but aren't (Frodo seeing Gollum in Moria (2.iv.318), Sam seeing Gollum on the river (2.ix. 382-83). Merry and Pippin with the Orcs (3.iii.444, 448, 450).
+
+* enchanted consciousness  --  Frodo, Merry, and Pippin, but not Sam, with Old Man Willow. Sam doesn't fall for OMW's singing, but at first tells Frodo he must have been dreaming. Frodo's experience on elvish minstrelsy in Rivendell.  Perhaps the entire episode in Lothlorien.  The experience of Saruman's voice. Frodo after being stabbed with the Morgul blade.  Aragorn and Frodo in Lothlorien.  Galadriel's mirror and the palantir would likely fit in here 
+
+* wider consciousness --  The perception of the world one experiences while wearing the ring and/or because he is the ringbearer. Gandalf's perception of the world as he lies on the top of Zirak-Zigil. Galadriel's perception, whereby she expects to be able "to see" Gandalf even when he is not present, and by which she can enter the minds of others, as she does with the Company in Lothlorien, and later when she, Elrond, Celeborn, and Gandalf are communicating telepathically.   Frodo's seeing Glorfindel as he appears "on the other side."
+
+* dream consciousness  -- the actual dream state, since dreams are often not just dreams.  They can be prophetic or see into the past. 
