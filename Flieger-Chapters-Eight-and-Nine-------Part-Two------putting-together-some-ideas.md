@@ -15,7 +15,7 @@ perception that encompasses various states across a spectrum.  The boundaries be
 
 * normal consciousness -- just what you'd think it is
 
-* dreamlike consciousness --  may be described as "half in a dream" or "in a waking dream," etc. (Frodo in the Dead Marshes (4.ii.627, 628, 630, 632 - nightmare - 634, though more than one thing is going on here; Sam on first seeing the Elves, 1.iii.85) or they think they are dreaming, but aren't (Frodo seeing Gollum in Moria (2.iv.318), Sam seeing Gollum on the river (2.ix. 382-83). Merry and Pippin with the Orcs (3.iii.444, 448, 450).
+* dreamlike consciousness --  may be described as "half in a dream" or "in a waking dream," etc. (Frodo in the Dead Marshes (4.ii.627, 628, 630, 632 - nightmare - 634, though more than one thing is going on here; Sam on first seeing the Elves, 1.iii.85) or characters think they are dreaming, but aren't (Frodo seeing Gollum in Moria (2.iv.318), Sam seeing Gollum on the river (2.ix. 382-83). Merry and Pippin with the Orcs (3.iii.444, 448, 450).
 
 * enchanted consciousness  --  Frodo, Merry, and Pippin, but not Sam, with Old Man Willow. Sam doesn't fall for OMW's singing, but at first tells Frodo he must have been dreaming (1.vi.117). Frodo's experience on elvish minstrelsy in Rivendell (2.i.237).  Perhaps the entire episode in Lothlorien.  The experience of Saruman's voice (3.x.580). Frodo after being stabbed with the Morgul blade.  Aragorn and Frodo in Lothlorien (2.vi.352).  Galadriel's mirror and the palantir would likely fit in here. As would the dreams that come to those suffering from the Black Breath (5.viii.858, 860, 863, 865, 868).
 
@@ -51,7 +51,7 @@ After examining the various pre-publication phases of the Merry's dream in the b
 
 That the swords have not rusted also links the time Merry dreamt of to the present time.
 
-So we can see that Tolkien does do something with Merry's dream. It corresponds with the vision Bombadil calls up through his words.  Just as Merry's dream remembers the defeat of the Dunedain in the past, so the vision of Strider with a star upon his brow summons the future.  The broach Bombadil takes for Goldberry reinforces this.
+So we can see that Tolkien does do something with Merry's dream. It corresponds with the vision Bombadil calls up through his words.  Just as Merry's dream remembers the defeat of the Dunedain in the past, so the vision of Strider with a star upon his brow summons the future.  The brooch Bombadil takes for Goldberry reinforces this.
 
 
 
@@ -76,7 +76,3 @@ That's all my consciousness can handle for now.
 
 [Tom]
 ***
-
-
-
-
