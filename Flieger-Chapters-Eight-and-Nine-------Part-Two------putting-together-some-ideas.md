@@ -23,25 +23,21 @@ perception that encompasses various states across a spectrum.  The boundaries be
 
 Consider also what Aragorn says about the wraiths in response to Merry's question about the riders' ability to see (1.xi.189), which reveals the differences and limits of their perceptions/consciousness now that they have been drawn into the part of reality that they inhabit (for want of a better description).
 
->"They themselves do not see the world of light as we do, but our shapes cast shadows in their minds, 
->which only the noon sun destroys; and in the dark they perceive many signs and forms that are hidden from us: >then they are most to be feared. And at all times they smell the blood of living things, desiring and hating it. >Senses, too, there are other than sight or smell. We can feel their presence – it troubled our hearts, as soon as >we came here, and before we saw them; they feel ours more keenly."
+>"They themselves do not see the world of light as we do, but our shapes cast shadows in their minds, which only >the noon sun destroys; and in the dark they perceive many signs and forms that are hidden from us: then they are >most to be feared. And at all times they smell the blood of living things, desiring and hating it. Senses, too, >there are other than sight or smell. We can feel their presence – it troubled our hearts, as soon as we came >here, and before we saw them; they feel ours more keenly."
 
 * dream consciousness  -- the actual dream state, "conscious" since dreams are often not just dreams.  They can be prophetic (1.viii.135; 2.ii.246) or see into the past (1.vii.127, cf. 2.ii.261; 1.viii.143).
 
 ***
 
->"Some dreams are touched so lightly that they are barely remembered even by the dreamers themselves.... 
->Here, as often in real life, it is the act of dreaming that is remembered, rather than some the dream 
->itself.  The substance vanishes with the waking but leaves some essence of itself behind.  In these 
->cases the dream-substance is of definite, though not always immediately relevant, importance, and the 
->subject matter warrants a close look" p. 176
+>"Some dreams are touched so lightly that they are barely remembered even by the dreamers themselves.... Here, as >often in real life, it is the act of dreaming that is remembered, rather than some the dream itself.  The >substance vanishes with the waking but leaves some essence of itself behind.  In these cases the dream-substance >is of definite, though not always immediately relevant, importance, and the subject matter warrants a close look" 
+
+>p. 176
 
 After examining the various pre-publication phases of the Merry's dream in the barrow and pointing out the implications of Merry's "time-travel" in the dream, Flieger says that Tolkien does nothing with M's dream in the barrow (178-79). I don't think that is quite accurate.  To be sure he does nothing overt, but the the impression of past time conveyed by the dream is picked up by Tom Bombadil's remarks on the woman who wore the brooch he picks out for Goldberry (1.ix.145), which tells us that he knows whose barrow this is, and thus establishes a clear link of memory to the past which had touched Merry.  And this leads to his conjuring the vision of the line of Dunedain culminating in Aragorn (1.viii.146), who is nearby, who will soon be just out of our sight (1.x.163-64), and whom we will presently meet (1.ix.156 ff.):
 
 >'Here is a pretty toy for Tom and for his lady! Fair was she who long ago wore this on her shoulder. Goldberry >shall wear it now, and we will not forget her!'
 
->For each of the hobbits he chose a dagger, long, leaf-shaped, and keen, of marvellous workmanship,
->damasked with serpent-forms in red and gold. They gleamed as he drew them from their black sheaths, wrought of >some strange metal, light and strong, and set with many fiery stones. Whether by some virtue in these sheaths or >because of the spell that lay on the mound, the blades seemed untouched by time, unrusted, sharp, glittering in >the sun. 
+>For each of the hobbits he chose a dagger, long, leaf-shaped, and keen, of marvellous workmanship, damasked with >serpent-forms in red and gold. They gleamed as he drew them from their black sheaths, wrought of some strange >metal, light and strong, and set with many fiery stones. Whether by some virtue in these sheaths or because of >the spell that lay on the mound, the blades seemed untouched by time, unrusted, sharp, glittering in the sun. 
 
 >'Old knives are long enough as swords for hobbit-people,' he said. 'Sharp blades are good to have, if Shire-folk >go walking, east, south, or far away into dark and danger.' Then he told them that these blades were forged many >long years ago by Men of Westernesse: they were foes of the Dark Lord, but they were overcome by the evil king of >Carn Dum in the Land of Angmar. 
 
