@@ -58,9 +58,12 @@ So we can see that Tolkien does do something with Merry's dream. It corresponds 
 ***
 
 
-Lastly, for now, let's give a little thought to Frodo's dream at Crickhollow (1.v.108). He dreams of the sea and the tower, and though Frodo has never seen the sea the sound of it has often disturbed his dreams.  As I just argued [recently](http://alasnotme.blogspot.com/2015/07/why-does-roaring-of-sea-disquiet-valar.html), this disquiet that the sea provokes links back to the Music of the Ainur and ultimately to the mind of Il&uacute;vatar.  The tower links him to the Palant&iacute;r, which links him through Elendil to N&uacute;menor, and before that to Valinor and to F&euml;anor, who made the Palant&iacute;ri and whom Gandalf believed it would be possible to reach back through time to see using the Palant&iacute;r: 
+Lastly, for now, let's give a little thought to Frodo's dream at Crickhollow (1.v.108). He dreams of the sea and the tower, and though Frodo has never seen the sea the sound of it has often disturbed his dreams.  As I just argued [recently](http://alasnotme.blogspot.com/2015/07/why-does-roaring-of-sea-disquiet-valar.html), this disquiet that the sea provokes links back to Ulmo and the Music of the Ainur and ultimately to the mind of Il&uacute;vatar.  The tower links him to the Palant&iacute;r, which links him through Elendil to N&uacute;menor, and before that to Valinor and to F&euml;anor, who made the Palant&iacute;ri and whom Gandalf believed it would be possible to reach back through time to see using the Palant&iacute;r: 
 
->"to look across _the wide seas of water and of time_ to Tirion the Fair, and perceive the unimaginable hand and >mind of F&euml;anor at their work, whole both the White Tree and the Golden were in flower!" He sighed and fell >silent.
+>"to look __across the wide seas of water and of time__ to Tirion the Fair, and perceive the unimaginable hand and >mind of F&euml;anor at their work, whole both the White Tree and the Golden were in flower!" He sighed and fell >silent.
 
-tower, and perhaps to "touch his mind"  -- does that mean contact him?  
+So we have links _across the wide seas of water and of time_ through the tower and the palant&iacute;r, and through the tower and the sea to the Valar and Il&uacute;vatar. Thus:
 
+* dream>tower>palant&iacute;r>Elendil>N&uacute;menor>Valinor>F&euml;anor, and
+
+* dream>tower>sea>Ulmo>Music>Il&uacute;vatar
