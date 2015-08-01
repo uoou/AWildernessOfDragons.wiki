@@ -11,7 +11,7 @@ Flieger writes (175-76):
 
 
 [Tom] I would argue that the whole is yet greater, that what we see is a continuum of consciousness or 
-perception that encompasses various states across a spectrum.  The boundaries between one state and another are permeable.  This it can sometimes be difficult to say which is in play, even for the characters.
+perception that encompasses various states across a spectrum.  The boundaries between one state and another are permeable.  Thus it can sometimes be difficult to say which is in play, even for the characters.
 
 * normal consciousness -- just what you'd think it is
 
