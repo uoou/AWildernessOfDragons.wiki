@@ -129,4 +129,9 @@ years and years, after all you have done."
 been saved, but not for me.  It must often be so, Sam, when things are in danger: some one has to give 
 them up, lose them, so that others may keep them."
 
-And Frodo then goes on to describe how Sam and his family will live very happily ever after together.
+And Frodo then goes on to describe how Sam and his family will live very happily ever after together. 
+
+Now, as we saw in the passages from Three's Company and The Ring Goes South, Frodo started out with a rather gloomy outlook on returning to the Shire alive, and things certainly didn't get any better or more promising for him. Even the chapter which ends with Frodo saying he felt like he was falling back to sleep begins with him saying to Gandalf, on October 6th, the anniversary of Weathertop (RK 6.vii.989): 
+
+>"Though I may come to the Shire, it will not seem the same; for I shall not be the same. I am wounded 
+with knife, sting, and tooth, and with a long burden. Where shall I find rest?"
