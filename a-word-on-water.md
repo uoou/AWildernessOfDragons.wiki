@@ -52,6 +52,7 @@ Postscript: perhaps even the dreams at the house of Tom Bombadil are related to 
 Reaching the northernmost corner of the lake the company fords 'a narrow creek... green and stagnant', 'under the weedy pools were sliding and greasy stones... Frodo shuddered with disgust at the touch of the dark unclean water on his feet.' As Sam, the last of the Company, leads Bill to the far side 'there came a soft sound: a swich, followed by a plop... Turning quickly they saw ripples, black-edged with shadow... There was a bubbling noise, and then silence.'  
 
 Outside the gate: Boromir throws a stone into the water, which vanishes 'with a soft slap; but at the same instant there was a swish and a bubble...' Frodo admonishes him: 'I am afraid of the pool. Don't disturb it!'  
+
 The gate opens at the speaking of the password, as Gandalf sets his foot on the lowest step: 'Frodo felt something seize him by the ankle' - turning round the others 'saw the waters of the lake seething, as if a host of snakes were swimming up from the southern end. Out from the water a long sinuous tentacle had crawled; it was pale-green and luminous and wet. Its fingered end had hold of Frodo's foot, and was dragging him into the water.' Sam slashes at the tentacle, which lets go of Frodo: 'Twenty other arms came rippling out. The dark water boiled, and there was a hideous stench.' The Company runs up the steps into Moria and: 'Many coiling arms seized the doors on either side, and with horrible strength, swung them round. With a shattering echo they slammed, and all light was lost. A noise of rending and crashing came dully through the ponderous stone.'  
 
 Inside Moria Frodo says: 'I felt that something horrible was near from the moment that my foot touched the water'. Gandalf says he does not know what the thing was: 'but the arms were all guided by one purpose. Something has crept, or has been driven out of dark waters under the mountains.'  
@@ -60,35 +61,33 @@ Note that it is not here but in the chapter 'The Bridge of Khazad-dûm' that we 
 
 
 ### Mirrormere  
-_The world was young, the mountains green,_
-_No stain yet on the Moon was seen,_
-_No words were laid on stream or stone_
-_When Durin woke and walked alone._
-_He named the nameless hills and dells;_
-_He drank from yet untasted wells;_
-_He stooped and looked in **Mirrormere**,_
-_And saw a crown of stars appear,_
-_As gems upon a silver thread,_
-_Above the shadows of his head._
-
+_The world was young, the mountains green,_  
+_No stain yet on the Moon was seen,_  
+_No words were laid on stream or stone_  
+_When Durin woke and walked alone._  
+_He named the nameless hills and dells;_  
+_He drank from yet untasted wells;_  
+_He stooped and looked in **Mirrormere**,_  
+_And saw a crown of stars appear,_  
+_As gems upon a silver thread,_  
+_Above the shadows of his head._  
 ....
-
-_The world is grey, the mountains old,_
-_The forge's fire is ashen-cold;_
-_No harp is wrung, no hammer falls:_
-_The darkness dwells in Durin's halls'_
-_The shadow lies upon his tomb_
-_In Moria, in Khazad-dûm._
-_But still the sunken stars appear_
-_In dark and windless **Mirrormere**;_
-_There lies his crown in water deep,_
+_The world is grey, the mountains old,_  
+_The forge's fire is ashen-cold;_  
+_No harp is wrung, no hammer falls:_  
+_The darkness dwells in Durin's halls'_  
+_The shadow lies upon his tomb_  
+_In Moria, in Khazad-dûm._  
+_But still the sunken stars appear_  
+_In dark and windless **Mirrormere**;_  
+_There lies his crown in water deep,_  
 _Till Durin wakes again from sleep._  
 
   ('A Journey in the Dark')
 
 'The Bridge of Khazad-dûm': Mirror mere (two words) appears in the book found by Balin's tomb: 'He [Balin] went alone to look in Mirror mere. an orc shot him from behind a stone.'  
 
-''Lothlórien': outside Moria: 'Less than a mile away... there lay a mere. It was long and oval, shaped like a great spear-head thrust deep into the northern glen; but its southern end was beyond the shadows under the sunlit sky. Yet its waters were dark: a deep blue like clear evening sky seen from a lamp-lit room. Its face was still and unruffled. About it lay a smooth sward, shelving down on all sides to its bare unbroken rim.'  
+'Lothlórien': outside Moria: 'Less than a mile away... there lay a mere. It was long and oval, shaped like a great spear-head thrust deep into the northern glen; but its southern end was beyond the shadows under the sunlit sky. Yet its waters were dark: a deep blue like clear evening sky seen from a lamp-lit room. Its face was still and unruffled. About it lay a smooth sward, shelving down on all sides to its bare unbroken rim.'  
 
 The Company passes Durin's Stone, 'a single column broken at the top', 'cracked and weather-worn' and with 'faint runes upon its side' that 'could not be read' - 'This pillar marks the spot where Durin first looked in the Mirrormere' says Gimli.  
 
