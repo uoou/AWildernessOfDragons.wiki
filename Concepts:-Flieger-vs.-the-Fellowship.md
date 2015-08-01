@@ -6,7 +6,7 @@ The point of this page is to bring these two methodological strictures together.
 
 This is not to criticize Tom: without his worrying his bone we would not have got anywhere. Rather it is to try to advance to the next step in light of his textual exegesis.
 
-In the appropriate space below I invite all of us to try to state, as succinctly as possible, Flieger's argument(s) in chapters 8 and 9, Tom's idea criticism and revised idea, and finally any further ideas put forward by others among our Fellowship.
+In the appropriate space below I invite all of us to try to state, as succinctly as possible, Flieger's argument(s) in chapters 8 and 9, Tom's criticism and revised idea, and finally any further ideas put forward by others among our Fellowship.
 
 ***
 **Flieger**:
