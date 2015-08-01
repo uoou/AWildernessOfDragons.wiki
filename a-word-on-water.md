@@ -11,7 +11,9 @@ The **Sea**, which connects Middle-earth and Valinor, is perilous but essentiall
 
 **Rivers**, which are moving, are basically good, or at least free from the influence of the Enemy. The Withywhindle is the most problematic river, but my sense (may be wrong) is that - like Fangorn - here we have a natural, treeish magic, not the work of Sauron. Rivers are problematic for Ring wraiths, deeply so in the case of the Bruinen. A diverted river also cleanses Isengard.
 
-**Meres**, or pools, or lakes are where it is at: this is where the real Middle-earth magic is found, but that magic may be both good and bad. We are talking here a bounded body of water, which includes both the Dead Marshes (where the term 'mere' is used) and Galadriel's Mirror. Whether the pool is Elvish or associated with the Enemy is manifested by the state of the water - clear is Elvish, stagnant (gateway to Moria, Dead Marshes) is the Enemy.
+**Meres**, or pools, or lakes are where it is at: this is where the real Middle-earth magic is found, but that magic may be both good and bad. We are talking here a bounded body of water, which includes both the Dead Marshes (where the term 'mere' is used) and Galadriel's Mirror.  
+
+Whether the pool is Elvish or associated with the Enemy is manifested by the state of the water - clear is Elvish, stagnant (gateway to Moria, Dead Marshes) is the Enemy. But even more importantly, good things are seen in the **reflection** of a pool, while bad water does not reflect but has rather something evil **under the surface** (the watcher outside Moria, or the fell spirits in the Dead Marshes).
 
 In relation to **dreams**: on a first guess, I'd say that rivers and the sea are associated with sleep and dream at various points, but the looking into the mere or pool is _as_ a dream.
 
@@ -50,9 +52,12 @@ Postscript: perhaps even the dreams at the house of Tom Bombadil are related to 
 
 ### Moria entrance  
 'A Journey in the Dark': by the entrance _used_ to run Sirannon, the Gate-stream, which 'used to be swift and noisy'; but the Gate-stream has dried up because the Sirannon has been dammed and has now filled all the valley before Moria - 'a dark still lake. **Neither sky nor sunset was reflected on its sullen surface**'. The lake water is described as not only sullen but also 'gloomy' and 'ominous' (narrator) and with 'an unwholesome look' (Gandalf). 
+
 Reaching the northernmost corner of the lake the company fords 'a narrow creek... green and stagnant', 'under the weedy pools were sliding and greasy stones... Frodo shuddered with disgust at the touch of the dark unclean water on his feet.' As Sam, the last of the Company, leads Bill to the far side 'there came a soft sound: a swich, followed by a plop... Turning quickly they saw ripples, black-edged with shadow... There was a bubbling noise, and then silence.'  
+
 Outside the gate: Boromir throws a stone into the water, which vanishes 'with a soft slap; but at the same instant there was a swish and a bubble...' Frodo admonishes him: 'I am afraid of the pool. Don't disturb it!'  
 The gate opens at the speaking of the password, as Gandalf sets his foot on the lowest step: 'Frodo felt something seize him by the ankle' - turning round the others 'saw the waters of the lake seething, as if a host of snakes were swimming up from the southern end. Out from the water a long sinuous tentacle had crawled; it was pale-green and luminous and wet. Its fingered end had hold of Frodo's foot, and was dragging him into the water.' Sam slashes at the tentacle, which lets go of Frodo: 'Twenty other arms came rippling out. The dark water boiled, and there was a hideous stench.' The Company runs up the steps into Moria and: 'Many coiling arms seized the doors on either side, and with horrible strength, swung them round. With a shattering echo they slammed, and all light was lost. A noise of rending and crashing came dully through the ponderous stone.'  
+
 Inside Moria Frodo says: 'I felt that something horrible was near from the moment that my foot touched the water'. Gandalf says he does not know what the thing was: 'but the arms were all guided by one purpose. Something has crept, or has been driven out of dark waters under the mountains.'
 
 
