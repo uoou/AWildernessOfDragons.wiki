@@ -44,10 +44,6 @@ And secondly, Tom Bombadil's words to Old Man Willow: "You should not be **wakin
 
 -- As Tom notes on his dream page, we are not told the content of the dreams of the hobbits when under the spell of Old Man Willow. Nevertheless, my intuition here is that this is a key passage introducing the reader to what will become pervasive themes of sleep and dream. To begin with there is this contrast of states: Old Man Willow is awake when he should be asleep, while the hobbits are dreaming when they should be awake. And then this first adventure outside the Shire invites a confusion between dream and waking magic - what Frodo is sure (and we the readers fairly sure) actually happened, Sam takes to be a dream. This is perhaps a sign of what is to come as the journey into the heart of Middle-earth proceeds... 
 
-And note: 
-(1) the next adventure - on the Barrow Downs - sees Merry's 'reincarnation' dream: point being that dreaming is interwoven with the first steps of the journey;
-(2) Compare the contrast of dream and awake state by the Withywhindle with Frodo after Weathertop ('Flight to the Ford'): at night Frodo "felt that black shapes were advancing to smother him; but when he sat up he saw nothing but the back of Strider sitting hunched up, smoking his pipe, and watching. He lay down again and passed into an uneasy dream, in which he walked on the grass in his garden in the Shire, but it seemed faint and dim, less clear than the tall black shadows that stood looking over the hedge."
-
 Postscript: perhaps even the dreams at the house of Tom Bombadil are related to the river? Remember, this is also the house of Goldberry, river-woman's daughter. And this makes me recognize that I should add something more about the Withywhindle itself, in addition to the above on Old Man Willow...
 
 ### Moria entrance  
