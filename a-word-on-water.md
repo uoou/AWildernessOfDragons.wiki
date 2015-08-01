@@ -71,7 +71,7 @@ _He stooped and looked in **Mirrormere**,_
 _And saw a crown of stars appear,_  
 _As gems upon a silver thread,_  
 _Above the shadows of his head._  
-....
+....   
 _The world is grey, the mountains old,_  
 _The forge's fire is ashen-cold;_  
 _No harp is wrung, no hammer falls:_  
