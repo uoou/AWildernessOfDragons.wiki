@@ -11,7 +11,7 @@ Flieger writes (175-76):
 
 
 [Tom] I would argue that the whole is yet greater, that what we see is a continuum of consciousness or 
-perception that encompasses various states across a spectrum.  The boundaries between one state and another are permeable.  Thus it can sometimes be difficult to say which is in play, even for the characters.
+perception that encompasses various states across a spectrum.  The boundaries between one state and another are permeable.  Thus it can sometimes be difficult to say which is in play, even for the characters. I would categorize these different states as follows below. (The arrangement of these categories is not meant to indicate an order, like, e.g., the order of colors in the spectrum. I do believe that the order is roughly correct, moving from normal consciousness to dream consciousness, but it could be adjusted. I am also not satisfied with the phrase "wider consciousness.")
 
 * normal consciousness -- just what you'd think it is
 
