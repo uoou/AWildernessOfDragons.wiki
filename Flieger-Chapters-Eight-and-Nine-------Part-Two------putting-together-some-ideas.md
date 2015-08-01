@@ -75,125 +75,79 @@ That's all my consciousness can handle for now.
 
 
 [Tom] Chapter 9 is I think the weakest link in this otherwise brilliant book.  I believe that Flieger's 
-
 binary way of viewing states of consciousness (dream/not dream) misleads her into an analysis that is 
-
 internally logical, but flawed in the end because what we have in LotR is not binary. It was my 
-
 reaction to her account of what is going on with Frodo that led me to look closely at all the other 
-
 passages involving "dream" words and to categorize them as in part one of this discussion.  This in 
+turn has led me to the rough schema of states of consciousness that I outlined above. At the heart of this chapter, as its title suggests, is the binary division of dream/awake. She focusses on the passage from RK 6.vii.997, where about to return to the Shire, Merry and Frodo have the following exchange:
 
-term led me to the rough schema of states of consciousness that I have outlined above.
-
-At the heart of this chapter, as its title suggests, is the binary division of dream/awake. She 
-
-focusses on the passage from RK 6.vii.997, where about to return to the Shire, Merry and Frodo have the 
-
-following exchange:
-
-"Well here we are, just the four of us that started out together," said Merry.  "We have left all the 
-
+>"Well here we are, just the four of us that started out together," said Merry.  "We have left all the 
 rest behind, one after another.  It seems almost like a dream that has slowly faded."
 
-"Not to me," said Frodo. "To me it feels more like falling asleep again."
+>"Not to me," said Frodo. "To me it feels more like falling asleep again."
 
-And much of the rest of her analysis rests on this opposition.  But I would argue that it is a false 
-
-opposition, because, however Frodo may feel at this moment, that is not what in fact happens to him.  
-
-It may well reflect his hopes after the experience he has had, but it does not reflect his reality, 
-
-which remains plagued by both the possession and loss of the ring.  Frodo, in fact, is wrong, and 
-
-Flieger follows him into his error.
+And much of the rest of her analysis rests on this opposition.  But I would argue that it is a false opposition, because, however Frodo may feel at this moment, that is not what in fact happens to him. It may well reflect his hopes after the experience he has had, but it does not reflect his reality, which remains plagued by both the possession and loss of the ring.  Frodo, in fact, is wrong, and Flieger follows him into his error.
 
 Let's back up a long way here. All the way back in Three's Company Frodo says of his prospective 
-
 journey (FR 1.iii.66) "What is to be my quest? Bilbo went to find a treasure, there and back again, but 
-
 I go to lose one, and not return, as far as I can see." The contrast he draws between himself and Bilbo 
-
 here makes it pretty clear that he does not expect to live through this quest. So, we we need to take 
-
 note first of all that Frodo is wrong. He does return. Injured bodily, yes, scarred spiritually, yes, 
-
 but he returns alive, which is what he did not expect to do.  There is also the very subtle fact, which 
-
 is very scary when you first notice it, that Frodo already, even now, thinks of the Ring as a treasure. 
-
 Like his inability to throw the Ring into the fireplace at Bag End in The Shadow of the Past, that is a 
-
 bad sign of things to come. Hold those thoughts.
 
 In Rivendell Frodo, Sam, and Bilbo are having a conversation (FR 2.iii.273-74):
 
-"What about helping me with my book,[" said Bilbo, "] and making a start on the next.  Have you thought 
-
+>"What about helping me with my book,[" said Bilbo, "] and making a start on the next.  Have you thought 
 of an ending?"
 
-"Yes, several, and all are dark and unpleasant," said Frodo.
+>"Yes, several, and all are dark and unpleasant," said Frodo.
 
-"Oh, that won't do!" said Bilbo. "Books ought to have good endings. How would this do: <i>and they all 
-
+>"Oh, that won't do!" said Bilbo. "Books ought to have good endings. How would this do: <i>and they all 
 settled down and lived together happily ever after?</i>"
 
-"It will do well, if it ever comes to that," said Frodo.
+>"It will do well, if it ever comes to that," said Frodo.
 
-"Ah!" said Sam. "And where will they live? That's what I often wonder."
+>"Ah!" said Sam. "And where will they live? That's what I often wonder."
 
 So again, Frodo sees his "adventure" in contrast to Bilbo's. Again he does not foresee his return. 
-
 Again he is wrong. Sam, by contrast, is so sure of a happy return that he "often wonder[s]" where they 
-
 will live.  Sam, ever preoccupied with Story and clearly aware that he's in one, not only asks where 
-
 stories come from (FR 2.ii.44), but also spends time thinking about what happens to the heroes 
-
 afterwards. His perspective is opposed to Frodo's, and aligned with Bilbo's.  
 
 Now let's jump to the end.  Almost as if in response to Sam's remarks at Rivendell, Frodo has Sam and 
-
 Rosie move into Bag End with him as soon as they are married, and we are also told that Merry and 
-
 Pippin are living together at Crickhollow, where they give wonderful parties (RK 6.ix.1024-25). Things 
-
 look rather bright for the moment, but a closer look reveals much.  Right before Sam marries Rosie and 
-
 moves into Bag End, on 13 March, the anniversary of Frodo's being stung by Shelob and tortured by the 
-
 orcs, Frodo is discovered by farmer Cotton, "lying on his bed, half in a dream."
 
-"It is gone forever," [Frodo] said, "and all is dark and empty."
+>"It is gone forever," [Frodo] said, "and all is dark and empty."
 
 And directly after we are told about Merry and Pippin, we are told that Frodo drops out of the life of 
-
 the Shire, that his deeds are ignored, and that he begins to be ill, first in connection with being 
-
 stabbed by the Morgul knife (RK 6.ix.1025), then again in March, the anniversary of his suffering in 
-
 Mordor and the loss of the Ring (1025-26). 
 
 Frodo's suffering thus bookends the happiness of the others, and links directly back to his experiences in Mordor, for most of which he was not in a normal state of consciousness, in which all he could see was the wheel of fire and all his memories of normal waking life, were just simply gone (RK 6.iii.937-38):
 
-"Do you remember that bit of rabbit, Mr. Frodo?" he said. "And our place under the warm bank in Captain Faramir's country, the day I saw an oliphaunt?"
+>"Do you remember that bit of rabbit, Mr. Frodo?" he said. "And our place under the warm bank in Captain Faramir's country, the day I saw an oliphaunt?"
 
-"No, I am afraid not, Sam," said Frodo. "At least, I know that such things happened, but I cannot see them. No taste of food, no feel of water, no sound of wind, no memory of tree or grass or flower, no image of moon or star are left to me. I am naked in the dark. Sam, and there is no veil between me and the wheel of fire. I begin to see it even with my waking eyes, and all else fades."
+>"No, I am afraid not, Sam," said Frodo. "At least, I know that such things happened, but I cannot see them. No taste of food, no feel of water, no sound of wind, no memory of tree or grass or flower, no image of moon or star are left to me. I am naked in the dark. Sam, and there is no veil between me and the wheel of fire. I begin to see it even with my waking eyes, and all else fades."
 
 In the fall of the year after Sam and Rosie move in Frodo turns over the book containing the story of their adventures to Sam, not failing to point out that there is a little more left to be written -- by Sam himself. He then asks Sam to go with him on a short journey, in which they at first seeme to be retracing the path of their firsr journey.  Sam points out the tree where Frodo had hidden from the first black rider they met (1027). "It seems like a dream now," says Sam.
 
 They meet the Elves and Frodo reveals to Sam his destination.  He is going to the Havens to depart from 
-
 Middle-earth (1028-29)
 
-"But," said Sam, and tears started in his eyes, "I thought you were going to enjoy the Shire, too, for 
-
+>"But," said Sam, and tears started in his eyes, "I thought you were going to enjoy the Shire, too, for 
 years and years, after all you have done."
 
-"So I thought, too, once.  But I have been too deeply hurt, Sam. I tried to save the Shire, and it has 
-
+>"So I thought, too, once.  But I have been too deeply hurt, Sam. I tried to save the Shire, and it has 
 been saved, but not for me.  It must often be so, Sam, when things are in danger: some one has to give 
-
 them up, lose them, so that others may keep them."
 
 And Frodo then goes on to describe how Sam and his family will live very happily ever after together.
