@@ -35,5 +35,7 @@ I contend that this fivefold division of the states of consciousness (anybody go
 
 I hope that helps clarify what I think she's talking about as well as what I think I am talking about.[Tom]
 
+[tom] Let me add that I am not advocating writing a paper in which we say that Flieger is wrong. In the first place she's quite right in the analysis she presents in the book as a whole.  In the second place we are trying to get this published in her Festschrift. Practically and rhetorically, that would be a very wrongheaded approach. What we are doing is refining a piece of her analysis which would not have been possible without her in the first place.  We are building upon her achievements, standing on the shoulders of giants....
+
 ***
 **Others**:
