@@ -124,3 +124,16 @@ _A vision it was that you saw, I think, and no more, some shadow of evil fortune
 _‘Nay, it was not so,’ said Faramir. ‘For **his works fill the heart with loathing** ; but my heart was filled with grief and pity.’_
 
 Compare the enigma of how Boromir came from the falls off Rauros without floundering with Flieger's comments concerning Tolkien's treatment of time as a plain and simultaneously occurring in the past and the present and future. [If you can elaborate on this it would be very welcome!]
+
+
+***
+
+[Tom] Simon, it just struck me, reading of water and reflections, that an echo is the reflection of a sound, and "in water lives yet the echo of the Music of the Ainur more than in any substance else that is in this earth" (Silm. 19).
+
+At the end Frodo hears the singing coming across the water from Valinor before the light of the rising sun allows him to see it (RK 6.ix.1030), which, back on the hither shore, is paralleled by "the sigh and murmur of the waves [sinking] deep into Sam's heart," which is followed by the singing of Merry and Pippin, and by Sam crossing the The Water* and seeing the lights of home, where he has Elanor, whose name means sun-star, placed in his lap.
+
+Both Frodo and Sam are now home.
+
+It is also true, and maybe even relevant, that sound precedes sight in the Ainulindale just as it seems to do in Genesis.  "And God said "Let there be light."
+
+*Coming back from the Havens on the East Road, Sam would have had to cross The Water to get to Bag End.
