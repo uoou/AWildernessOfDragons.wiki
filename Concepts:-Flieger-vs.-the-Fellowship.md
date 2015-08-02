@@ -14,6 +14,24 @@ In the appropriate space below I invite all of us to try to state, as succinctly
 
 ***
 **Tom**:
+[Tom]
+I regret that I was not more clear in the notes I added in the last few days.  A lot of what I wrote there was thinking out loud, as it were, about the evidence and allowing it to lead me to some sort of understanding or theory that could then be tested against further evidence and in argument. I had not meant to use anything resembling jargon, since I regard jargon as often a smokescreen or a high banner of intellectual superiority, but I was trying to precise about things, like states of consciousness, that I do not normally talk about, plus my mind was moving very quickly and I was running out of vacation days to spend on this. While I can only go some of the way with Simon about simple sentences, I can certainly agree with him about lucid expression.
+
+Here in brief, as I see it, is what Flieger is saying.  Allow me to quote again her own words:
+
+"[In the Lord of the Rings] dreams are not so much a part of the action as correlative to it.  They 
+>correlate the waking and the sleeping worlds, they parallel or contrast conscious with unconscious 
+>experience, and they act as chronological markers. Free in a way the rest of the narrative is not to 
+>move beyond the confines of conscious experience, the dreams in The Lord of the Rings reach into 
+>unsuspected regions of the mind, bridge time and space, and so demonstrate the interrelationship 
+>between dreaming and waking that the two states can be seen as a greater whole."
+
+
+I contend that this division she asserts between waking/action and sleeping/dreams does not support what she has to say about Frodo and pretty much everything in chapters 8 and 9.  This binary division is too simple. The evidence I have cited, quoted, and discusssed, seems to me to show that there are something like 5 states of consciousness as follows: 1) normal consciousness, 2) dreamlike consciousness, 3) enchanted consciousness, 4) "wider" consciousness, and 5) dream consciousness.  As I pointed out on the other page, this order is approximate, though I believe 1) and 5) are in the correct places. The others could shift or overlap even.
+
+I contend that this fivefold division of the states of consciousness (anybody got a DSMV-OFS edition?) allows us to explain what is going on here better than Flieger's twofold division, while still supporting her overall argument about as quoted above. It will also allow us, and I tried to show this some in my analysis yesterday, to fit together many of the pieces we have  talked about which do not involve dreams, things like magic, the palantir, the tower, and so on. 
+
+I hope that helps clarify what I think she's talking about as well as what I think I am talking about.[Tom]
 
 ***
 **Others**:
