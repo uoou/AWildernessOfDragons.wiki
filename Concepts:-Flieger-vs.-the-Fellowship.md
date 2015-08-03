@@ -1,26 +1,28 @@
-Tom has insisted upon the necessity of basing any ideas on a close reading of Tolkien's texts. To this I'd like to add a second principle: the necessity for simple, lucid statements as to what is being said (for, if a thought cannot be articulated in a simple sentence, then it is confused and rethinking required).
+> What we are doing is refining a piece of Flieger's analysis which would not have been possible without her in the first place.  We are building upon her achievements, standing on the shoulders of giants....
 
-This page begins to bring these two methodological principles together: starting from Tom's exemplary discussion of dreams in LOTR and in relation to Flieger's book - what are the core ideas in play, and what is the resultant big picture?
+Tom has insisted upon the importance of basing any ideas on a close reading of Tolkien's texts. To this I [Simon] add a second principle: the importance for simple, lucid statements of the ideas arising from our reading.
 
+On this page the two principles begin to come together: from Tom's exemplary reading of both LOTR and AQT in relation to dreams, we start here to discern the core ideas in play and the resultant big picture.
 
 ***
 **Flieger**:
 
-[Tom] (In her own words), Flieger is saying:
+In chapter 9 of AQT, Flieger asserts a binary division between waking/action and sleeping/dreams such that dreams are not part of but rather parallel to the waking action. Free to move beyond conscious waking experience, dreams reach into deeper regions of the mind and bridge time and space - thereby placing the waking action within a greater whole.
 
->[In LOTR] dreams are not so much a part of the action as correlative to it.  They correlate the waking and the sleeping worlds, they parallel or contrast conscious with unconscious experience, and they act as chronological markers. Free in a way the rest of the narrative is not to move beyond the confines of conscious experience, the dreams in LOTR reach into unsuspected regions of the mind, bridge time and space, and so demonstrate the interrelationship between dreaming and waking that the two states can be seen as a greater whole.
-
+[Paragraph Z: a paragraph I would like to be able to write but as yet cannot, which places this thesis of chapter 9 in relation to the wider theses of the book as a whole - in particular, what is the relation of this assertion about dreams to a wider thesis of the book regarding time?]
 
 ***
 **Tom**:
 
-I contend that this division she asserts between waking/action and sleeping/dreams does not support what she has to say about Frodo and pretty much everything in chapters 8 and 9.  This binary division is too simple. The evidence I have cited, quoted, and discussed, seems to me to show that there are something like 5 states of consciousness, as follows: 1) normal consciousness, 2) dreamlike consciousness, 3) enchanted consciousness, 4) "wider" consciousness, and 5) dream consciousness.  As I pointed out on the other page, this order is approximate, though I believe 1) and 5) are in the correct places. The others could shift or overlap even.
+Flieger's insight that dreams serve to place the waking action within a greater whole is correct and valuable. But her binary division is too simple, and indeed is undermined by her own discussion of Frodo's dreams. 
 
-I contend that this fivefold division of the states of consciousness (anybody got a DSMV-OFS edition?) allows us to explain what is going on here better than Flieger's twofold division, while still supporting her overall argument as quoted above. It will also allow us, and I tried to show this some in my analysis yesterday, to fit together many of the pieces we have talked about which do not directly and obviously involve dreams, things like magic, the palantir, the tower, the sea, the mirror, and so on. 
+A close reading of the place of dreams in LOTR reveals three intermediate (and overlapping) states of consciousness _between_ (the binary categories of) normal waking and dream consciousness: (1) dreamlike consciousness; (2) enchanted consciousness; (3) 'wider' consciousness.
 
-I hope that helps clarify what I think she's talking about as well as what I think I am talking about.[Tom]
+[Paragraph X:] Approaching LOTR with this 5-fold division of states of consciousness clarifies the nature of Frodo's dreams (i.e. improves on Flieger's analysis) while still supporting her overall argument that dreams place the waking action in a greater whole. It also illuminates many non-dream elements such as magic, the palantiri, the tower, the sea, the mirror, and so on.
 
-[tom] Let me add that I am not advocating writing a paper in which we say that Flieger is wrong. In the first place she's quite right in the analysis she presents in the book as a whole.  In the second place we are trying to get this published in her Festschrift. Practically and rhetorically, that would be a very wrongheaded approach. What we are doing is refining a piece of her analysis which would not have been possible without her in the first place.  We are building upon her achievements, standing on the shoulders of giants....
+[Simon: paragraph X is incomplete. I am not sure it faithfully captures Tom's meaning. If it does, I am not sure of just what the clarification of Frodo's dream consists in]
+
+[Paragraph Y: this is a paragraph that I want to write but cannot as yet do so regarding the relation of this revised thesis on dreams to the wider thesis of Flieger's book regarding time.]
 
 ***
 **Others**:
