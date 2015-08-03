@@ -8,6 +8,7 @@ Please, comment and query along the way, gentlemen. I'm like a dog with a bone, 
 
 [Simon: just to note the presence of at least one live reader; and also, my immediate gut reaction is that your insights and initial analysis are spot on]
 [Tom: thanks. I hope you're right and will appreciate your help sorting it all.]
+[Jerry: Just about wrapped up chapter 8, so will hold off initial thoughts for now. But just you've definitely got another live reader, Tom.] 
 
 ***
 
@@ -35,6 +36,8 @@ Two remarks for starters, one likely relevant, one just interesting.  Note how F
 [Tom: Simon, I was thinking the same thing about the mist. We might also want to give some thought to the statement in the prologue that the sea was a "token" of death to the hobbits, and remember all the dislike hobbits have of boats and bodies of water. And Frodo's parents of course were "drownded" for having the temerity to go out in a boat.  Their fear of the sea, however, is explained as a result of their growing ignorance through lack of contact with the Elves. 
 
 intimations of Valinor -- very Wordsworthian, I like it.]
+
+[Jerry: I've read through this page so far, but still need to read through your 2nd page covering 8-9, which I will do hopefully this week after completing ch. 9 myself. Just to say that my immediate reaction mirrors Simon's, i.e., _the obvious reference to make here is the discussion of Elvish fairy story as true enchantment in OFS._  Having just read this section of OFS within the last month, this immediately leapt out to me. And, like Simon, I can't believe I didn't pay more attention to this passage in FotR prior to now. I'll be following with great interest, and chipping in where I can.]
 
 ***
 
@@ -145,4 +148,3 @@ sometime "half in a dream" seems figurative, sometimes literal
  
  
 ***
-
