@@ -1,6 +1,6 @@
 > What we are doing is refining a piece of Flieger's analysis which would not have been possible without her in the first place.  We are building upon her achievements, standing on the shoulders of giants....
 
-Tom has insisted upon the importance of basing any ideas on a close reading of Tolkien's texts. To this I [Simon] add a second principle: the importance for simple, lucid statements of the ideas arising from our reading.
+Tom has insisted upon the importance of basing any ideas on a close reading of Tolkien's texts. To this I [Simon] add a second principle: the need to craft simple, lucid statements of the ideas arising from our reading.
 
 On this page the two principles begin to come together: from Tom's exemplary reading of both LOTR and AQT in relation to dreams, we start here to discern the core ideas in play and the resultant big picture.
 
