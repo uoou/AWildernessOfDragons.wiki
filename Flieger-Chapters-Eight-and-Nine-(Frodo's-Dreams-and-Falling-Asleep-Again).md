@@ -8,6 +8,7 @@ Please, comment and query along the way, gentlemen. I'm like a dog with a bone, 
 
 [Simon: just to note the presence of at least one live reader; and also, my immediate gut reaction is that your insights and initial analysis are spot on]
 [Tom: thanks. I hope you're right and will appreciate your help sorting it all.]
+
 [Jerry: Just about wrapped up chapter 8, so will hold off initial thoughts for now. But just you've definitely got another live reader, Tom.] 
 
 ***
