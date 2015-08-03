@@ -16,7 +16,7 @@ In chapter 9 of AQT, Flieger asserts a binary division between waking/action and
 
 Flieger's insight that dreams serve to place the waking action within a greater whole is correct and valuable. But her binary division is too simple, and indeed is undermined by her own discussion of Frodo's dreams. 
 
-A close reading of the place of dreams in LOTR reveals three intermediate (and overlapping) states of consciousness _between_ (the binary categories of) normal waking and dream consciousness: (1) dreamlike consciousness; (2) enchanted consciousness; (3) 'wider' consciousness.
+A close reading of the place of all the references to dreams in LOTR reveals three intermediate (and at times overlapping) states of consciousness _between_ (the binary categories of) normal waking and dream consciousness: (1) dreamlike consciousness; (2) enchanted consciousness; (3) 'wider' consciousness.
 
 [Paragraph X:] Approaching LOTR with this 5-fold division of states of consciousness clarifies the nature of Frodo's dreams (i.e. improves on Flieger's analysis) while still supporting her overall argument that dreams place the waking action in a greater whole. It also illuminates many non-dream elements such as magic, the palantiri, the tower, the sea, the mirror, and so on.
 
