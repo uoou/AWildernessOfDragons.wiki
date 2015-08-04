@@ -26,7 +26,7 @@ Approaching LOTR from this perspective yields three results:
 
 (c) Finally, it supports and expands Flieger's argument that dreams place the waking action in a greater whole.  [Brief statement as to **how** it supports and expands]  
 
-[Paragraph Y: By articulating clearly (a), (b), and (c) above we are able to clarify Flieger's whole picture of Tolkien's vision of the reality of his sub-creation... - but we are not able yet to state how it does so.]
+[Paragraph Y: By articulating clearly (a), (b), and (c) above we are able to clarify Flieger's whole picture of Tolkien's vision of the reality of his sub-creation... - but we are not yet able to state how it does so.]
 
 
 ***
