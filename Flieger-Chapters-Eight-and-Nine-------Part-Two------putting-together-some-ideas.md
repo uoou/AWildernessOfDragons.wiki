@@ -23,9 +23,9 @@ perception that encompasses various states across a spectrum.  The boundaries be
 
 Consider also what Aragorn says about the wraiths in response to Merry's question about the riders' ability to see (1.xi.189), which reveals the differences and limits of their perceptions/consciousness now that they have been drawn into the part of reality that they inhabit (for want of a better description).
 
-[Jerry: Also consider Frodo's ability to view Nenya. It is prompted by his having bourne and worn The One. Sam can see nothing except perhaps a bright star shining through her fingers. Frodo's wider consciousness or enchanted consciousness is different from Sam's.]
-
 > "They themselves do not see the world of light as we do, but our shapes cast shadows in their minds, which only the noon sun destroys; and in the dark they perceive many signs and forms that are hidden from us: then they are most to be feared. And at all times they smell the blood of living things, desiring and hating it. Senses, too, there are other than sight or smell. We can feel their presence – it troubled our hearts, as soon as we came here, and before we saw them; they feel ours more keenly."
+
+[Jerry: Also consider Frodo's ability to view Nenya. It is prompted by his having bourne and worn The One. Sam can see nothing except perhaps a bright star shining through her fingers. Frodo's wider consciousness or enchanted consciousness is different from Sam's.]
 
 * dream consciousness  -- the actual dream state, "conscious" since dreams are often not just dreams.  They can be prophetic (1.viii.135; 2.ii.246) or see into the past (1.vii.127, cf. 2.ii.261; 1.viii.143).
 
