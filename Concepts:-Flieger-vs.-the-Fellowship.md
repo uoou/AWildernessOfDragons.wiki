@@ -18,8 +18,7 @@ Flieger's insight that dreams serve to place the waking action within a greater 
 
 A close reading of the place of all the references to dreams in LOTR reveals three intermediate (and at times overlapping) states of consciousness _between_ (the binary categories of) normal waking and dream consciousness: (1) dreamlike consciousness; (2) enchanted consciousness; (3) 'wider' consciousness.
 
-[Paragraph X:] Approaching LOTR with this 5-fold division of states of consciousness clarifies the nature of Frodo's dreams (i.e. improves on Flieger's analysis) while still supporting her overall argument that dreams place the waking action in a greater whole. It also illuminates many non-dream elements such as magic, the palantiri, the tower, the sea, the mirror, and so on.
-
+[Tom][Paragraph X] Approaching LOTR from this perspective yields three results.  It clarifies the nature of Frodo's dreams by placing them within a larger context of other states of consciousness. It illuminates the many elements such as magic, the palantiri, the tower, the sea, and the mirror of Galadriel that involve states of consciousness that are neither waking nor dreaming. Finally, it supports and expands Flieger's argument that dreams place the waking action in a greater whole.
 [Simon: paragraph X is incomplete. I am not sure it faithfully captures Tom's meaning. If it does, I am not sure of just what the clarification of Frodo's dream consists in]
 
 [Paragraph Y: this is a paragraph that I want to write but cannot as yet do so regarding the relation of this revised thesis on dreams to the wider thesis of Flieger's book regarding time.]
