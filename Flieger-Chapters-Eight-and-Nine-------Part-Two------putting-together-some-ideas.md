@@ -49,7 +49,7 @@ After examining the various pre-publication phases of the Merry's dream in the b
 
 That the swords have not rusted also links the time Merry dreamt of to the present time.
 
-[Jerry: Love this. Can we say the same of Narsil? I cannot remember if it was true of the book-sword or if it was simply true of the movie-sword that it was "still sharp". I know Aragorn carried it, despite being broken, and that Boromir never had this movie-scene with it in the book. But I also know that after re-forging, it had a new light in it...which is *not* the same as to say that it had hitherto been rusty and/or dull.]
+[Jerry: Love this. Can we say the same of Narsil? I cannot remember if it was true of the book-sword or if it was simply true of the movie-sword that it was "still sharp". I know Aragorn carried it, despite being broken, and that Boromir never had this movie-scene with it in the book. But I also know that after re-forging, it had a new light in it...which is *not* the same as to say that it had hitherto been rusty and/or dull.  Also, I would propose that the attention I drew previously to foresight (e.g., Frodo's foresight of Sam's children, not yet born) would be categorised here.]
 
 So we can see that Tolkien does do something with Merry's dream. It corresponds with the vision Bombadil calls up through his words.  Just as Merry's dream remembers the defeat of the Dunedain in the past, so the vision of Strider with a star upon his brow summons the future.  The brooch Bombadil takes for Goldberry reinforces this.
 
