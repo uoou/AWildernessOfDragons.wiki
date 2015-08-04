@@ -20,15 +20,13 @@ A close reading of the place of all the references to dreams in LOTR reveals thr
 
 Approaching LOTR from this perspective yields three results:   
 
-(a) It clarifies the nature of Frodo's dreams by placing them within the larger context of other states of consciousness. [Brief statement of nature of this clarification]   
+(a) It clarifies the nature of Frodo's dreams by placing them within the larger context of other states of consciousness. [Brief statement of **how** it clarifies]   
 
-(b) It illuminates the many elements such as magic, the palantiri, the white towers, the sea, and the mirror of Galadriel that involve states of consciousness which are neither waking nor dreaming. [Brief statement of the nature of this illumination]    
+(b) It illuminates the many elements such as magic, the palantiri, the white towers, the sea, and the mirror of Galadriel that involve states of consciousness which are neither waking nor dreaming. [Brief statement of **how** it illuminates]    
 
-(c) Finally, it supports and expands Flieger's argument that dreams place the waking action in a greater whole.  [Brief statement as to how it supports and expands]  
+(c) Finally, it supports and expands Flieger's argument that dreams place the waking action in a greater whole.  [Brief statement as to **how** it supports and expands]  
 
-[Paragraph X: completion of brief statements providing content for claims (a), (b), and (c) on the nature of the clarification, illumination, and support.]
-
-[Paragraph Y: By articulating clearly (a), (b), and (c) above we are able to clarify Flieger's whole picture of Tolkien's vision of the reality of his sub-creation... - but we are not able yet to state this greater thesis.]
+[Paragraph Y: By articulating clearly (a), (b), and (c) above we are able to clarify Flieger's whole picture of Tolkien's vision of the reality of his sub-creation... - but we are not able yet to state how it does so.]
 
 
 ***
