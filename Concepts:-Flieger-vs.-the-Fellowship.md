@@ -22,7 +22,7 @@ Approaching LOTR from this perspective yields three results: (a) it clarifies th
 
 [Paragraph X: brief statements providing content for claims (a), (b), and (c) above on the nature of the clarification, illumination, and support.]
 
-[Paragraph Y: By achieving a clearer idea of Frodo's dreams in the context of other states of consciousness in LOTR we hope to clarify Flieger's whole picture of Tolkien's vision of the reality of his sub-creation... - but we are not able yet to state this greater thesis.]
+[Paragraph Y: By articulating clearly (a), (b), and (c) above we are able to clarify Flieger's whole picture of Tolkien's vision of the reality of his sub-creation... - but we are not able yet to state this greater thesis.]
 
 
 ***
