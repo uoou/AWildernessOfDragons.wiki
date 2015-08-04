@@ -49,6 +49,8 @@ After examining the various pre-publication phases of the Merry's dream in the b
 
 That the swords have not rusted also links the time Merry dreamt of to the present time.
 
+[Jerry: Love this. Can we say the same of Narsil? I cannot remember if it was true of the book-sword or if it was simply true of the movie-sword that it was "still sharp". I know Aragorn carried it, despite being broken, and that Boromir never had this movie-scene with it in the book. But I also know that after re-forging, it had a new light in it...which is *not* the same as to say that it had hitherto been rusty and/or dull.]
+
 So we can see that Tolkien does do something with Merry's dream. It corresponds with the vision Bombadil calls up through his words.  Just as Merry's dream remembers the defeat of the Dunedain in the past, so the vision of Strider with a star upon his brow summons the future.  The brooch Bombadil takes for Goldberry reinforces this.
 
 
@@ -58,7 +60,7 @@ So we can see that Tolkien does do something with Merry's dream. It corresponds 
 
 Lastly, for now, let's give a little thought to Frodo's dream at Crickhollow (1.v.108). He dreams of the sea and the tower, and though Frodo has never seen the sea the sound of it has often disturbed his dreams.  As I just argued [recently](http://alasnotme.blogspot.com/2015/07/why-does-roaring-of-sea-disquiet-valar.html), this disquiet that the sea provokes links back to Ulmo and the Music of the Ainur and ultimately to the mind of Il&uacute;vatar.  The tower links him to the Palant&iacute;r, which links him through Elendil to N&uacute;menor, and before that to Valinor and to F&euml;anor, who in the remote past made the Palant&iacute;ri and whom Gandalf believed it would be possible to reach back through time to see using the Palant&iacute;r: 
 
->"to look __across the wide seas of water and of time__ to Tirion the Fair, and perceive the unimaginable hand and mind of F&euml;anor at their work, whole both the White Tree and the Golden were in flower!" He sighed and fell silent.
+>"to look __across the wide seas of water and of time__ to Tirion the Fair, and perceive the unimaginable hand and mind of F&euml;anor at their work, while both the White Tree and the Golden were in flower!" He sighed and fell silent.
 
 So we have links __across the wide seas of water and of time__ through the tower and the palant&iacute;r, and through the tower and the sea to the Valar and Il&uacute;vatar. Thus:
 
