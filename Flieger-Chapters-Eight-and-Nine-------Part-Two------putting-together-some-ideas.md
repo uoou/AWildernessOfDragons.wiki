@@ -107,7 +107,7 @@ _settled down and lived together happily ever after?_"
 
 >"Ah!" said Sam. "And where will they live? That's what I often wonder."
 
-So again, Frodo sees his "adventure" in contrast to Bilbo's. Again he does not foresee his return. Again he is wrong. Sam, by contrast, is so sure of a happy return that he "often wonder[s]" where they will live.  Sam, ever preoccupied with Story and clearly aware that he's in one, not only asks where stories come from (FR 2.ii.44), but also spends time thinking about what happens to the heroes afterwards. His perspective is opposed to Frodo's, and aligned with Bilbo's.  
+So again, Frodo sees his "adventure" in contrast to Bilbo's. Again he does not foresee his return. Again he is wrong. Sam, by contrast, is so sure of a happy return that he "often wonder[s]" where they will live.  Sam, ever preoccupied with Story and clearly aware that he's in one, not only asks where stories come from (FR 1.ii.44), but also spends time thinking about what happens to the heroes afterwards. His perspective is opposed to Frodo's, and aligned with Bilbo's.  
 
 Now let's jump to the end.  Almost as if in response to Sam's remarks at Rivendell, Frodo has Sam and Rosie move into Bag End with him as soon as they are married, and we are also told that Merry and Pippin are living together at Crickhollow, where they give wonderful parties (RK 6.ix.1024-25). Things look rather bright for the moment, but a closer look reveals much.  Right before Sam marries Rosie and moves into Bag End, on 13 March, the anniversary of Frodo's being stung by Shelob and tortured by the orcs, Frodo is discovered by farmer Cotton, "lying on his bed, half in a dream." 
 
