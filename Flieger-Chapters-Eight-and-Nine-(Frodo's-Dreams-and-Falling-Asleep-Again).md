@@ -11,6 +11,8 @@ Please, comment and query along the way, gentlemen. I'm like a dog with a bone, 
 
 [Jerry: Just about wrapped up chapter 8, so will hold off initial thoughts for now. But just you've definitely got another live reader, Tom.] 
 
+[Oliver: And another live reader, albeit it one out of his depths when it comes to dreams ...]
+
 ***
 
 I wanted to add this passage first, since it brings a number of things together that are of interest to us:
