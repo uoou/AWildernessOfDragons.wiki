@@ -38,5 +38,6 @@ We [the reader] are clearly the "ultimate" observers" or "observers at infinity"
 
 However, within the frame of the legendarium, the "observer at infinity" can only be Eru.
 
-Note to self: Gandalf, ['There was more than one power at work, Frodo. ... Behind that there was something else at work, beyond any design of the Ring-maker.'] 
+Note to self: Gandalf, ['There was more than one power at work, Frodo. ... Behind that there was something else at work, beyond any design of the Ring-maker.']
+ 
 **Others**:
