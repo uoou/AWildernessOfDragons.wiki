@@ -44,6 +44,8 @@ Mithril would appear to be another instance of -ril.  I would like to know the s
 
 And is cenedhril any mirror, or just that of Galadriel? If only the latter, what is the name for a normal mirror? (simon)
 
+[Oliver: Cenedril seems to be the Sindarin word for any mirror, formed from cened- "sight, seeing" and -ril "glitter, brilliance". Apart from the reference to Nen Cenedril, the connection of cenedril to Galadriel's mirror does not stem from Tolkien's writings themselves but from additional sources like the Sindarin-English lexicon at the Ambar Eldaron website. Still, "glittering sight" seems to be a good description of a mirror, and if I may add - after all, as a devout Catholic, Tolkien will have been very familiar and readily conversant with Biblical references - reminiscent of 1 Cor 13:12]
+
 ____
 
 Simon,
