@@ -40,7 +40,7 @@ Anyone who can view "observer 1" becomes themselves an observer ("observer 2"); 
 
 Instead of linearity, Dunne's theory suggests that if the human mind could break the bounds of its own limits of observation, it could become the "observer at infinity" and could access any and all events in time at once; past, present or even future events. Dunne goes on to theorise that this is exactly what occurs during dreaming. The mind is able to escape linearity and travel to other events on the plain. 
 
-(The above is a bit more long-winded than I'd intended. Therefore I offer an alternative, shorter summary of Dunne's theory in the following metaphor.)
+*(The above is a bit more long-winded than I'd intended. And I'm also sleepy and not entirely convinced it makes sense. Therefore I offer an alternative, shorter summary of Dunne's theory in the following metaphor.)*
 
 A child watching a dog chase a ball is "observer 1". The child's father, watching his child and the dog, is "observer 2". The mother, who is watching a video of the father, child and dog is the "observer at infinity".
 
