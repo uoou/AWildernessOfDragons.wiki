@@ -30,4 +30,13 @@ Approaching LOTR from this perspective yields three results:
 
 
 ***
+**Jerry**:
+
+The "Dunne theory" seems, to my mind, to root much of what is going on with the various dream-states/states of consciousness. 
+
+We [the reader] are clearly the "ultimate" observers" or "observers at infinity". [Caveat: Tolkien, the subcreator, would be one step closer to infinity than we.]
+
+However, within the frame of the legendarium, the "observer at infinity" can only be Eru.
+
+Note to self: Gandalf, ['There was more than one power at work, Frodo. ... Behind that there was something else at work, beyond any design of the Ring-maker.'] 
 **Others**:
