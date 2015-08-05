@@ -34,7 +34,7 @@ Approaching LOTR from this perspective yields three results:
 
 Flieger considers and summarises J.W. Dunne's theories as set out in his _An Experiment With Time_ and then demonstrates how these theories are apparent in Tolkien's works.
 
-In very brief summary, Dunne's suggests that all events in time take place simultaneously, and it is only the limitation of natural human perception (waking consciousness) which suggests anything linear. Such observations of linear events, occurring in the "present" along the "natural", linear timeline of human waking consciousness, Dunne refers to as occurring in "field 1" or being observed by "observer 1". 
+In very brief summary, Dunne's theories suggest that all events in time take place simultaneously, and it is only the limitation of natural human perception (waking consciousness) which suggests anything linear. Such observations of linear events, occurring in the "present" along the "natural", linear timeline of human waking consciousness, Dunne refers to as occurring in "field 1" or being observed by "observer 1". 
 
 Anyone who can view "observer 1" becomes themselves an observer ("observer 2"); this can carry on in a nesting-doll manner ... like a dream within a dream or a story within a story ... until the ultimate observer, the " observer at infinity" is reached.
 
