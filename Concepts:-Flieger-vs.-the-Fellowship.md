@@ -38,6 +38,10 @@ We [the reader] are clearly the "ultimate" observers" or "observers at infinity"
 
 However, within the frame of the legendarium, the "observer at infinity" can only be Eru.
 
+Eru is the only 'being' to have "full vision" of all of creation, from beginning to end. [citation needed from TS, cf. vision taken away from the valar before the end, Melkor not being able to alter the ultimate vision, etc.]
+
+Therefore, Frodo's dreams slotting into the "greater state of consciousness" can only lead ultimately to its part within Eru's full vision.
+
 Note to self: Gandalf, ['There was more than one power at work, Frodo. ... Behind that there was something else at work, beyond any design of the Ring-maker.']
  
 **Others**:
