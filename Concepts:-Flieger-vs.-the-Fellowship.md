@@ -56,9 +56,9 @@ Eru is the only 'being' to have "full vision" of all of creation, from beginning
 
 As Gandalf says to Frodo, _So now, when [The Ring's] master was awake once more and sending out his dark thought from Mirkwood, it abandoned Gollum. Only to be picked up by the most unlikely person imaginable: Bilbo from the Shire!_
 
-_*Behind that there was something else at work, beyond any design of the Ring-maker.* I can put it no plainer than by saying that Bilbo was_  meant _to find the Ring and_ not _by its maker._ [FotR, 'The Shadow of the Past']
+_**Behind that there was something else at work, beyond any design of the Ring-maker.** I can put it no plainer than by saying that Bilbo was_  meant _to find the Ring and_ not _by its maker._ [FotR, 'The Shadow of the Past']
 
-"Behind that there was something else at work", Gandalf says. *That* which Gandalf is referring is the finding of the Ring by Bilbo. There was something else at work concerning the Ring other than Sauron. Something which wanted it to be found by Bilbo from the Shire.
+"Behind that there was something else at work", Gandalf says. **That** to which Gandalf is referring is the finding of the Ring by Bilbo. There was something else at work concerning the Ring other than Sauron. Something which wanted it to be found by Bilbo from the Shire.
 
 The number of beings which could have such a meaningful influence is fairly limited. Gandalf himself is a Maiar and not one of the least powerful nor is he unwise, yet he offers only hints and suggestions of a mystery surrounding how this "chance occurrence" has come to be. Realistically, we are likely referring to a Valar or to Eru himself influencing events. And since "no theme may be played that hath not its uttermost source in me", it really makes little difference.
 
