@@ -125,6 +125,8 @@ _‘Nay, it was not so,’ said Faramir. ‘For **his works fill the heart with 
 
 Compare the enigma of how Boromir came from the falls off Rauros without floundering with Flieger's comments concerning Tolkien's treatment of time as a plain and simultaneously occurring in the past and the present and future. [If you can elaborate on this it would be very welcome!]
 
+**[Jerry: Note to self - cf. the great wave, the Notion Club]**
+
 
 ***
 
