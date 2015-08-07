@@ -5,132 +5,61 @@ At the moment it's looking more like it will take me the weekend to finish.
 
 ***
 
-Flieger has likened the hobbits' time in the Old Forest and with Tom Bombadil to a dream, and suggested that here begins the waking dream or dreamlike state to which Frodo refers in Homeward Bound 
+Flieger has likened the hobbits' time in the Old Forest and with Tom Bombadil to a dream, and suggested that here begins the waking dream or dreamlike state to which Frodo refers in _Homeward Bound_ when he says that returning to the Shire feels like falling asleep again (RK 6.vii.xxx)
 
-when he says that returning to the Shire feels like falling asleep again.
+Now there are certainly dreams involved in these chapters, but other states of consciousness are also in play and just as widely visible.  In fact, I would argue, the entire sequence from the time the hobbits enter the Old Forest until they return to the road at the end of Fog on the Barrow Downs marks a journey into Faerie and our first extensive encounter with the various states which we will meet over and over again throughout LotR.
 
-Now there are certainly dreams involved here, but other states of consciousness are also in play and just as widely visible.  In fact, I would argue, the entire sequence from the time the hobbits 
+We have previously seen such states touched upon: as when we learn that Frodo has been troubled by dreams of late (FR 1.ii.43); as when the moment with the thinking fox suggests a larger consciousness of and in the world than the hobbits know of (1.iii.72); as when Sam, Pippin, and Frodo meet Gildor and the Elves in the woods of the Shire (1.iii.79-85), and find themselves, respectively, "as if in a dream," "in a waking dream," and, owing to the enchanted properties of elvish minstrelsy, understanding and remembering songs sung in a language imperfectly known (1.iii.81, 82, 79).  All of these passages prepare the ground for the OMW/TB/BW sequence. So, too, do Sam's thoughts as the hobbits escape across the river in the fog (1.v.99), their leaving the Shire the next morning, still in the fog, and their entering the Old Forest by crossing a hedge (1.vi.109-110), which is as much a defensive wall against what is outside as a boundary for what is within. Nor is this the first time crossing a hedge has marked a departure from an old life (1.i.36; 1.iii.70).
 
-enter the Old Forest until they return to the road at the end of Fog on the Barrow Downs marks a journey into Faerie and our first extensive encounter with the various states which we will meet 
+As soon as they have left the Shire and entered the Forest Merry prepares them with remarks on the sentience and ill will of the trees (1.vi.110), and before long the hobbits can feel it oppressing them (1.vi.111-112). In an effort to "encourage" his companions Frodo begins a song, but unlike the song of the elves which drove off the Black Rider his song has only power enough to provoke the trees further (1.iii.78; vi.111). Soon the hobbits themselves fall victim to the more powerful song of Old Man Willow, which only Sam manages to recognize and resist (1.vi.116-17). This allows him to rescue Frodo, which leads to a telling exchange between them:
 
-over and over again throughout LotR.
+>‘Do you know, Sam,’ he said at length, ‘the beastly tree threw me in! I felt it. The big root just twisted round and tipped me in!’
 
-We have previously seen such states touched upon: as when we learn that Frodo has been troubled by dreams of late (FR 1.ii.43); as when the moment with the thinking fox suggests a larger 
+>‘You were dreaming I expect, Mr. Frodo,’ said Sam. ‘You shouldn’t sit in such a place, if you feel sleepy.’ 
 
-consciousness of and in the world than the hobbits know of (1.iii.72); as when Sam, Pippin, and Frodo meet Gildor and the Elves in the woods of the Shire (1.iii.79-85), and find themselves, 
+>‘What about the others?’ Frodo asked. ‘I wonder what sort of dreams they are having.’
 
-respectively, "as if in a dream," "in a waking dream," and, owing to the enchanted properties of elvish minstrelsy, understanding and remembering songs sung in a language imperfectly known 
+>They went round to the other side of the tree, and then Sam understood the click that he had heard. Pippin had vanished. The crack by which he had laid himself had closed together, so that not a chink could be seen. Merry was trapped: another crack had closed about his waist; his legs lay outside, but the rest of him was inside a dark opening, the edges of which gripped like a pair of pincers.
 
-(1.iii.81, 82, 79).  All of these passages prepare the ground for the OMW/TB/BW sequence. So, too, do Sam's thoughts as the hobbits escape across the river in the fog (1.v.99), their leaving the 
-
-Shire the next morning, still in the fog, and their entering the Old Forest by crossing a hedge (1.vi.109-110), which is as much a defensive wall against what is outside as a boundary for what is 
-
-within. Nor is this the first time crossing a hedge has marked a departure from an old life (1.i.36; 1.iii.70).
-
-As soon as they have left the Shire and entered the Forest Merry prepares them with remarks on the sentience and ill will of the trees (1.vi.110), and before long the hobbits can feel it 
-
-oppressing them (1.vi.111-112). In an effort to "encourage" his companions Frodo begins a song, but unlike the song of the elves which drove off the Black Rider his song has only power enough to 
-
-provoke the trees further (1.iii.78; vi.111). Soon the hobbits themselves fall victim to the more powerful song of Old Man Willow, which only Sam manages to recognize and resist (1.vi.116-17). 
-
-This allows him to rescue Frodo, which leads to a telling exchange between them:
-
-‘Do you know, Sam,’ he said at length, ‘the beastly tree threw me in! I felt it. The big root just twisted round and tipped me in!’
-
-‘You were dreaming I expect, Mr. Frodo,’ said Sam. ‘You shouldn’t sit in such a place, if you feel sleepy.’ 
-
-‘What about the others?’ Frodo asked. ‘I wonder what sort of dreams they are having.’
-
-They went round to the other side of the tree, and then Sam understood the click that he had heard. Pippin had vanished. The crack by which he had laid himself had closed together, so that not a 
-
-chink could be seen. Merry was trapped: another crack had closed about his waist; his legs lay outside, but the rest of him was inside a dark opening, the edges of which gripped like a pair of 
-
-pincers.
-(1.vi.117)
+>(1.vi.117)
 
 Despite Sam's suggestion that Frodo has been dreaming, the reader knows otherwise, and Old Man Willow's swallowing of Merry and Pippin proves it. This is no dream.
 
-Unable to help his friends, Frodo runs about crying for help, and Tom Bombadil comes hopping and dancing down the path. When Sam and Frodo rush at him in desperation, he stops them dead with a 
+Unable to help his friends, Frodo runs about crying for help, and Tom Bombadil comes hopping and dancing down the path. When Sam and Frodo rush at him in desperation, he stops them dead with a word and a raised hand, and then with a few (as always) rhythmic words turns the tables on Old Man Willow, forcing him to disgorge Merry and Pippin and sending him to sleep (1.vi.119-120).  He then encourages the hobbits to follow him to his house and sings and dances his way out of sight.  Following as best they can, the hobbits begin to feel the ill will of the forest again: "They began to feel that all this country was unreal, and that they were stumbling through an ominous dream that led to no awakening" (1.vi.121). But again they are not dreaming, and this time they are able to resist the enchantment of the forest's malice, aided by the murmur of the river that flows downhill past Bombadil's house and the song of Goldberry, daughter of the river (1.vi.121). 
 
-word and a raised hand, and then with a few (as always) rhythmic words turns the tables on Old Man Willow, forcing him to disgorge Merry and Pippin and sending him to sleep (1.vi.119-120).  He 
+Just in case the providential arrival of a powerful figure, who hops and dances instead of walking, and who sings and speaks in verse, were not a clear enough signal that the hobbits were not in the Shire any more, witness their arrival at Bombadil's door:
 
-then encourages the hobbits to follow him to his house and sings and dances his way out of sight.  Following as best they can, the hobbits begin to feel the ill will of the forest again: "They 
+>‘Enter, good guests!’ Goldberry said, and as she spoke they knew that it was her clear voice they had heard singing. They came a few timid steps further into the room, and began to bow low, feeling strangely surprised and awkward, like folk that, knocking at a cottage door to beg for a drink of water, have been answered by a fair young elf-queen clad in living flowers. 
 
-began to feel that all this country was unreal, and that they were stumbling through an ominous dream that led to no awakening" (1.vi.121). But again they are not dreaming, and this time they are 
+>(1.vii.123)
 
-able to resist the enchantment of the forest's malice, aided by the murmur of the river that flows downhill past Bombadil's house and the song of Goldberry, daughter of the river (1.vi.121). 
+As Corey Olsen has rightly pointed when speaking of this moment once in his podcasts, similes usually explain the unusual by comparing it to the usual. Lines of soldiers advancing across a battlefield, for example, are likened to waves approaching a shore, the thickets of their spears to fields of grain. This simile turns that process on its head, and underlines the fact that the hobbits have entered a brave new world that has such people as Tom and Goldberry in it. And Frodo is so inspired by this meeting that he responds to Goldberry's welcome with a song, not in the iambic tetrameter which is characteristic of all the hobbit verse we've seen so far, but in the trochaic rhythms of Tom Bombadil.  Even this difference in metrical feet emphasizes the difference between where they've come from and where they are, for iambs and trochees are exact opposites.
 
-Just in case the providential arrival of a powerful figure, who hops and dances instead of walking, and who sings and speaks in verse, were not a clear enough signal that the hobbits were not in 
+>‘Fair lady Goldberry!’ said Frodo at last, feeling his heart moved with a joy that he did not understand. He stood as he had at times stood enchanted by fair elven-voices; but the spell that was now laid upon him was different: less keen and lofty was the delight, but deeper and nearer to mortal heart; marvellous and yet not strange. ‘Fair lady Goldberry!’ he said again. ‘Now the joy that was hidden in the songs we heard is made plain to me.
 
-the Shire any more, witness their arrival at Bombadil's door:
+>'O slender as a willow-wand! O clearer than clear water!
+>O reed by the living pool! Fair River-daughter! 
+>O spring-time and summer-time, and spring again after!
+>O wind on the waterfall, and the leaves’ laughter!’ 
 
-‘Enter, good guests!’ Goldberry said, and as she spoke they knew that it was her clear voice they had heard singing. They came a few timid steps further into the room, and began to bow low, 
+>Suddenly he stopped and stammered, overcome with surprise to hear himself saying such things. 
 
-feeling strangely surprised and awkward, like folk that, knocking at a cottage door to beg for a drink of water, have been answered by a fair young elf-queen clad in living flowers. (1.vii.123)
+>(1.vii.124)
 
-As Corey Olsen has rightly pointed when speaking of this moment once in his podcasts, similes usually explain the unusual by comparing it to the usual. Lines of soldiers advancing across a 
+Three times told that they need fear nothing in the house of Tom Bombadil (1.vii.123, 125, 126), the hobbits go to sleep. Three of the four have dreams (1.vii.126-127).  Only Sam has none, just as he alone successfully resisted Old Man Willow's spell. Merry and Pippin's dreams are quite ordinary, and reflect their fears, which is hardly surprising given the day they've had. This is all quite different from the enchantment that the hobbits feel in the Forest and in the presence of Bombadil and Goldberry. These are clearly dreams and described as such.  The link back to Old Man Willow, and to the remembered (or repeated) advice of Bombadil and Goldberry to heed no nightly noises, underscores the difference between the one form of consciousness and the other.  
 
-battlefield, for example, are likened to waves approaching a shore, the thickets of their spears to fields of grain. This simile turns that process on its head, and underlines the fact that the 
+Frodo's dream here is of course more visionary, as he looks across time and space to observe Gandalf's rescue from the pinnacle of Orthanc by Gwaihir. So Frodo's dream seems an enchanted dream, affected and likely even provoked by the spells that the songs of the Forest, Goldberry, and Bombadil have laid upon him. Neither of his earlier dreams have gone so far beyond the ordinary, though they have hinted at it (1.ii.43; v.xxx). His next dream will go even farther, as we shall see.
 
-hobbits have entered a brave new world that has such people as Tom and Goldberry in it. And Frodo is so inspired by this meeting that he responds to Goldberry's welcome with a song, not in the 
+In the morning the experience of enchantment continues. Almost from the moment they wake up the singing of Tom and Goldberry continues, while outside mist and a "deep curtain" of rain isolate and insulate the house from the dangers of the forest and black riders (1.vii.128-29).  Within, the hobbits have rest and food and freedom from fear.  Indeed the only connection to the outside world is the stream that runs downhill past the house, down to the Withywindle, past all the troubles of the forest, and indeed of Middle-earth, to the Sea. And it would seem to be this stream of which Goldberry is singing:
 
-iambic tetrameter which is characteristic of all the hobbit verse we've seen so far, but in the trochaic rhythms of Tom Bombadil.  Even this difference in metrical feet emphasizes the difference 
+>As they looked out of the window there came falling gently as if it was flowing down the rain out of the sky, the clear voice of Goldberry singing up above them.  They could hear few words, but it seemed plain to them that the song was a rain-song, as sweet as showers on dry hills, that told the tale of a river from the spring in the highlands to the Sea far below. The hobbits listened with delight; and Frodo was glad in his heart and blessed the kindly weather, because it delayed them from departing.
 
-between where they've come from and where they are, for iambs and trochees are exact opposites.
+>(1.vii.129)
 
-‘Fair lady Goldberry!’ said Frodo at last, feeling his heart moved with a joy that he did not understand. He stood as he had at times stood enchanted by fair elven-voices; but the spell that was 
+The story told by Goldberry's song is, moreover, but the prelude to a day of tales from Tom Bombadil, which seem to cover the entire life of Middle-earth, reaching back beyond "the river and the trees.... the first raindrop and the first acorn," even to a time before evil entered the world (1.vii.xxx). 
 
-now laid upon him was different: less keen and lofty was the delight, but deeper and nearer to mortal heart; marvellous and yet not strange. ‘Fair lady Goldberry!’ he said again. ‘Now the joy that 
+>The hobbits sat still before him, enchanted; and it seemed as if, under the spell of his words, the wind had gone, and the clouds had dried up, and the day had been withdrawn, and darkness had come from East and West, and all the sky was filled with the light of white stars. 
 
-was hidden in the songs we heard is made plain to me.
+>Whether the morning and evening of one day or of many days had passed Frodo could not tell. He did not feel either hungry or tired, only filled with wonder. The stars shone through the window and the silence of the heavens seemed to be round him. 
 
-'O slender as a willow-wand! O clearer than clear water!
-O reed by the living pool! Fair River-daughter! 
-O spring-time and summer-time, and spring again after!
-O wind on the waterfall, and the leaves’ laughter!’ 
-
-Suddenly he stopped and stammered, overcome with surprise to hear himself saying such things. 
-(1.vii.124)
-
-Three times told that they need fear nothing in the house of Tom Bombadil (1.vii.123, 125, 126), the hobbits go to sleep. Three of the four have dreams (1.vii.126-127).  Only Sam has none, just as 
-
-he alone successfully resisted Old Man Willow's spell. Merry and Pippin's dreams are quite ordinary, and reflect their fears, which is hardly surprising given the day they've had. This is all 
-
-quite different from the enchantment that the hobbits feel in the Forest and in the presence of Bombadil and Goldberry. These are clearly dreams and described as such.  The link back to Old Man 
-
-Willow, and to the remembered (or repeated) advice of Bombadil and Goldberry to heed no nightly noises, underscores the difference between the one form of consciousness and the other.  
-
-Frodo's dream here is of course more visionary, as he looks across time and space to observe Gandalf's rescue from the pinnacle of Orthanc by Gwaihir. So Frodo's dream seems an enchanted dream, 
-
-affected and likely even provoked by the spells that the songs of the Forest, Goldberry, and Bombadil have laid upon him. Neither of his earlier dreams have gone so far beyond the ordinary, though 
-
-they have hinted at it (1.ii.43; v.xxx). His next dream will go even farther, as we shall see.
-
-In the morning the experience of enchantment continues. Almost from the moment they wake up the singing of Tom and Goldberry continues, while outside mist and a "deep curtain" of rain isolate and 
-
-insulate the house from the dangers of the forest and black riders (1.vii.128-29).  Within, the hobbits have rest and food and freedom from fear.  Indeed the only connection to the outside world 
-
-is the stream that runs downhill past the house, down to the Withywindle, past all the troubles of the forest, and indeed of Middle-earth, to the Sea. And it would seem to be this stream of which 
-
-Goldberry is singing:
-
-As they looked out of the window there came falling gently as if it was flowing down the rain out of the sky, the clear voice of Goldberry singing up above them.  They could hear few words, but it 
-
-seemed plain to them that the song was a rain-song, as sweet as showers on dry hills, that told the tale of a river from the spring in the highlands to the Sea far below. The hobbits listened with 
-
-delight; and Frodo was glad in his heart and blessed the kindly weather, because it delayed them from departing.
-(1.vii.129)
-
-The story told by Goldberry's song is, moreover, but the prelude to a day of tales from Tom Bombadil, which seem to cover the entire life of Middle-earth, reaching back beyond "the river and the 
-
-trees.... the first raindrop and the first acorn," even to a time before evil entered the world (1.vii.xxx). 
-
-The hobbits sat still before him, enchanted; and it seemed as if, under the spell of his words, the wind had gone, and the clouds had dried up, and the day had been withdrawn, and darkness had 
-
-come from East and West, and all the sky was filled with the light of white stars. 
-
-Whether the morning and evening of one day or of many days had passed Frodo could not tell. He did not feel either hungry or tired, only filled with wonder. The stars shone through the window and 
-
-the silence of the heavens seemed to be round him. 
-
-(1.vii.xxx)
+>(1.vii.131)
