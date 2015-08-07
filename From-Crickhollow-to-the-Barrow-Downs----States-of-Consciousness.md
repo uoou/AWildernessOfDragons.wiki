@@ -33,13 +33,16 @@ Just in case the providential arrival of a powerful figure, who hops and dances 
 
 >(1.vii.123)
 
-As Corey Olsen has rightly pointed when speaking of this moment once in his podcasts, similes usually explain the unusual by comparing it to the usual. Lines of soldiers advancing across a battlefield, for example, are likened to waves approaching a shore, the thickets of their spears to fields of grain. This simile turns that process on its head, and underlines the fact that the hobbits have entered a brave new world that has such people as Tom and Goldberry in it. And Frodo is so inspired by this meeting that he responds to Goldberry's welcome with a song, not in the iambic tetrameter which is characteristic of all the hobbit verse we've seen so far, but in the trochaic rhythms of Tom Bombadil.  Even this difference in metrical feet emphasizes the difference between where they've come from and where they are, for iambs and trochees are exact opposites.
+As Corey Olsen has rightly pointed more than once when speaking of this moment in his podcasts [Tom: I'll track this reference down], similes usually explain the unusual by comparing it to the usual. Lines of soldiers advancing across a battlefield, for example, are likened to waves approaching a shore, the thickets of their spears to fields of grain. This simile turns that process on its head, and underlines the fact that the hobbits have entered a brave new world that has such people as Tom and Goldberry in it. And Frodo is so inspired by this meeting that he responds to Goldberry's welcome with a song, not in the iambic tetrameter which is characteristic of all the hobbit verse we've seen so far, but in the trochaic rhythms of Tom Bombadil.  Even this difference in metrical feet emphasizes the difference between where they've come from and where they are, for iambs and trochees are exact opposites.
 
 >‘Fair lady Goldberry!’ said Frodo at last, feeling his heart moved with a joy that he did not understand. He stood as he had at times stood enchanted by fair elven-voices; but the spell that was now laid upon him was different: less keen and lofty was the delight, but deeper and nearer to mortal heart; marvellous and yet not strange. ‘Fair lady Goldberry!’ he said again. ‘Now the joy that was hidden in the songs we heard is made plain to me.
 
 >'O slender as a willow-wand! O clearer than clear water!
+
 >O reed by the living pool! Fair River-daughter! 
+
 >O spring-time and summer-time, and spring again after!
+
 >O wind on the waterfall, and the leaves’ laughter!’ 
 
 >Suddenly he stopped and stammered, overcome with surprise to hear himself saying such things. 
