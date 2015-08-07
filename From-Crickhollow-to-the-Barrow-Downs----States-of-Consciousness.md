@@ -56,7 +56,7 @@ In the morning the experience of enchantment continues. Almost from the moment t
 
 >(1.vii.129)
 
-The story told by Goldberry's song is, moreover, but the prelude to a day of tales from Tom Bombadil, which seem to cover the entire life of Middle-earth, reaching back beyond "the river and the trees.... the first raindrop and the first acorn," even to a time before evil entered the world (1.vii.xxx). 
+The story told by Goldberry's song is, moreover, but the prelude to a day of tales from Tom Bombadil, which seem to cover the entire life of Middle-earth, reaching back beyond "the river and the trees.... the first raindrop and the first acorn," even to a time before evil entered the world (1.vii.131). 
 
 >The hobbits sat still before him, enchanted; and it seemed as if, under the spell of his words, the wind had gone, and the clouds had dried up, and the day had been withdrawn, and darkness had come from East and West, and all the sky was filled with the light of white stars. 
 
