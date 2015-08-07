@@ -56,10 +56,12 @@ In the morning the experience of enchantment continues. Almost from the moment t
 
 >(1.vii.129)
 
-The story told by Goldberry's song is, moreover, but the prelude to a day of tales from Tom Bombadil, which seem to cover the entire life of Middle-earth, reaching back beyond "the river and the trees.... the first raindrop and the first acorn," even to a time before evil entered the world (1.vii.131). 
+The story told by Goldberry's song is, moreover, but the prelude to a day of tales from Tom Bombadil, which seem to cover the entire life of Middle-earth, reaching back beyond "the river and the trees.... before the first raindrop and the first acorn," even to a time when evil had not yet entered the world (1.vii.131). 
 
 >The hobbits sat still before him, enchanted; and it seemed as if, under the spell of his words, the wind had gone, and the clouds had dried up, and the day had been withdrawn, and darkness had come from East and West, and all the sky was filled with the light of white stars. 
 
 >Whether the morning and evening of one day or of many days had passed Frodo could not tell. He did not feel either hungry or tired, only filled with wonder. The stars shone through the window and the silence of the heavens seemed to be round him. 
 
 >(1.vii.131)
+
+This day of rain, song, and story, moreover introduces the most remarkable moment of all. Bombadil puts on the Ring, and it has no effect on him. Nor, when Frodo puts on the Ring, is Bombadil blind to where he is in the room. Clearly Bombadil himself possesses a wider consciousness that perceives more than normal earthly senses can.  We've caught a glimpse of this before when Merry and Pippin wake from their dreams in the night and seem "to hear or remember hearing" the words of Goldberry and Bombadil to "heed no nightly noises" (1.vii.127-28). The next morning Bombadil is aware that they awoke in the night without being told (128). 
