@@ -7,7 +7,7 @@ At the moment it's looking more like it will take me the weekend to finish.
 
 Flieger (198ff) has likened the hobbits' time in the Old Forest and with Tom Bombadil to a dream, and suggested that here begins the waking dream or dreamlike state to which Frodo refers in _Homeward Bound_ when he says that returning to the Shire feels like falling asleep again (RK 6.vii.997).
 
-Now there are certainly dreams involved in these chapters, but other states of consciousness are also in play and just as widely visible.  In fact, I would argue, the entire sequence from the time the hobbits enter the Old Forest until they return to the road at the end of Fog on the Barrow Downs marks a journey into Faerie and our first extensive encounter with the various states which we will meet over and over again throughout LotR.
+Now there are certainly dreams involved in these chapters, but other states of consciousness are also in play and just as widely visible.  In fact, I would argue, the entire sequence from the time the hobbits enter the Old Forest until they return to the road at the end of _Fog on the Barrow Downs_ marks a journey into Faerie and our first extensive encounter with the various states which we will meet over and over again throughout LotR.
 
 We have previously seen such states touched upon: as when we learn that Frodo has been troubled by dreams of late (FR 1.ii.43); as when the moment with the thinking fox suggests a larger consciousness of and in the world than the hobbits know of (1.iii.72); as when Sam, Pippin, and Frodo meet Gildor and the Elves in the woods of the Shire (1.iii.79-85), and find themselves, respectively, "as if in a dream," "in a waking dream," and, owing to the enchanted properties of elvish minstrelsy, understanding and remembering songs sung in a language imperfectly known (1.iii.81, 82, 79).  All of these passages prepare the ground for the sequence involving Old Man Willow, Tom Bombadil, and the Barrow Wight. So, too, do Sam's thoughts as the hobbits escape across the river in the fog (1.v.99), their leaving the Shire the next morning, still in the fog, and their entering the Old Forest by crossing a hedge (1.vi.109-110), which is as much a defensive wall against what is outside as a boundary for what is within. Nor is this the first time crossing a hedge has marked a departure from an old life (1.i.36; 1.iii.70).
 
@@ -79,8 +79,14 @@ That night, having sat secluded all day behind a "deep curtain" of "grey rain" (
 
 >(1.viii.135)
 
-From the morning of his prophetic dream, which contains elements from the enchanted experience and tales he had heard the day before, Frodo wakes into the morning of Tom Bombadil's world. And it is time for the hobbits to begin the journey back to their own.  So they go on their way, armed with advice from Tom about the next dangers that lay before them -- the Barrow Downs -- and with a song that will ensure that he will hear them this time if they need help (1.vii.133-34; viii.135-36).
+From the morning of his prophetic dream, which contains elements from the enchanted experience and tales he had heard the day before, and which links back to the dream of the sea Frodo had in Crickhollow immediately before they entered the Old Forest (1.v.108), Frodo wakes into the morning of Tom Bombadil's world. And it is time for the hobbits to begin the journey back to their own.  So they go on their way, armed with advice from Tom about the next dangers that lay before them -- the Barrow Downs -- and with a song that will ensure that he will hear them this time if they need help (1.vii.133-34; viii.135-36).
 
 ***
 
 **Oliver**: Tom, even though you haven't finished yet, I'm really impressed by and like what you're doing. My immediate reaction is that you're analysing and dissecting what Tolkien was doing. My remaining question is whether Tolkien was doing this **consciously**. Based on what we know about his writing process, he may not have been aware of these different states of consciousness in his story's characters and scenes but more intuitively written what he perceived in his own mind. Has anyone ever looked into a writer's different stages of consciousness during the writing process? Is that even possible?
+
+
+***
+
+
+
