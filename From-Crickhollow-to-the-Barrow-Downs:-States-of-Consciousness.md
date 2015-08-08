@@ -88,5 +88,16 @@ From the morning of his prophetic dream, which contains elements from the enchan
 
 ***
 
+[Tom] resuming with the interrupted paragraph, for continuity
+
+
+***
+
+From the morning of his prophetic dream, which contains elements from his experience and the tales he had heard the day before, Frodo wakes into the morning of Tom Bombadil's world. And it is time for the hobbits to begin the journey back to their own.  So they go on their way, armed with advice from Tom about the next dangers that lay before them -- the Barrow Downs -- and with a song that will ensure that he will hear them this time if they need help (1.vii.133-34; viii.135-36). As they depart, from a hilltop Goldberry shows them all the surrounding lands, bright and clear in the sunshine, in contrast to the misty world they had seen when they climbed the hill in the Old Forest, a contrast to which the narrator calls our attention (1.viii.135-36). Thought they leave her in hope and high spirits, before the day is old things begin to take a darker turn: "A shadow now lay round the edge of sight, a dark haze above which the upper sky was like a blue cap, hot and heavy" (1.viii.136). At noon they climb another hill, from which, as on the hill in the Old Forest, "the distances had now become all hazy and deceptive" (1.viii.137). And despite the "disquiet" they sense from the arrow covered hills that loom over them (1.viii.137), despite the "warning" of the standing stone that the sun could not warm (137), despite the admonitions of Goldberry to "make haste while the Sun shines" (1.viii.136), "they were now hungry and the sun was still at fearless noon; so they set their back against the east side of the stone" (1.viii.137), just as they had set their backs against Old Man Willow.
+
+>Riding over the hills, and eating their fill, the warm sun and the scent of turf, lying a little too long, stretching out their legs and looking at the sky above their noses: these things are, perhaps, enough to explain what happened. However that may be: they woke suddenly and uncomfortably from a sleep they had never meant to take. The standing stone was cold, and it cast a long pale shadow that stretched eastward over them. The sun, a pale and watery yellow, was gleaming through the mist just above the west wall of the hollow in which they lay; north, south, and east, beyond the wall the fog was thick, cold and white. The air was silent, heavy and chill. Their ponies were standing crowded together with their heads down.
+
+>(1.viii.137)
+
 
 
