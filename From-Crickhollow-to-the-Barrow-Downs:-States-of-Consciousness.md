@@ -80,3 +80,7 @@ That night, having sat secluded all day behind a "deep curtain" of "grey rain" (
 >(1.viii.135)
 
 From the morning of his prohetic dream, which contains elements from the enchanted experience and tales he had heard the day before, Frodo wakes into the morning of Tom Bombadil's world. And it is time for the hobbits to begin the journey back to their own.  So they go on their way, armed with advice from Tom about the next dangers that lay before them -- the Barrow Downs -- and with a song that will ensure that he will hear them this time if they need help (1.vii.133-34; viii.135-36).
+
+***
+
+**Oliver**: Tom, even though you haven't finished yet, I'm really impressed by and like what you're doing. My immediate reaction is that you're analysing and dissecting what Tolkien was doing. My remaining question is whether Tolkien was doing this **consciously**. Based on what we know about his writing process, he may not have been aware of these different states of consciousness in his story's characters and scenes but more intuitively written what he perceived in his own mind. Has anyone ever looked into a writer's different stages of consciousness during the writing process? Is that even possible?
