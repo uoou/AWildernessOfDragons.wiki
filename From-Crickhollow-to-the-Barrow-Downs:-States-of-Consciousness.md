@@ -67,7 +67,7 @@ The story told by Goldberry's song is, moreover, but the prelude to a day of tal
 
 >(1.vii.131)
 
-This day of rain, song, and story, moreover introduces the most remarkable moment of all. Bombadil puts on the Ring, and it has no effect on him. Nor, when Frodo puts on the Ring, is Bombadil blind to where he is in the room. Clearly Bombadil himself possesses a wider consciousness that perceives more than normal earthly senses can.  We've caught a glimpse of this before when Merry and Pippin wake from their dreams in the night and seem "to hear or remember hearing" the words of both Goldberry and Bombadil to "heed no nightly noises" (1.vii.127-28). The next morning Bombadil is aware that they awoke in the night without being told (128). Again, the hobbits are clearly not in a place where their normal reality applies, or with people subject to its laws. 
+This timeless day of rain, song, and story, moreover introduces the most remarkable moment of all. Bombadil puts on the Ring, and it has no effect on him. Nor, when Frodo puts on the Ring, is Bombadil blind to where he is in the room. Clearly Bombadil himself possesses a wider consciousness that perceives more than normal earthly senses can.  We've caught a glimpse of this before when Merry and Pippin wake from their dreams in the night and seem "to hear or remember hearing" the words of both Goldberry and Bombadil to "heed no nightly noises" (1.vii.127-28). The next morning Bombadil is aware that they awoke in the night without being told (128). Again, the hobbits are clearly not in a place where their normal reality applies, or with people subject to its laws. 
 
 Recall also that Bombadil, when asked the night before by Frodo if he had heard him calling and come to help them, denies that he had heard them, and asserts that it was "chance, if chance you call it" (126), which is reminiscent of Gandalf's suggestion to Frodo that it was more than chance that Bilbo found the Ring (1.ii.55-56), and Gildor's statement to Frodo that "[i]n this meeting [of ours] there may be more than chance" (1.iii.84). There is a larger awareness in all three of these statements that fits in with what we witness with Bombadil and the Ring.
 
@@ -79,7 +79,7 @@ That night, having sat secluded all day behind a "deep curtain" of "grey rain" (
 
 >(1.viii.135)
 
-From the morning of his prohetic dream, which contains elements from the enchanted experience and tales he had heard the day before, Frodo wakes into the morning of Tom Bombadil's world. And it is time for the hobbits to begin the journey back to their own.  So they go on their way, armed with advice from Tom about the next dangers that lay before them -- the Barrow Downs -- and with a song that will ensure that he will hear them this time if they need help (1.vii.133-34; viii.135-36).
+From the morning of his prophetic dream, which contains elements from the enchanted experience and tales he had heard the day before, Frodo wakes into the morning of Tom Bombadil's world. And it is time for the hobbits to begin the journey back to their own.  So they go on their way, armed with advice from Tom about the next dangers that lay before them -- the Barrow Downs -- and with a song that will ensure that he will hear them this time if they need help (1.vii.133-34; viii.135-36).
 
 ***
 
