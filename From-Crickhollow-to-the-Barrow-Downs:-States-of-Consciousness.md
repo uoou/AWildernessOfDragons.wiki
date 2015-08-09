@@ -117,7 +117,7 @@ Song has this power in Middle-earth, to fascinate the mind, to shape its percept
 
 When Frodo awakes in the barrow, a familiar scene greets us.  Three hobbits in one state of consciousness, and the fourth in another. Somehow Frodo has sufficiently escaped the enchantment -- perhaps because the Barrow-wight is focussed on the three beneath the sword while casting a further spell upon them -- to take two actions that will combine to save his friends.  
 
-Suddenly a song began: a cold murmur, rising and falling. The voice seemed far away and immeasurably dreary, sometimes high in the air and thin, sometimes like a low moan from the ground. Out of the formless stream of sad but horrible sounds, strings of words would now and again shape themselves: grim, hard, cold words, heartless and miserable. The night was railing against the morning of which it was bereaved, and the cold was cursing the warmth for which it hungered. Frodo was chilled to the marrow. After a while the song became clearer, and with dread in his heart he perceived that it had changed into an incantation: 
+>Suddenly a song began: a cold murmur, rising and falling. The voice seemed far away and immeasurably dreary, sometimes high in the air and thin, sometimes like a low moan from the ground. Out of the formless stream of sad but horrible sounds, strings of words would now and again shape themselves: grim, hard, cold words, heartless and miserable. The night was railing against the morning of which it was bereaved, and the cold was cursing the warmth for which it hungered. Frodo was chilled to the marrow. After a while the song became clearer, and with dread in his heart he perceived that it had changed into an incantation: 
 
 >Cold be hand and heart and bone, 
 
