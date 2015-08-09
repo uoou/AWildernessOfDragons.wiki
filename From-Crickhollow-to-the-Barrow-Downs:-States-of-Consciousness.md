@@ -123,10 +123,9 @@ When Frodo awakes in the barrow, a familiar scene greets us.  Three hobbits in o
 
 >and cold be sleep under stone: 
 
->never mare to wake on stony bed, 
+>never more to wake on stony bed, 
 
 >never, till the Sun fails and the Moon is dead. 
-
 
 >In the black wind the stars shall die, 
 
