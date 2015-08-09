@@ -1,19 +1,18 @@
 > What we are doing is refining a piece of Flieger's analysis which would not have been possible without her in the first place.  We are building upon her achievements, standing on the shoulders of giants....
 
-Two guiding principles direct our research: (1) ideas are based on a close reading of Tolkien's texts; (2) ideas are stated in a simple, brief, and lucid form. On this page we try to establish some such ideas. 
+Two guiding principles for the project as a whole: (1) ideas are based on a close reading of Tolkien's texts; (2) ideas are stated in a simple, brief, and lucid form. 
 
-(Warning: anything written here will be edited ruthlessly, with any excess material relegated [here](https://github.com/uoou/AWildernessOfDragons/wiki/The-Clouds)).
+On this page we try to establish some such statements of our ideas. This is a page for material that has already been discussed and worked through elsewhere (and anything written on this page will be edited ruthlessly, with excess material removed [here](https://github.com/uoou/AWildernessOfDragons/wiki/The-Clouds)).
 
 ***
 
-**Dunne**: 
-[Jerry writes:] in AQT, Flieger demonstrates the role of J.W. Dunne's _An Experiment With Time_ in _The Lord of the Rings_.   
+**Dunne**: in AQT, Flieger demonstrates the role of J.W. Dunne's _An Experiment With Time_ in _The Lord of the Rings_.   
 
-Dunne argues that all events in time take place simultaneously, and linearity is only the result of the limitations of natural human perception (waking consciousness). Linear events occurring the 'present' along the 'natural' linear timeline of human waking consciousness are said by Dunne to occur in 'field 1' and to be observed by 'observer 1'. Anyone who can view 'observer 1' becomes 'observer 2', and so on in a nesting-doll manner ... like a dream within a dream or a story within a story ... until the ultimate observer, the 'observer at infinity' is reached.
+[Jerry writes:] Dunne argues that all events in time take place simultaneously, and linearity is only the result of the limitations of natural human perception (waking consciousness). Linear events occurring the 'present' along the 'natural' linear timeline of human waking consciousness are said by Dunne to occur in 'field 1' and to be observed by 'observer 1'. Anyone who can view 'observer 1' becomes 'observer 2', and so on in a nesting-doll manner ... like a dream within a dream or a story within a story ... until the ultimate observer, the 'observer at infinity' is reached.
 
 Dunne suggests that if the human mind could break the bounds of its own limits of observation, it could free itself of linearity and become the "observer at infinity", accessing all events in time at once; past, present and future. Dunne proceeds to argue that this is exactly what occurs during dreaming: the mind escapes linearity and travels to other events on the plain. 
 
-With regard to LOTR, we [the readers] are the "ultimate" observers" or "observers at infinity". [Caveat: Tolkien, the subcreator, would be one step closer to infinity than we.] Within the framework of the legendarium, the "observer at infinity" can only be Eru Ilúvatar.
+With regard to LOTR, we [the readers] are the "ultimate" observers" or "observers at infinity". However, Tolkien, the subcreator, would be one step closer to infinity than we. Within the framework of the legendarium, the "observer at infinity" can only be Eru Ilúvatar (see [here](https://github.com/uoou/AWildernessOfDragons/wiki/The-Clouds)).
 
 (Dunne's theory as a metaphor: a child watching a dog chase a ball is "observer 1". The child's father, watching his child and the dog, is "observer 2". The mother, who is watching a video of the father, child and dog is the "observer at infinity".)
 
