@@ -41,9 +41,6 @@ Approaching LOTR from this perspective yields three results:
 [Paragraph Y: By articulating clearly (a), (b), and (c) above we are able to clarify Flieger's whole picture of Tolkien's vision of the reality of his sub-creation... - but we are not yet able to state how it does so.]
 
 
-***
-
-**Oliver**: While on the whole, I approve of the further differentiation of consciousness into more than just two opposites, viz dreaming sleep vs waking life, I wonder where a scientific basis for such a taxonomy could be found. Especially, the category of "wider" consciousness (itself seemingly felt to be problematic by Tom) would benefit from a more detailed and/or precise definition. C.G. Jung himself, although possibly an inspiration for Tolkien as he wrote a 'Red Book' (!) on his dreams and visions, may not be the best avenue for a typology of dreams as applicable to LotR (cf. Honegger 2011 for a critique of interpreting Tolkien in a Jungian light: "More Light than Shadow? Jungian Approaches to Tolkien and the Archetypeal Image of the Shadow", published 2011 online at Scholars’ Forum at the Lord of the Rings Plaza). I'm not sufficiently well-versed in psychology to suggest background literature on dreams. Sorry!
 
 ***
  
