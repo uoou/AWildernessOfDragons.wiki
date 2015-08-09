@@ -4,28 +4,27 @@ Two guiding principles direct our research: (1) ideas are based on a close readi
 
 (Warning: anything written here will be edited ruthlessly, with any excess material relegated [here](https://github.com/uoou/AWildernessOfDragons/wiki/The-Clouds)).
 
-
 ***
 
-**Jerry**: in AQT, Flieger demonstrates the role of J.W. Dunne's _An Experiment With Time_ in _The Lord of the Rings_. Dunne argues that all events in time take place simultaneously, and linearity is only the result of the limitations of natural human perception (waking consciousness). Linear events occurring the 'present' along the 'natural' linear timeline of human waking consciousness are said by Dunne to occur in 'field 1' and to be observed by 'observer 1'. Anyone who can view 'observer 1' becomes 'observer 2', and so on in a nesting-doll manner ... like a dream within a dream or a story within a story ... until the ultimate observer, the 'observer at infinity' is reached.
+**Dunne**: 
+[Jerry writes:] in AQT, Flieger demonstrates the role of J.W. Dunne's _An Experiment With Time_ in _The Lord of the Rings_.   
+
+Dunne argues that all events in time take place simultaneously, and linearity is only the result of the limitations of natural human perception (waking consciousness). Linear events occurring the 'present' along the 'natural' linear timeline of human waking consciousness are said by Dunne to occur in 'field 1' and to be observed by 'observer 1'. Anyone who can view 'observer 1' becomes 'observer 2', and so on in a nesting-doll manner ... like a dream within a dream or a story within a story ... until the ultimate observer, the 'observer at infinity' is reached.
 
 Dunne suggests that if the human mind could break the bounds of its own limits of observation, it could free itself of linearity and become the "observer at infinity", accessing all events in time at once; past, present and future. Dunne proceeds to argue that this is exactly what occurs during dreaming: the mind escapes linearity and travels to other events on the plain. 
 
-With regard to LOTR, we [the readers] are the "ultimate" observers" or "observers at infinity". [Caveat: Tolkien, the subcreator, would be one step closer to infinity than we.] However, within the framework of the legendarium, the "observer at infinity" can only be Eru Ilúvatar.
+With regard to LOTR, we [the readers] are the "ultimate" observers" or "observers at infinity". [Caveat: Tolkien, the subcreator, would be one step closer to infinity than we.] Within the framework of the legendarium, the "observer at infinity" can only be Eru Ilúvatar.
 
 (Dunne's theory as a metaphor: a child watching a dog chase a ball is "observer 1". The child's father, watching his child and the dog, is "observer 2". The mother, who is watching a video of the father, child and dog is the "observer at infinity".)
 
 
 ***
-Frodo's dreams, whether they be waking or sleeping, enchanted or otherwise, are a means of Frodo breaking free of linearity and accessing time from a wider viewpoint...from a higher observer's point of view. Frodo, being an elf-friend, is more in-tune with their ability to see things from a higher level of observation. Furthermore, his observation is 'enhanced' no doubt by the Ring. But these visions and the events to which they belong all harken back to the ultimate vision, held by the ultimate observer, the observer at infinity, Eru himself.
 
+**Frodo's dreams** - [Jerry] be they waking or sleeping, enchanted or otherwise - dreams are a means for Frodo to break out of linearity and access time from a higher observer's perspective. 
 
-In chapter 9 of AQT, Flieger asserts a binary division between waking/action and sleeping/dreams such that dreams are not part of but rather parallel to the waking action. Free to move beyond conscious waking experience, dreams reach into deeper regions of the mind and bridge time and space - thereby placing the waking action within a greater whole.
+An elf-friend, Frodo is more in-tune with their ability to see things from a higher level of observation. [Simon: **wait**, is it established that elves are higher level observers than mortals???] Furthermore, his observation is 'enhanced', no doubt by the Ring. But these visions and the events to which they belong all harken back to the ultimate vision, held by the ultimate observer, the observer at infinity, Eru himself.
 
-[Paragraph Z: a paragraph I would like to be able to write but as yet cannot, which places this thesis of chapter 9 in relation to the wider theses of the book as a whole - in particular, what is the relation of this assertion about dreams to a wider thesis of the book regarding time?]
-
-***
-**Tom**:
+[Tom:] In chapter 9 of AQT, Flieger asserts a binary division between waking/action and sleeping/dreams such that dreams are not part of but rather parallel to the waking action. Free to move beyond conscious waking experience, dreams reach into deeper regions of the mind and bridge time and space - thereby placing the waking action within a greater whole.
 
 Flieger's insight that dreams serve to place the waking action within a greater whole is correct and valuable. But her binary division is too simple, and indeed is undermined by her own discussion of Frodo's dreams. 
 
@@ -33,11 +32,11 @@ A close reading of the place of all the references to dreams in LOTR reveals thr
 
 Approaching LOTR from this perspective yields three results:   
 
-(a) It clarifies the nature of Frodo's dreams by placing them within the larger context of other states of consciousness. [One sentence statement of **how** it clarifies]   
+(a) It clarifies the nature of Frodo's dreams by placing them within the larger context of other states of consciousness. [Simon: I do not understand **how** it clarifies]   
 
-(b) It illuminates the many elements such as magic, the palantiri, the white towers, the sea, and the mirror of Galadriel that involve states of consciousness which are neither waking nor dreaming. [One sentence statement of **how** it illuminates]    
+(b) It illuminates the many elements such as magic, the palantiri, the white towers, the sea, and the mirror of Galadriel that involve states of consciousness which are neither waking nor dreaming. [Simon: I do not understand **how** it illuminates]    
 
-(c) Finally, it supports and expands Flieger's argument that dreams place the waking action in a greater whole.  [One sentence statement as to **how** it supports and expands]  
+(c) Finally, it supports and expands Flieger's argument that dreams place the waking action in a greater whole.  [Simon: I do not understand **how** it supports and expands]  
 
 [Paragraph Y: By articulating clearly (a), (b), and (c) above we are able to clarify Flieger's whole picture of Tolkien's vision of the reality of his sub-creation... - but we are not yet able to state how it does so.]
 
