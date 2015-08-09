@@ -135,7 +135,7 @@ When Frodo awakes in the barrow, a familiar scene greets us.  Three hobbits in o
 
 >over dead sea and withered land. 
 
->(1.viii.141)
+>(1.viii.141, emphasis mine)
 
 Faced with this horror, Frodo finds his courage.  "_Suddenly_" He seizes a sword and slashes off the wight's hand, which seems to free him completely from the spell and gains him the moment he needs: 
 
@@ -159,9 +159,12 @@ There was a _sudden_ deep silence, in which Frodo could hear his heart beating. 
 
 >His songs are stronger songs, and his feet are faster. 
 
->There was a loud rumbling sound, as of stones rolling and falling, and _suddenly_ light streamed in, real light, the plain light of day. A low door-like opening appeared at the end of the chamber beyond
-Frodo's feet; and there was Tom's head (hat, feather, and all) framed against the light of the sun rising red behind him. The light fell upon the floor, and upon the faces of the three hobbits lying beside Frodo. They did not stir, but the sickly hue had left them. They looked now as if they were only very deeply asleep.
+>There was a loud rumbling sound, as of stones rolling and falling, and _suddenly_ light streamed in, real light, the plain light of day. A low door-like opening appeared at the end of the chamber beyond Frodo's feet; and there was Tom's head (hat, feather, and all) framed against the light of the sun rising red behind him. The light fell upon the floor, and upon the faces of the three hobbits lying beside Frodo. They did not stir, but the sickly hue had left them. They looked now as if they were only very deeply asleep.
 
->(1.viii.141-42)
+>(1.viii.141-42, emphasis mine)
 
-As different as the songs of Frodo and the wight are from each other, they are the same in one respect.  Both are invocations of a power they do not themselves possess. Despite what we've seen so far, the "dreadful spells" of the Barrow-wights are limited. The words of the invocation may be "grim, hard, colds words, heartless and miserable," but they are also words of deprivation and despair: "The night was railing against the morning of which it was bereaved, and the cold was cursing the warmth for which it hungered."
+As different as the songs of Frodo and the wight are from each other, they are the same in one respect.  Both are invocations of a power they do not themselves possess. Despite what we've seen so far, the "dreadful spells" of the Barrow-wights are limited. The words of the invocation may be "grim, hard, colds words, heartless and miserable," but they are also words of deprivation and despair: "The night was railing against the morning of which it was bereaved, and the cold was cursing the warmth for which it hungered" (1.viii.141). For some kind of redress or revenge, the wight looks to the ending of the world and an unholy resurrection of the dead by the dark lord, whom he cannot or will not name. By contrast, Frodo calls upon Bombadil by name and by all that the wight lacks and hates. A silence falls that is as _sudden_ as the beginning of the wight's song, and Bombadil's arrival is as sudden as Frodo's grabbing a sword and striking the wight.
+
+
+
+it would appear that courage and concern for others confers some resistance to the power and terror of evil enchantments -- Sam concerned for Frodo and Frodo concerned for others.  Some men of courage can resist the terror of the Nazgul.
