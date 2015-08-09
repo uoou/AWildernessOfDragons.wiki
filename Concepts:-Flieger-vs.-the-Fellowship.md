@@ -16,12 +16,13 @@ With regard to LOTR, we [the readers] are the "ultimate" observers" or "observer
 
 (Dunne's theory as a metaphor: a child watching a dog chase a ball is "observer 1". The child's father, watching his child and the dog, is "observer 2". The mother, who is watching a video of the father, child and dog is the "observer at infinity".)
 
+[Simon: **are Elves higher level observers** than mortals (as suggested by the statement about Frodo as an Elf-friend below)? If so, why? Is this a facet of their immortality? Or something else?]
 
 ***
 
 **Frodo's dreams** - [Jerry] be they waking or sleeping, enchanted or otherwise - dreams are a means for Frodo to break out of linearity and access time from a higher observer's perspective. 
 
-An elf-friend, Frodo is more in-tune with their ability to see things from a higher level of observation. [Simon: **wait**, is it established that elves are higher level observers than mortals???] Furthermore, his observation is 'enhanced', no doubt by the Ring. But these visions and the events to which they belong all harken back to the ultimate vision, held by the ultimate observer, the observer at infinity, Eru himself.
+An elf-friend, Frodo is more in-tune with their ability to see things from a higher level of observation. [Simon: **see my query on Elves above**] Furthermore, his observation is 'enhanced', no doubt by the Ring. But these visions and the events to which they belong all harken back to the ultimate vision, held by the ultimate observer, the observer at infinity, Eru himself.
 
 [Tom:] In chapter 9 of AQT, Flieger asserts a binary division between waking/action and sleeping/dreams such that dreams are not part of but rather parallel to the waking action. Free to move beyond conscious waking experience, dreams reach into deeper regions of the mind and bridge time and space - thereby placing the waking action within a greater whole.
 
