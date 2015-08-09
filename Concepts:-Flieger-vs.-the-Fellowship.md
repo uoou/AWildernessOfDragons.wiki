@@ -24,6 +24,10 @@ With regard to LOTR, we [the readers] are the "ultimate" observers" or "observer
 
 An elf-friend, Frodo is more in-tune with their ability to see things from a higher level of observation. [Simon: **see my query on Elves above**] Furthermore, his observation is 'enhanced', no doubt by the Ring. But these visions and the events to which they belong all harken back to the ultimate vision, held by the ultimate observer, the observer at infinity, Eru himself.
 
+[Simon: Jerry, I cut your long discussion of Eru and the Valar and put it [here](https://github.com/uoou/AWildernessOfDragons/wiki/The-Clouds) - not because it is not relevant (it most certainly is), but because as it stands it is too long and needs to be boiled down to a core sentence or two.]
+
+[Simon: I'm still not making the jump from Frodo's dreams as Jerry places them above to Tom's revision of Flieger's binary classification below.]
+
 [Tom:] In chapter 9 of AQT, Flieger asserts a binary division between waking/action and sleeping/dreams such that dreams are not part of but rather parallel to the waking action. Free to move beyond conscious waking experience, dreams reach into deeper regions of the mind and bridge time and space - thereby placing the waking action within a greater whole.
 
 Flieger's insight that dreams serve to place the waking action within a greater whole is correct and valuable. But her binary division is too simple, and indeed is undermined by her own discussion of Frodo's dreams. 
