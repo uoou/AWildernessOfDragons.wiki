@@ -138,7 +138,7 @@ When Frodo awakes in the barrow, a familiar scene greets us.  Three hobbits in o
 
 >(1.viii.141)
 
-Faced with this horror, Frodo finds his courage.  He seizes a sword and slashes off the wight's hand, which seems to free him completely from the spell and gains him the moment he needs: 
+Faced with this horror, Frodo finds his courage.  "Suddenly" He seizes a sword and slashes off the wight's hand, which seems to free him completely from the spell and gains him the moment he needs: 
 
 >All at once back into his mind, from which it had disappeared with the first coming of the fog, came the memory of the house down under the Hill, and of Tom singing. He remembered the rhyme that Tom had taught them. In a small desperate voice he began: Ho! Tom Bombadil! and with that name his voice seemed to grow strong: it had a full and lively sound, and the dark chamber echoed as if to drum and trumpet.
 
