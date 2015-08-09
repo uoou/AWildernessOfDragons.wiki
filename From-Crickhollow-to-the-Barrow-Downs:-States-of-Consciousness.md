@@ -115,4 +115,54 @@ As we can see, enchanted consciousness can cut both ways, for good or for ill, d
 
 Song has this power in Middle-earth, to fascinate the mind, to shape its perceptions, and even to bring visions of what is being sung; and this has evidently been so since Ilúvatar said "Behold your choiring and your music" to the Ainur (_BoLT_ 1.55; _Silm_. 17).  We have seen this before with Old Man Willow, Bombadil, and Goldberry.  We will see it later in Rivendell (2.i.233).  We are seeing it now, I would argue, in the perceptions of the hobbits in hours leading up to their capture. Somewhere, as the narrator's dismissal of a more prosaic explanation above and as Frodo's statement to Merry below, that he "_thought_ that he was lost" (1.viii.143, emphasis mine), strongly suggest, the Barrow-wight was singing from the moment the hobbits stopped for lunch.
 
+When Frodo awakes in the barrow, a familiar scene greets us.  Three hobbits in one state of consciousness, and the fourth in another. Somehow Frodo has sufficiently escaped the enchantment -- perhaps because the Barrow-wight is focussed on the three beneath the sword while casting a further spell upon them -- to take two actions that will combine to save his friends.  
+
+Suddenly a song began: a cold murmur, rising and falling. The voice seemed far away and immeasurably dreary, sometimes high in the air and thin, sometimes like a low moan from the ground. Out of the formless stream of sad but horrible sounds, strings of words would now and again shape themselves: grim, hard, cold words, heartless and miserable. The night was railing against the morning of which it was bereaved, and the cold was cursing the warmth for which it hungered. Frodo was chilled to the marrow. After a while the song became clearer, and with dread in his heart he perceived that it had changed into an incantation: 
+
+>Cold be hand and heart and bone, 
+
+>and cold be sleep under stone: 
+
+>never mare to wake on stony bed, 
+
+>never, till the Sun fails and the Moon is dead. 
+
+
+>In the black wind the stars shall die, 
+
+>and still on gold here let them lie, 
+
+>till the dark lord lifts his hand
+
+>over dead sea and withered land. 
+
+>(1.viii.141)
+
+Faced with this horror, Frodo finds his courage.  He seizes a sword and slashes off the wight's hand, which seems to free him completely from the spell and gains him the moment he needs: 
+
+>All at once back into his mind, from which it had disappeared with the first coming of the fog, came the memory of the house down under the Hill, and of Tom singing. He remembered the rhyme that Tom had taught them. In a small desperate voice he began: Ho! Tom Bombadil! and with that name his voice seemed to grow strong: it had a full and lively sound, and the dark chamber echoed as if to drum and trumpet.
+
+>Ho! Tom Bombadil, Tom Bombadillo! 
+
+>By water, wood and hill, by the reed and willow, 
+
+>By fire, sun and moon, harken now and hear us! 
+
+>Come, Tom Bombadil, for our need is near us! 
+
+There was a sudden deep silence, in which Frodo could hear his heart beating. After a long slow moment he heard plain, but far away, as if it was coming down through the ground or through thick walls, an answering voice singing:
+
+>Old Tom Bombadil is a merry fellow, 
+
+>Bright blue his jacket is, and his boots are yellow. 
+
+>None has ever caught him yet, for Tom, he is the master: 
+
+>His songs are stronger songs, and his feet are faster. 
+
+>There was a loud rumbling sound, as of stones rolling and falling, and suddenly light streamed in, real light, the plain light of day. A low door-like opening appeared at the end of the chamber beyond
+Frodo's feet; and there was Tom's head (hat, feather, and all) framed against the light of the sun rising red behind him. The light fell upon the floor, and upon the faces of the three hobbits lying beside Frodo. They did not stir, but the sickly hue had left them. They looked now as if they were only very deeply asleep.
+
+>(1.viii.141-42)
+
 
