@@ -15,3 +15,8 @@ _**Behind that there was something else at work, beyond any design of the Ring-m
 "Behind that there was something else at work", Gandalf says. **That** to which Gandalf is referring is the finding of the Ring by Bilbo. There was something else at work concerning the Ring other than Sauron. Something which wanted it to be found by Bilbo from the Shire.
 
 The number of beings which could have such a meaningful influence is fairly limited. Gandalf himself is a Maiar and not one of the least powerful nor is he unwise, yet he offers only hints and suggestions of a mystery surrounding how this "chance occurrence" has come to be. Realistically, we are likely referring to a Valar or to Eru himself influencing events. And since "no theme may be played that hath not its uttermost source in me", it really makes little difference.
+
+***
+***
+
+**Oliver**: While on the whole, I approve of the further differentiation of consciousness into more than just two opposites, viz dreaming sleep vs waking life, I wonder where a scientific basis for such a taxonomy could be found. Especially, the category of "wider" consciousness (itself seemingly felt to be problematic by Tom) would benefit from a more detailed and/or precise definition. C.G. Jung himself, although possibly an inspiration for Tolkien as he wrote a 'Red Book' (!) on his dreams and visions, may not be the best avenue for a typology of dreams as applicable to LotR (cf. Honegger 2011 for a critique of interpreting Tolkien in a Jungian light: "More Light than Shadow? Jungian Approaches to Tolkien and the Archetypeal Image of the Shadow", published 2011 online at Scholars’ Forum at the Lord of the Rings Plaza). I'm not sufficiently well-versed in psychology to suggest background literature on dreams. Sorry!
