@@ -109,7 +109,7 @@ Note how the "perhaps" in the first sentence raises the possibility of a mundane
 
 >(1.viii.138-39)
 
-The spells of the Barrow Wight lead the hobbits to a very different door, behind which Goldberry is not waiting.  Unlike under the eaves of the Old Forest, here there is no wholesome enchantment to combat the darkness of the barrow wight's.  The song Bombadil had taught them has been for the moment forgotten, whether from their own fear or because they are bewitched.
+The spells of the Barrow Wight lead the hobbits to a very different door, at the top of a very different hill, behind which Goldberry is not waiting.  Unlike under the eaves of the Old Forest, here there is no wholesome enchantment to combat the darkness of the barrow wight's.  The song Bombadil had taught them has been for the moment forgotten, whether from their own fear or because they are bewitched.
 
 As we can see, enchanted consciousness can cut both ways, for good or for ill, depending on the source of the enchantment.  The whole narrative in this passage, from the moment the hobbits wake up to the moment Frodo is taken by the Barrow Wight, is vague and dark, full of fear and deceptions, the reader having no more idea of what is going on than the characters do (1.viii.140). By contrast, the description of the tales Bombadil tells reads more like the hobbits were witnessing the events rather than just hearing them retold: "and still on and back Tom went singing out into ancient starlight, when only the Elf-sires were awake" (1.vii.131).  
 
