@@ -117,7 +117,7 @@ Song has this power in Middle-earth, to fascinate the mind, to shape its percept
 
 When Frodo awakes in the barrow, a familiar scene greets us.  Three hobbits in one state of consciousness, and the fourth in another. Somehow Frodo has sufficiently escaped the enchantment -- perhaps because the Barrow-wight is focussed on the three beneath the sword while casting a further spell upon them -- to take two actions that will combine to save his friends.  
 
->Suddenly a song began: a cold murmur, rising and falling. The voice seemed far away and immeasurably dreary, sometimes high in the air and thin, sometimes like a low moan from the ground. Out of the formless stream of sad but horrible sounds, strings of words would now and again shape themselves: grim, hard, cold words, heartless and miserable. The night was railing against the morning of which it was bereaved, and the cold was cursing the warmth for which it hungered. Frodo was chilled to the marrow. After a while the song became clearer, and with dread in his heart he perceived that it had changed into an incantation: 
+>__Suddenly__ a song began: a cold murmur, rising and falling. The voice seemed far away and immeasurably dreary, sometimes high in the air and thin, sometimes like a low moan from the ground. Out of the formless stream of sad but horrible sounds, strings of words would now and again shape themselves: grim, hard, cold words, heartless and miserable. The night was railing against the morning of which it was bereaved, and the cold was cursing the warmth for which it hungered. Frodo was chilled to the marrow. After a while the song became clearer, and with dread in his heart he perceived that it had changed into an incantation: 
 
 >Cold be hand and heart and bone, 
 
@@ -137,7 +137,7 @@ When Frodo awakes in the barrow, a familiar scene greets us.  Three hobbits in o
 
 >(1.viii.141)
 
-Faced with this horror, Frodo finds his courage.  "Suddenly" He seizes a sword and slashes off the wight's hand, which seems to free him completely from the spell and gains him the moment he needs: 
+Faced with this horror, Frodo finds his courage.  "_Suddenly_" He seizes a sword and slashes off the wight's hand, which seems to free him completely from the spell and gains him the moment he needs: 
 
 >All at once back into his mind, from which it had disappeared with the first coming of the fog, came the memory of the house down under the Hill, and of Tom singing. He remembered the rhyme that Tom had taught them. In a small desperate voice he began: Ho! Tom Bombadil! and with that name his voice seemed to grow strong: it had a full and lively sound, and the dark chamber echoed as if to drum and trumpet.
 
@@ -149,7 +149,7 @@ Faced with this horror, Frodo finds his courage.  "Suddenly" He seizes a sword a
 
 >Come, Tom Bombadil, for our need is near us! 
 
-There was a sudden deep silence, in which Frodo could hear his heart beating. After a long slow moment he heard plain, but far away, as if it was coming down through the ground or through thick walls, an answering voice singing:
+There was a _sudden_ deep silence, in which Frodo could hear his heart beating. After a long slow moment he heard plain, but far away, as if it was coming down through the ground or through thick walls, an answering voice singing:
 
 >Old Tom Bombadil is a merry fellow, 
 
@@ -159,9 +159,9 @@ There was a sudden deep silence, in which Frodo could hear his heart beating. Af
 
 >His songs are stronger songs, and his feet are faster. 
 
->There was a loud rumbling sound, as of stones rolling and falling, and suddenly light streamed in, real light, the plain light of day. A low door-like opening appeared at the end of the chamber beyond
+>There was a loud rumbling sound, as of stones rolling and falling, and _suddenly_ light streamed in, real light, the plain light of day. A low door-like opening appeared at the end of the chamber beyond
 Frodo's feet; and there was Tom's head (hat, feather, and all) framed against the light of the sun rising red behind him. The light fell upon the floor, and upon the faces of the three hobbits lying beside Frodo. They did not stir, but the sickly hue had left them. They looked now as if they were only very deeply asleep.
 
 >(1.viii.141-42)
 
-
+As different as the songs of Frodo and the wight are from each other, they are the same in one respect.  Both are invocations of a power they do not themselves possess. Despite what we've seen so far, the "dreadful spells" of the Barrow-wights are limited. The words of the invocation may be "grim, hard, colds words, heartless and miserable," but they are also words of deprivation and despair: "The night was railing against the morning of which it was bereaved, and the cold was cursing the warmth for which it hungered."
