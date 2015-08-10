@@ -34,6 +34,9 @@ Also, wasn't there a name, _Idhril_? But I can't find the etymology for it. [Jer
 
 Also: Nen Cenedril is as the Elvish name for Morrowmere, meaning apparently 'Lake Looking glass' (HOME VI - Return of the Shadow, p. 466 of my edition, note 39)﻿ --> this suggests cenedril is simply the word for mirror, or looking glass, no? 
 
+[Oliver: From the Appendix "Elements in Quenya and Sindarin names" of the Silmarillion, p.436 in the 1979 Unwin paperbacks edition:
+ril 'brilliance' in Idril, Silmaril; also in Anduril (the sword of Aragorn) and in mithril (Moria-silver). Idril's name in Quenya form was Itarille (or Itarilde), from a stem ita- 'sparkle'.]
+
 ***
 
 Mithril would appear to be another instance of -ril.  I would like to know the source of cenedhril as "mirror."  Is this a word of Tolkien's invention, or a word subsequently created using the elements of Sindarin created by him? [Tom]
