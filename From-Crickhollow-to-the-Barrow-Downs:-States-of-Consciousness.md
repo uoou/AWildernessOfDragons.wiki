@@ -178,3 +178,5 @@ And more than that, Bombadil bridges that gap of time for the hobbits, not just 
 >The hobbits did not understand his words, but as he spoke they had a vision as it were of a great expanse of years behind them, like a vast shadowy plain over which there strode shapes of Men, tall and grim with bright swords, and last came one with a star on his brow. Then the vision faded, and they were back in the sunlit world. It was time to start again. 
 
 >(1.viii.146)
+
+And so it was.  With Tom as escort, the hobbits make their way fully back to "the sunlit world." And just as they had to cross a hedge to leave the Shire, so now they must cross a dike and a line of trees, and pass through the hedge that surrounds Bree (1.viii.146-47; ix.150). "The shadow of the fear of the Black Riders came suddenly over them again" (1.viii.147, emphasis added) as they come to the border of Tom's land, which "he will not pass" (1.viii.148).
