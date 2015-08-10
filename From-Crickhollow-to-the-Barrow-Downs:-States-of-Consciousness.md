@@ -171,4 +171,10 @@ In awakening the hobbits, Tom raises his hand as he sings, which links to the ge
 
 But this encounter with the not so dead past effects even Bombadil, who, in breaking forever the spell on the barrow by removing and scattering its treasure, picks out a brooch for Goldberry.  He sadly remembers its former owner, and, therefore, clearly knows whose barrow this is: "Fair was she who long ago wore this on her shoulder.  Goldberry shall wear it now, and we will not forget her!" (1.viii.145).  Tom draws a further connection to that time by giving the hobbits swords from the mound, "untouched by time, unrusted, sharp, glittering in the sun," and tells them something of their history and the Men of Westernesse who forged them (1.viii.146).
 
+And more than that, Bombadil bridges that gap of time for the hobbits, not just in his person and memory, but by conjuring, just as Macbeth's witches do for him (_Macbeth_ 4.1.116-148), a vision of generations of kings:
 
+>'Few now remember them,' Tom murmured, 'yet still some go wandering, sons of forgotten kings walking in loneliness, guarding from evil things folk that are heedless.' 
+
+>The hobbits did not understand his words, but as he spoke they had a vision as it were of a great expanse of years behind them, like a vast shadowy plain over which there strode shapes of Men, tall and grim with bright swords, and last came one with a star on his brow. Then the vision faded, and they were back in the sunlit world. It was time to start again. 
+
+>(1.viii.146)
