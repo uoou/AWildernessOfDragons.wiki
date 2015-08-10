@@ -149,7 +149,7 @@ Faced with this horror, Frodo finds his courage.  "_Suddenly_" He seizes a sword
 
 >Come, Tom Bombadil, for our need is near us! 
 
-There was a _sudden_ deep silence, in which Frodo could hear his heart beating. After a long slow moment he heard plain, but far away, as if it was coming down through the ground or through thick walls, an answering voice singing:
+>There was a _sudden_ deep silence, in which Frodo could hear his heart beating. After a long slow moment he heard plain, but far away, as if it was coming down through the ground or through thick walls, an answering voice singing:
 
 >Old Tom Bombadil is a merry fellow, 
 
