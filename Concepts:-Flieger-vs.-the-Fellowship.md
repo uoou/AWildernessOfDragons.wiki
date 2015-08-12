@@ -22,6 +22,7 @@ With regard to LOTR, we [the readers] are the "ultimate" observers" or "observer
 
 _'Yes, you have it,' said Gimli. 'The Lady of the Wood! She read many hearts and desires. Now why did we not wish for some of our own kinsfolk, Legolas?'_
 _Legolas stood before the gate and turned his bright eyes away north and east, and his fair face was troubled. 'I do not think that any would come,' he answered. 'They have no need to ride to war; war already marches on their own lands.'_ [RotK, 'The Passing of the Grey Company']
+
 I do not think that Legolas is literally looking to the borders of Mirkwood or to the Iron Hills using simply the sight given to him by the flesh of his eyes and the optic nerves of his nervous system, etc. Rather, I think Legolas is seeing events...sort of in his "mind's eye". But this is subjective. There certainly is nothing in the passage to suggest I am correct.
 
 However, we have more solid evidence of the Elves' gift of foresight in Morgoth's Ring:
