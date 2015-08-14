@@ -193,6 +193,7 @@ This journey through Tom's land is so much more than the beginning of a waking d
 
 
 ***
+***
 
 [Simon:] Tom Bombadil is too often analyzed alone, but the above account of him places him in relation to the land of which he is master - the Old Forest, the Withywhindle, and the Barrow Downs. That this is a realm of Faërie makes a lot of sense - it is certainly both enchanted (at least, full of enchantments) and perilous. It is also, as the above analysis nicely brings out, a land of ancient histories still latent with possible futures.
 
@@ -205,4 +206,3 @@ The Ring bestows long life on a mortal bearer, and as such is an imitation by th
 I think one could argue that Elves are denizens of Faërie, and, as such, Lothlorien is the site of Faërie in Middle-earth - and, as such, Faërie is shot full of deathless states bound up in yearning for what once was and resistance to change. The realm of Tom Bombadil, by contrast, is pure Middle-earth - pure Nature, as it were, untouched by the ethereal magic of the Elves. TB's realm is the only immortality on this earth that is free of sin - the eternal change and return of Nature. So enchantment and perilousness may be signs of Faërie, but they may also be signs of Nature in and of itself.
 
 (I'm not sure if I agree with this argument that I've just writen; take it as a first draft of a thought that may or may not be half baked).
-
