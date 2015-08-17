@@ -1,7 +1,3 @@
-*Still waiting for the book to arrive* - watch this space.
-
-Some excerpts from the preview on Google Books:
-
 Table of Contents
   Acknowledgments   p. ix 
   Introduction   p. 1 
