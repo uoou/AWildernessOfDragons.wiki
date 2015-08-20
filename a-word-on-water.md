@@ -6,6 +6,8 @@ Note how water/the sea and song are associated with Goldberry's singing, with th
 
 (We can also see that song/poetry are important for evil. Sauron sang against Finrod, and the "one ring to rule them all..." part of the ring verse is an incantation. It is set apart from the lines that precede it by its meter, which is entirely different. And Gandalf says that those were the words Celebrimbor heard. Plus there is also the incantation of the barrow-wight. The balrog uses a counter spell against Gandalf at the Chamber of Mazarbul.)  
 
+***
+
 
 An **initial classification**:  
 
