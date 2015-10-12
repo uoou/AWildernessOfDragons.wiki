@@ -1,0 +1,54 @@
+If we are to believe Flieger, and I have no reason to doubt her on it, Tolkien's first engagement with Poetic Diction came on or around 1928.
+
+Tolkien seems to have begun work on what would eventually become the mythology with three poems, recorded by C. Tolkien, with their probable dates of composition, in the Book of Lost Tales, Part 2. The later of the three, probably composed around 1915, goes by the name The Shores of Faerie. It's longish, so I'll only reproduce the first bit of it here:
+
+East of the Moon, west of the Sun
+There stands a lonely hill;
+Its feet are in the pale green sea,
+Its towers are white and still,
+Beyond Taniquetil
+In Valinor.
+Comes never there but one lone star
+That fled before the moon;
+And there the Two Trees naked are
+That bore Night's silver bloom,
+That bore the globed fruit of Noon
+In Valinor.
+There are the shores of Faery...
+
+Now, this is the latest version which C.T. calls "undateable." But the earliest version (which we can firmly date to at least 1915 if not earlier) is not substantially different in these lines. Here, we already have some of the elements which will be "splintered" in the later Silmarillion: Two Trees, now naked (and in this context we do not know why) which gave birth to the moon ("Night's silver bloom") and the sun ("the globed fruit of Noon"). Earendil is also here, as a "lone star." As yet there is no connection to the Silmarils, or from them to the light of the Two Trees. But it seems interesting to me that nearly all of the elements of the "splintered light" are present at once in the text of this poem (though it may be an important difference that they are the elements without the history they will later be given).
+
+If C.T.'s dates are correct, this poem is at least five years earlier than Tolkien's earliest attempt at a prose rendering of the story of the Two Trees or the Darkening of Valinor. And we're a long way off from the published _Silmarillion_. Not only that, but we're a good decade or more away from the publishing of Barfield's Poetic Diction. 
+
+I don't mean to suggest that Tolkien was already trying to do Barfield's scheme (or his adaptation of it, as Simon Cook has pointed out) before 1928. I guess what I'm trying to say is that the elements which comprise the core of Flieger's argument, as well as some sense of diminution and diversification, existed before Tolkien had made contact with Barfield's theory. I point this out, because I think it's very important in all of this to not lose sight of the fact that when it comes to the Silmarillion material, Tolkien was in many ways working as his own compiler. The ideas, the images, even the progression of lights (and certainly the Silmarils appear before 1928) were all there before he met with Barfield's theory. 
+
+This stuff was already inside him and deep down. Barfield may have suggested a useful framework, especially for the final development of some of the linguistic aspects of the work, but the gathered and splintered light was already there. The original description of the making of the Silmarils is actually more overt about this in some regards. 
+
+What I would like to attempt on this wiki page is the rather daunting task of cataloging the appearances of the light in its various forms in the early versions of the legendarium as found in _The History of Middle Earth_, with the goal of seeing how much of the idea of splintering may have originated with Barfield and how much of it was already developed when he first encountered Barfield's theory. To do this, I have laid out a brief timeline as follows.
+
+---
+
+September 1914
+"Eala Earendel Engla Beorhtast"
+Elements present: Earendel only. Here he is a wandering star who flees from the wrath of the vengeful moon. There is only the faintest germ of Valinor.
+Book of Lost Tales Pt 2, p. 271
+
+Winter 1914
+"The Bidding of the Minstrel"
+Elements present: Earendel, insubstantially changed from previous poem. "Eldar." "Change of the light" is referenced, but not explained.
+Book of Lost Tales Pt 2, p. 274
+
+July 1915
+"The Shores of Faery"
+Elements present: Taniquetil and Valinor are both here and named. Earendel is named as "one lone star." The moon is "night's silver bloom" and the sun is the "globed fruit of noon." Both are said to have been born from the "Two Trees" which are now naked (though no reason for this is given). 
+Book of Lost Tales Pt 2, p. 274
+
+July 1915
+"The Happy Mariners (I)"
+Elements present: Only Earendel. Other stars are mentioned. 
+Book of Lost Tales Pt 2, p. 277
+
+1940 (?)
+"The Happy Mariners (II)
+Elements present: Earendel is mentioned. Unlike the original version of the poem, the 1940 revision also mentions the "last land of the Two Trees/whose fruit and flower are moon and sun,/where light of earth is ended and begun."
+Book of Lost Tales Pt 2, p. 279
