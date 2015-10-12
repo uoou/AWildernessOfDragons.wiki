@@ -26,6 +26,8 @@ This stuff was already inside him and deep down. Barfield may have suggested a u
 
 What I would like to attempt on this wiki page is the rather daunting task of cataloging the appearances of the light in its various forms in the early versions of the legendarium as found in _The History of Middle Earth_, with the goal of seeing how much of the idea of splintering may have originated with Barfield and how much of it was already developed when he first encountered Barfield's theory. To do this, I have laid out a brief timeline as follows.
 
+I have attempted to use dates from The History of Middle Earth wherever they are provided. In places where a work is published which I feel may be relevant to the consideration of the topic at hand, I have supplied it using the Tolkien Society's timeline of Tolkien's authorial career, located here: http://www.tolkiensociety.org/author/timeline/
+
 ---
 
 September 1914
