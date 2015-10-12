@@ -29,9 +29,9 @@ What I would like to attempt on this wiki page is the rather daunting task of ca
 ---
 
 September 1914
-"Eala Earendel Engla Beorhtast"
-Elements present: Earendel only. Here he is a wandering star who flees from the wrath of the vengeful moon. There is only the faintest germ of Valinor.
-Book of Lost Tales Pt 2, p. 271
+*"Eala Earendel Engla Beorhtast"
+*Elements present: Earendel only. Here he is a wandering star who flees from the wrath of the vengeful moon. There is only the faintest germ of Valinor.
+*Book of Lost Tales Pt 2, p. 271
 
 Winter 1914
 "The Bidding of the Minstrel"
