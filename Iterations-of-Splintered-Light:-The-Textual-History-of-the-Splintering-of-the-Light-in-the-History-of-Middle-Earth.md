@@ -48,17 +48,40 @@ July 1915
 * Elements present: Only Earendel. Other stars are mentioned. 
 * Book of Lost Tales Pt 2, p. 277
 
-~1918-1920
+Spring 1917
+* "The Fall of Gondolin"
+* Elements Present:
+* Book of Lost Tales PT 2, 
+
+Before August 1917
+* "The Tale of Tinuviel"
+* Elements Present:
+* Book of Lost Tales Pt 2,
+
+Before August 1917
+* Lexicon and Grammar of Gnomish language (later to become Sindarin)
+
+Late 1917
+* "The Tale of Turambar"
+* Elements Present:
+* Book of Lost Tales, Pt 2
+
+November 1918
+* "The Music of the Ainur"
+* Elements Present:
+* The Book of Lost Tales, Pt 1
+
+1919
 * "The Coming of the Valar and the Building of Valinor"
 * Book of Lost Tales, Pt 1
 * Elements present: The "days of gloaming": light unfettered and ungathered "flowed and quivered in uneven streams about the airs. Melko builds the North Pole (Ringil) and the South Pole (Helkar) and Manwe and Varda "lavishly" gather the lights of the airs into the two lamps which Aule has made, which they set upon the North and South Poles. The pillars of Melko treacherously melt, and the light is scattered: Some goes into the airs, some scorches the earth before it goes into lakes and pools. (pp. 69-70) Valinor is built, and the remaining light which poured from the two lamps (that is not in the sky) is gathered into two great cauldrons that Aule has made: Kulullin and Silindrin. Various magical preparations are made, and the Two Trees, Laurelin and Silpion, are grown, watered with the lights of the two cauldrons. The trees suck up light through their roots like water, but put out more light than they consume. Note that there is as yet no hint of the stars being taken from the light of the Trees. (pp. 70-73) 
 
-~1918-1920
+1919
 * "The Chaining of Melko"
 * Book of Lost Tales, Pt 1
 * Elements present: "Light and beautiful is Valinor, but there is a deep twilight upon the world, for the Gods have gathered so much of that light that had before flowed about the airs. Seldom now falls the shimmering rain as it was used, and there reigns a gloom lit with pale streaks or shot with red where Melko sprouts to heaven from a fire-torn hill." (p. 98)
 
-~1918-1920
+1919
 * "The Coming of the Elves and the Making of Kor"
 * Book of Lost Tales, Pt 1
 * Elements present: Elves are called "Eldar" by all of the Valar, well before Orome names them. Vardar sees the sparks flying from Aule's hammer, and takes the radiance from a basin of Telimpe (the tree of silver) and mingles it with molten silver, and then hangs more stars in the sky (pp. 113-114). Orome makes first contact with the Elves, but there is no hint as yet of the "Ele!" exclamation or the progression from that word that we see in the published Silmarillion. The kindreds of the elves are slowly divided as they journey towards Valinor. There is no substantial difference in their division, except that the names are significantly different from those in the published Silmarillion.
