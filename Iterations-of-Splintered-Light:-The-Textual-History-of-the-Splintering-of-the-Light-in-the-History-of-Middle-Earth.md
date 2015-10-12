@@ -45,13 +45,13 @@ July 1915
 
 July 1915
 * "The Happy Mariners (I)"
-* Elements present: Only Earendel. Other stars are mentioned. 
+* Elements present: Only Earendel. Other stars are mentioned. No connection to the Trees.
 * Book of Lost Tales Pt 2, p. 277
 
 Spring 1917
 * "The Fall of Gondolin"
-* Elements Present:
-* Book of Lost Tales PT 2, 
+* Elements Present: There is a broken reference to the "glorious Trees of Valinor that lit those places before Melko and Gloomweaver withered them..."
+* Book of Lost Tales PT 2, p. 162
 
 Before August 1917
 * "The Tale of Tinuviel"
@@ -68,7 +68,7 @@ Late 1917
 
 November 1918
 * "The Music of the Ainur"
-* Elements Present:
+* Elements Present: The story, with its themes of music, is substantially the same, but certain elements are more explicit. Notably, though, the "Ea!" is missing (p. 62).
 * The Book of Lost Tales, Pt 1
 
 1919
@@ -84,9 +84,41 @@ November 1918
 1919
 * "The Coming of the Elves and the Making of Kor"
 * Book of Lost Tales, Pt 1
-* Elements present: Elves are called "Eldar" by all of the Valar, well before Orome names them. Vardar sees the sparks flying from Aule's hammer, and takes the radiance from a basin of Telimpe (the tree of silver) and mingles it with molten silver, and then hangs more stars in the sky (pp. 113-114). Orome makes first contact with the Elves, but there is no hint as yet of the "Ele!" exclamation or the progression from that word that we see in the published Silmarillion. The kindreds of the elves are slowly divided as they journey towards Valinor. There is no substantial difference in their division, except that the names are significantly different from those in the published Silmarillion.
+* Elements present: Elves are called "Eldar" by all of the Valar, well before Orome names them. Vardar sees the sparks flying from Aule's hammer, and takes the radiance from a basin of Telimpe (the tree of silver) and mingles it with molten silver, and then hangs more stars in the sky (pp. 113-114). Orome makes first contact with the Elves, but there is no hint as yet of the "Ele!" exclamation or the progression from that word that we see in the published Silmarillion. The kindreds of the elves are slowly divided as they journey towards Valinor. There is no substantial difference in their division, except that the names are significantly different from those in the published Silmarillion. The Noldoli (Gnomes) craft gems made of: (1) Starlight from Varda; (2) ilwe from Manwe; (3) Water from Kor; (4) Crystal drops from the fountains of Valmar; (5) Dews from the woods of Orome; (6) Flower petals of all hues and honeys from Yavanna's garden; (7) The beams of Laurelin and Silpion; (8) Shells of white and pink, purest sea-foam, and pearls (p. 128). Fairest of all, Feanor fashions the Silmarils made from a great pearl, an urn full of the light of foam gathered in dark places, the glint of other gems gathered by the light of white lamps and silver candles, the sheen of pearls, the faint color of opals; he bathed them in the light of the radiant dew of Silpion, but let only one single drop of the light of Laurelin fall into them (p. 128).
+
+1919
+* "The Theft of Melko and the Darkening of Valinor"
+* The Book of Lost Tales Pt 1
+* Elements present: The most notable thing about this version of the story is the unimportance of the Silmarils. They are not the chief cause of Melko's covetousness, nor are they considered essential for restoring light to the trees. Feanor in fact attempts (in vain) to remake the Silmarils, and raised the standard of revolt before the trees were darkened (pp. 156-157). 
+
+Summer 1923
+* Tolkien begins work on an early form of Quenya.
+
+1928
+* According to Flieger, Tolkien reads Barfield's _Poetic Diction_ about this time.
+
+Autumn 1930
+* "Quenta Noldorinwa"
+* Elements Present:
+
+November 1936
+* "The Lost Road"
+* Elements Present:
+
+September 1937
+* "The Hobbit" is published.
+
+Late 1937
+* "Quenta Silmarillion" began and abandoned.
+* Elements Present:
 
 1940 (?)
 * "The Happy Mariners (II)
 * Elements present: Earendel is mentioned. Unlike the original version of the poem, the 1940 revision also mentions the "last land of the Two Trees/whose fruit and flower are moon and sun,/where light of earth is ended and begun."
 * Book of Lost Tales Pt 2, p. 279
+
+1947
+* "On Fairy-Stories" is published
+
+1950
+* Quenta Silmarillion versions of "Of Valinor and the Two Trees," "Of the Coming of the Elves" and "Of Men and Dwarves" are drafted.
